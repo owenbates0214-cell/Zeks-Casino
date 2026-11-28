@@ -45,6 +45,31 @@ Calculated from daily closes by `indicators.py` (also added to every `monitor.py
 - **MACD(12,26,9)** compares a fast and a slow moving average. "Bullish" means the MACD line is above its signal line; a **bullish cross** is the moment it moves above, often an early sign a downtrend is ending.
 - **Best combo with insider buying:** executives bought, the stock is at or below their price, RSI is low (under ~40), and MACD has just crossed bullish. Right now that fits **LPG** and **TEAM** best. **PRE** and **DINO** are oversold but MACD hasn't turned yet.
 
+## Jonathan's MarketPilot indicators
+
+Ported from Jonathan's MarketPilot bots (`jjack26/Stocks`, `service/marketpilot/strategies/panel.py`) with the same formulas, checked against his pandas code. His bots run these on 1- and 5-minute bars; here they run on daily bars, so windows mean days. Run `python3 indicators.py --all UPST GLXY` for any ticker.
+
+| Ticker | Trend (EMA20/50) | Bollinger %B | ATR % | z(20) | Ensemble | Setups firing |
+|---|---|---|---|---|---|---|
+| UPST | downtrend | 0.29 | 6.9% | −0.85 | 0/5 | - |
+| GLXY | downtrend | 0.20 | 13.1% | −1.21 | 0/5 | - |
+| LPG | downtrend | 0.36 | 4.2% | −0.54 | 1/5 | - |
+| PRE | downtrend | 0.18 | 19.2% | −1.26 | 0/5 | - |
+| TEAM | downtrend | 0.38 | 5.8% | −0.49 | 1/5 | - |
+| DINO | downtrend | 0.20 | 4.3% | −1.19 | 0/5 | - |
+| CRVO | mixed | 0.90 | 15.0% | +1.59 | 4/5 | Bollinger upper-band fade, ensemble bullish |
+| BORR | mixed | 1.00 | 5.6% | +2.02 | 4/5 | OBV at 20-day high above VWAP, ensemble bullish |
+| ANAB | mixed | 1.04 | 4.1% | +2.15 | 4/5 | ensemble bullish |
+
+What they mean:
+- **Trend:** close vs the 20- and 50-day EMAs. All five top insider setups are still in downtrends, so the insider buys are early, not confirmed by price yet.
+- **Bollinger %B:** where the close sits in the 20-day Bollinger Bands (0 = lower band, 1 = upper band). Under 0.2 is stretched low; over 1 is above the upper band.
+- **ATR %:** average daily range as % of price. GLXY and PRE swing 13-19% a day, so size positions small.
+- **z(20):** how many standard deviations the close is from its 20-day average. BORR and ANAB are above +2, stretched high.
+- **Ensemble (bot 93):** five votes: above 20-day VWAP, EMA9 > EMA20, MACD histogram > 0, RSI 50-70, relative volume ≥ 1.2. 4-5 is a buy signal in his system.
+- **Setups:** his bot entries adapted to daily bars: RSI oversold bounce (21), RSI overbought fade (22), Bollinger lower bounce (24) and upper fade (25), Bollinger squeeze (12), 20-day Donchian breakout (13), z-score reversion (27), ATR compression breakout (16), NR7 breakout (47), OBV high above VWAP (49).
+- Nov 27 was a half-day after Thanksgiving, so relative volume reads low for every ticker.
+
 ## How to read the signals
 
 - **Strongest:** the CEO or CFO buying on the open market with their own money, especially after a drop, and without a pre-scheduled 10b5-1 trading plan.

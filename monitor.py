@@ -415,6 +415,10 @@ def main():
     if missing:
         lines.append(f"\nNo price history for: {', '.join(missing)}")
 
+    lines += ["", "## Jonathan's MarketPilot indicators — daily bars (bot number in brackets)"]
+    rows, _ = indicators.marketpilot_table(tickers)
+    lines += rows
+
     lines += ["", f"**New since last run: {new_count}**"]
     report = "\n".join(lines)
     (ROOT / "reports").mkdir(exist_ok=True)
