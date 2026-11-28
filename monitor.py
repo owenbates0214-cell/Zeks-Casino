@@ -12,6 +12,7 @@ Config: watchlist.json   State: state.json   Report: reports/latest.md
 """
 import argparse, json, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
+import indicators
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -78,6 +79,11 @@ def vs_insider(ticker, paid):
     if not now or not paid:
         return ""
     return f" — now ${now:,.2f} ({(now / paid - 1) * 100:+.1f}% vs insider)"
+
+
+def tech(ticker):
+    tag = indicators.short_tag(indicators.indicators_for(ticker))
+    return f" — {tag}" if tag else ""
 
 
 # ---------------- SEC Form 4 ----------------
@@ -330,7 +336,7 @@ def main():
             new_count += is_new
             lines.append(f"  - {'🆕 ' if is_new else ''}{r['date']} {r['owner']} ({r['role'] or 'insider'}) "
                          f"{CODES.get(r['code'], r['code'])} {r['shares']:,.0f} sh @ ${r['price']:,.2f} "
-                         f"— {'; '.join(flags)}{vs_insider(r['ticker'], r['price']) if r['code'] == 'P' else ''} — filed {r['filed']} [filing]({r['link']})")
+                         f"— {'; '.join(flags)}{vs_insider(r['ticker'], r['price']) if r['code'] == 'P' else ''}{tech(r['ticker']) if r['code'] == 'P' else ''} — filed {r['filed']} [filing]({r['link']})")
 
     min_usd = cfg.get("market_min_buy_usd", 250_000)
     lines += ["", f"## Market-wide insider buys ≥ ${min_usd:,.0f} (all new Form 4s since last run)"]
@@ -344,7 +350,7 @@ def main():
         star = "⭐ HELD/WATCHED " if h["ticker"] in tickers else ""
         lines.append(f"- {'🆕 ' if is_new else ''}{star}**{h['ticker']}** {h['owner']} ({h['role'] or 'insider'}) "
                      f"bought {h['shares']:,.0f} sh, ${h['total']:,.0f} on {', '.join(h['dates'])}"
-                     f"{' (10b5-1 plan)' if h['planned'] else ''}{vs_insider(h['ticker'], h['total'] / h['shares'] if h['shares'] else 0)} [filing]({h['link']})")
+                     f"{' (10b5-1 plan)' if h['planned'] else ''}{vs_insider(h['ticker'], h['total'] / h['shares'] if h['shares'] else 0)}{tech(h['ticker'])} [filing]({h['link']})")
     if not mhits:
         lines.append("- none")
 
@@ -402,6 +408,12 @@ def main():
             lines.append(f"  - {'🆕 ' if is_new else ''}{r['date']} **{r['name']}** ({r['sponsor']}) "
                          f"{r['app']} — approved {r['type']}")
     lines.append("- (only tickers with approvals are listed)")
+
+    lines += ["", "## RSI(14) / MACD(12,26,9) — daily closes"]
+    rows, missing = indicators.table(tickers)
+    lines += rows
+    if missing:
+        lines.append(f"\nNo price history for: {', '.join(missing)}")
 
     lines += ["", f"**New since last run: {new_count}**"]
     report = "\n".join(lines)
