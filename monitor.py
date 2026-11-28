@@ -49,6 +49,37 @@ def load_json(path, default):
         return default
 
 
+# ---------------- Prices (Google Finance) ----------------
+PRICES = {}
+
+
+def price(ticker):
+    """Latest price from Google Finance, or None."""
+    if ticker in PRICES:
+        return PRICES[ticker]
+    PRICES[ticker] = None
+    for ex in ("NASDAQ", "NYSE", "NYSEAMERICAN", "NYSEARCA", "OTCMKTS"):
+        try:
+            req = urllib.request.Request(f"https://www.google.com/finance/quote/{ticker}:{ex}",
+                                         headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US"})
+            html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
+        except Exception:
+            continue
+        m = re.search(r'\["%s","%s"\],"[^"]*",\d+,"[A-Z]+",\[([\d.]+),(-?[\d.]+),(-?[\d.]+)'
+                      % (re.escape(ticker), ex), html)
+        if m:
+            PRICES[ticker] = float(m.group(1))
+            break
+    return PRICES[ticker]
+
+
+def vs_insider(ticker, paid):
+    now = price(ticker)
+    if not now or not paid:
+        return ""
+    return f" — now ${now:,.2f} ({(now / paid - 1) * 100:+.1f}% vs insider)"
+
+
 # ---------------- SEC Form 4 ----------------
 def ticker_map():
     data = get("https://www.sec.gov/files/company_tickers.json") or {}
@@ -299,7 +330,7 @@ def main():
             new_count += is_new
             lines.append(f"  - {'🆕 ' if is_new else ''}{r['date']} {r['owner']} ({r['role'] or 'insider'}) "
                          f"{CODES.get(r['code'], r['code'])} {r['shares']:,.0f} sh @ ${r['price']:,.2f} "
-                         f"— {'; '.join(flags)} — filed {r['filed']} [filing]({r['link']})")
+                         f"— {'; '.join(flags)}{vs_insider(r['ticker'], r['price']) if r['code'] == 'P' else ''} — filed {r['filed']} [filing]({r['link']})")
 
     min_usd = cfg.get("market_min_buy_usd", 250_000)
     lines += ["", f"## Market-wide insider buys ≥ ${min_usd:,.0f} (all new Form 4s since last run)"]
@@ -313,7 +344,7 @@ def main():
         star = "⭐ HELD/WATCHED " if h["ticker"] in tickers else ""
         lines.append(f"- {'🆕 ' if is_new else ''}{star}**{h['ticker']}** {h['owner']} ({h['role'] or 'insider'}) "
                      f"bought {h['shares']:,.0f} sh, ${h['total']:,.0f} on {', '.join(h['dates'])}"
-                     f"{' (10b5-1 plan)' if h['planned'] else ''} [filing]({h['link']})")
+                     f"{' (10b5-1 plan)' if h['planned'] else ''}{vs_insider(h['ticker'], h['total'] / h['shares'] if h['shares'] else 0)} [filing]({h['link']})")
     if not mhits:
         lines.append("- none")
 
