@@ -19,6 +19,9 @@ ROOT = Path(__file__).resolve().parent
 UA = "ZeksCasino-watchlist-monitor admin@example.com"  # SEC requires a UA with contact info
 CODES = {"P": "BUY (open market)", "S": "SELL (open market)", "A": "grant/award",
          "M": "option exercise", "F": "tax withholding", "G": "gift"}
+SIC = {}
+HEALTH_SIC = {"2833", "2834", "2835", "2836", "3826", "3841", "3842", "3843", "3844", "3845",
+              "3851", "5047", "5122", "8071", "8731"}
 SUFFIXES = r"\b(inc|corp|corporation|co|company|ltd|plc|holdings|group|n\.?v|s\.?a|lp|llc)\b\.?"
 
 
@@ -90,6 +93,7 @@ def insider_activity(ticker, cik, since):
     subs = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
     if not subs:
         return []
+    SIC[ticker] = subs.get("sic", "")
     r = subs["filings"]["recent"]
     out = []
     for form, acc, fdate, doc in zip(r["form"], r["accessionNumber"], r["filingDate"], r["primaryDocument"]):
@@ -132,6 +136,52 @@ def score_insiders(rows, cfg):
         if s["code"] == "S" and s["value"] >= big_sell:
             alerts.append((s, [f"large SELL (${s['value']:,.0f})"] + (["10b5-1 planned"] if s["planned"] else [])))
     return alerts
+
+
+def market_scan(state, min_usd, max_pages=8):
+    """Every new Form 4 across the whole market since the last run; keep big open-market buys."""
+    last = state.get("market_last", "")
+    newest, accs = last, []
+    for page in range(max_pages):
+        feed = get("https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&owner=include"
+                   f"&count=100&start={page * 100}&output=atom", as_json=False)
+        if not feed:
+            break
+        entries = re.findall(rb"<entry>.*?</entry>", feed, re.S)
+        stop = False
+        for e in entries:
+            upd = re.search(rb"<updated>(.*?)</updated>", e).group(1).decode()
+            if last and upd <= last:
+                stop = True; break
+            newest = max(newest, upd)
+            if b"(Issuer)" in e:
+                href = re.search(rb'href="(.*?)"', e).group(1).decode()
+                accs.append(href.rsplit("/", 1)[0])
+        if stop or not last or len(entries) < 100:
+            break  # first run: just the latest page
+    state["market_last"] = newest
+    hits = []
+    for folder in dict.fromkeys(accs):
+        idx = get(folder + "/index.json")
+        xml_name = next((f["name"] for f in (idx or {}).get("directory", {}).get("item", [])
+                         if f["name"].endswith(".xml")), None)
+        if not xml_name:
+            continue
+        xml = get(f"{folder}/{xml_name}", as_json=False)
+        try:
+            owners, txs = parse_form4(xml)
+            sym = text(ET.fromstring(xml), "issuer/issuerTradingSymbol").upper()
+        except Exception:
+            continue
+        buys = [t for t in txs if t["code"] == "P"]
+        total = sum(t["value"] for t in buys)
+        if total >= min_usd:
+            o_name, o_role = (owners or [("?", "")])[0]
+            hits.append({"ticker": sym, "owner": o_name, "role": o_role, "total": total,
+                         "shares": sum(t["shares"] for t in buys), "dates": sorted({t["date"] for t in buys}),
+                         "planned": any(t["planned"] for t in buys), "link": folder + "/",
+                         "acc": folder.rsplit("/", 1)[1]})
+    return hits
 
 
 # ---------------- FDA 510(k) ----------------
@@ -187,6 +237,7 @@ def main():
     lines = [f"# Watchlist monitor — {datetime.now():%Y-%m-%d %H:%M} UTC",
              f"Lookback: {days} days (since {since}). Tickers: {', '.join(tickers)}", ""]
     new_count = 0
+    run_keys = set()
 
     lines.append("## Insider activity (SEC Form 4)")
     for t in tickers:
@@ -198,7 +249,9 @@ def main():
             lines.append(f"- **{t}** ({name}): no open-market buys or large sells"); continue
         lines.append(f"- **{t}** ({name}):")
         for r, flags in sorted(alerts, key=lambda a: a[0]["date"], reverse=True):
-            key = f"f4:{r['accession']}:{r['owner']}:{r['date']}:{r['shares']}"
+            key = f"f4:{r['accession']}:{r['owner']}:{r['date']}:{r['shares']}:{r['price']}"
+            if key in run_keys: continue
+            run_keys.add(key)
             is_new = key not in seen
             seen.add(key)
             if args.new_only and not is_new: continue
@@ -207,9 +260,26 @@ def main():
                          f"{CODES.get(r['code'], r['code'])} {r['shares']:,.0f} sh @ ${r['price']:,.2f} "
                          f"— {'; '.join(flags)} — filed {r['filed']} [filing]({r['link']})")
 
+    min_usd = cfg.get("market_min_buy_usd", 250_000)
+    lines += ["", f"## Market-wide insider buys ≥ ${min_usd:,.0f} (all new Form 4s since last run)"]
+    mhits = market_scan(state, min_usd)
+    for h in sorted(mhits, key=lambda h: h["total"], reverse=True):
+        key = f"mkt:{h['acc']}"
+        is_new = key not in seen
+        seen.add(key)
+        if args.new_only and not is_new: continue
+        new_count += is_new
+        star = "⭐ HELD/WATCHED " if h["ticker"] in tickers else ""
+        lines.append(f"- {'🆕 ' if is_new else ''}{star}**{h['ticker']}** {h['owner']} ({h['role'] or 'insider'}) "
+                     f"bought {h['shares']:,.0f} sh, ${h['total']:,.0f} on {', '.join(h['dates'])}"
+                     f"{' (10b5-1 plan)' if h['planned'] else ''} [filing]({h['link']})")
+    if not mhits:
+        lines.append("- none")
+
     lines += ["", "## FDA 510(k) clearances"]
     overrides = cfg.get("fda_applicants", {})
-    for t in tickers:
+    fda_tickers = [t for t in tickers if t in overrides or SIC.get(t) in HEALTH_SIC]
+    for t in fda_tickers:
         names = overrides.get(t) or ([fda_term(tmap[t][1])] if t in tmap else [])
         names = [names] if isinstance(names, str) else names
         hits = [r for n in names for r in fda_clearances(n, since)]
@@ -227,7 +297,7 @@ def main():
                          f"[FDA](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID={r['k_number']})")
 
     lines += ["", "## FDA drug approvals (Drugs@FDA)"]
-    for t in tickers:
+    for t in fda_tickers:
         names = overrides.get(t) or ([fda_term(tmap[t][1])] if t in tmap else [])
         names = [names] if isinstance(names, str) else names
         hits = [r for n in names for r in drug_approvals(n, since)]
