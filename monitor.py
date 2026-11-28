@@ -184,6 +184,47 @@ def market_scan(state, min_usd, max_pages=8):
     return hits
 
 
+def activist_scan(state, cik_to_ticker, watched, max_pages=3):
+    """New Schedule 13D filings (5%+ owner who intends to influence the company)."""
+    last = state.get("13d_last", "")
+    newest, filings = last, {}
+    for page in range(max_pages):
+        feed = get("https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=SCHEDULE+13D"
+                   f"&owner=include&count=100&start={page * 100}&output=atom", as_json=False)
+        if not feed:
+            break
+        entries = re.findall(rb"<entry>.*?</entry>", feed, re.S)
+        stop = False
+        for e in entries:
+            upd = re.search(rb"<updated>(.*?)</updated>", e).group(1).decode()
+            if last and upd <= last:
+                stop = True; break
+            newest = max(newest, upd)
+            m = re.search(rb"<title>(.*?) - (.*?) \((\d+)\) \((Filed by|Subject)\)</title>", e)
+            acc = re.search(rb"accession-number=([\d-]+)", e)
+            if not m or not acc:
+                continue
+            href = re.search(rb'href="(.*?)"', e).group(1).decode()
+            f = filings.setdefault(acc.group(1).decode(), {"form": m.group(1).decode(), "link": href,
+                                                          "date": upd[:10]})
+            name = m.group(2).decode().replace("&amp;", "&")
+            if m.group(4) == b"Subject":
+                f["subject"] = name
+                f["ticker"] = cik_to_ticker.get(int(m.group(3)), "")
+            else:
+                f.setdefault("filers", []).append(name)
+        if stop or not last or len(entries) < 100:
+            break
+    state["13d_last"] = newest
+    out = []
+    for acc, f in filings.items():
+        amended = f["form"].endswith("/A")
+        if amended and f.get("ticker") not in watched:
+            continue  # amendments only matter for names we follow
+        out.append({**f, "acc": acc, "amended": amended})
+    return out
+
+
 # ---------------- FDA 510(k) ----------------
 def fda_term(name):
     base = re.sub(SUFFIXES, "", name, flags=re.I)
@@ -274,6 +315,23 @@ def main():
                      f"bought {h['shares']:,.0f} sh, ${h['total']:,.0f} on {', '.join(h['dates'])}"
                      f"{' (10b5-1 plan)' if h['planned'] else ''} [filing]({h['link']})")
     if not mhits:
+        lines.append("- none")
+
+    lines += ["", "## Activist / 5%+ stakes (Schedule 13D: all new originals, amendments for watched names)"]
+    cik_to_ticker = {}
+    for tk, (ck, _) in tmap.items():
+        cik_to_ticker.setdefault(ck, tk)
+    acts = activist_scan(state, cik_to_ticker, set(tickers))
+    for a in sorted(acts, key=lambda a: (a.get("ticker") not in tickers, a["amended"])):
+        key = f"13d:{a['acc']}"
+        is_new = key not in seen
+        seen.add(key)
+        if args.new_only and not is_new: continue
+        new_count += is_new
+        star = "⭐ HELD/WATCHED " if a.get("ticker") in tickers else ""
+        lines.append(f"- {'🆕 ' if is_new else ''}{star}**{a.get('ticker') or '(no ticker)'}** {a.get('subject', '?')} — "
+                     f"{a['form']} by {', '.join(a.get('filers', ['?']))} ({a['date']}) [filing]({a['link']})")
+    if not acts:
         lines.append("- none")
 
     lines += ["", "## FDA 510(k) clearances"]

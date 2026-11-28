@@ -73,7 +73,12 @@
     "ANAB",
     "CAMT",
     "COHR",
-    "ASTS"
+    "ASTS",
+    "KDK",
+    "NANO",
+    "VMAR",
+    "DXYZ",
+    "PLTR"
   ],
   "lookback_days": 30,
   "big_buy_usd": 100000,
@@ -134,7 +139,12 @@
       "ANAB",
       "CAMT",
       "COHR",
-      "ASTS"
+      "ASTS",
+      "KDK",
+      "NANO",
+      "VMAR",
+      "DXYZ",
+      "PLTR"
     ]
   }
 }
