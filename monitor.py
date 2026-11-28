@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Watchlist monitor: SEC Form 4 insider trades + FDA 510(k) clearances.
+
+Both sources are public:
+  - SEC EDGAR Form 4 (insiders must file within 2 business days of a trade)
+  - openFDA 510(k) database (FDA updates it roughly weekly)
+
+Usage:
+  python3 monitor.py              # report on everything in the lookback window
+  python3 monitor.py --new-only   # only items not seen on a previous run
+Config: watchlist.json   State: state.json   Report: reports/latest.md
+"""
+import argparse, json, re, sys, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+UA = "ZeksCasino-watchlist-monitor admin@example.com"  # SEC requires a UA with contact info
+CODES = {"P": "BUY (open market)", "S": "SELL (open market)", "A": "grant/award",
+         "M": "option exercise", "F": "tax withholding", "G": "gift"}
+SUFFIXES = r"\b(inc|corp|corporation|co|company|ltd|plc|holdings|group|n\.?v|s\.?a|lp|llc)\b\.?"
+
+
+def get(url, as_json=True):
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = r.read()
+            time.sleep(0.15)  # stay well under SEC's 10 req/s
+            return json.loads(data) if as_json else data
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            time.sleep(2 ** attempt)
+        except Exception:
+            time.sleep(2 ** attempt)
+    return None
+
+
+def load_json(path, default):
+    try:
+        return json.loads(path.read_text())
+    except Exception:
+        return default
+
+
+# ---------------- SEC Form 4 ----------------
+def ticker_map():
+    data = get("https://www.sec.gov/files/company_tickers.json") or {}
+    return {v["ticker"].upper(): (v["cik_str"], v["title"]) for v in data.values()}
+
+
+def text(node, path):
+    el = node.find(path)
+    return (el.text or "").strip() if el is not None and el.text else ""
+
+
+def parse_form4(xml_bytes):
+    root = ET.fromstring(xml_bytes)
+    owners = []
+    for ro in root.findall("reportingOwner"):
+        rel = ro.find("reportingOwnerRelationship")
+        roles = []
+        if rel is not None:
+            if text(rel, "isDirector") in ("1", "true"): roles.append("Director")
+            if text(rel, "isOfficer") in ("1", "true"): roles.append(text(rel, "officerTitle") or "Officer")
+            if text(rel, "isTenPercentOwner") in ("1", "true"): roles.append("10% owner")
+        owners.append((text(ro, "reportingOwnerId/rptOwnerName"), ", ".join(roles)))
+    txs = []
+    for t in root.findall("nonDerivativeTable/nonDerivativeTransaction"):
+        try:
+            shares = float(text(t, "transactionAmounts/transactionShares/value") or 0)
+            price = float(text(t, "transactionAmounts/transactionPricePerShare/value") or 0)
+        except ValueError:
+            shares, price = 0.0, 0.0
+        txs.append({
+            "date": text(t, "transactionDate/value"),
+            "code": text(t, "transactionCoding/transactionCode"),
+            "ad": text(t, "transactionAmounts/transactionAcquiredDisposedCode/value"),
+            "shares": shares, "price": price, "value": shares * price,
+            "after": text(t, "postTransactionAmounts/sharesOwnedFollowingTransaction/value"),
+            "planned": text(t, "aff10b5One") in ("1", "true"),
+        })
+    return owners, txs
+
+
+def insider_activity(ticker, cik, since):
+    subs = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
+    if not subs:
+        return []
+    r = subs["filings"]["recent"]
+    out = []
+    for form, acc, fdate, doc in zip(r["form"], r["accessionNumber"], r["filingDate"], r["primaryDocument"]):
+        if form not in ("4", "4/A") or fdate < since:
+            continue
+        raw_doc = doc.split("/")[-1]  # strip xsl rendering prefix to get raw XML
+        url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{raw_doc}"
+        xml = get(url, as_json=False)
+        if not xml:
+            continue
+        try:
+            owners, txs = parse_form4(xml)
+        except ET.ParseError:
+            continue
+        for o_name, o_role in owners or [("?", "")]:
+            for t in txs:
+                out.append({"ticker": ticker, "filed": fdate, "accession": acc, "owner": o_name,
+                            "role": o_role, "link": url.rsplit("/", 1)[0] + "/", **t})
+    return out
+
+
+def score_insiders(rows, cfg):
+    """Flag the things that historically matter: open-market buys, clusters, size."""
+    alerts = []
+    buys = [r for r in rows if r["code"] == "P"]
+    by_ticker = {}
+    for b in buys:
+        by_ticker.setdefault(b["ticker"], set()).add(b["owner"])
+    for b in buys:
+        flags = ["open-market BUY"]
+        if b["value"] >= cfg.get("big_buy_usd", 100_000): flags.append(f"large (${b['value']:,.0f})")
+        if len(by_ticker[b["ticker"]]) >= 2: flags.append(f"CLUSTER: {len(by_ticker[b['ticker']])} insiders buying")
+        if any(k in b["role"].upper() for k in ("CEO", "CFO", "CHIEF", "PRESIDENT")): flags.append("C-suite")
+        if b["planned"]: flags.append("10b5-1 planned (less signal)")
+        alerts.append((b, flags))
+    big_sell = cfg.get("big_sell_usd", 1_000_000)
+    for s in rows:
+        if s["code"] == "S" and s["value"] >= big_sell:
+            alerts.append((s, [f"large SELL (${s['value']:,.0f})"] + (["10b5-1 planned"] if s["planned"] else [])))
+    return alerts
+
+
+# ---------------- FDA 510(k) ----------------
+def fda_term(name):
+    base = re.sub(SUFFIXES, "", name, flags=re.I)
+    base = re.sub(r"[^A-Za-z0-9 &-]", " ", base).split()
+    return " ".join(base[:2]) if base else name
+
+
+def fda_clearances(applicant, since):
+    since_s = since.replace("-", "")
+    q = f'applicant:"{applicant}" AND decision_date:[{since_s} TO {date.today():%Y%m%d}]'
+    url = "https://api.fda.gov/device/510k.json?" + urllib.parse.urlencode(
+        {"search": q, "sort": "decision_date:desc", "limit": 100})
+    d = get(url)
+    return d.get("results", []) if d else []
+
+
+# ---------------- main ----------------
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--new-only", action="store_true")
+    args = ap.parse_args()
+
+    cfg = load_json(ROOT / "watchlist.json", {})
+    tickers = [t.upper() for t in cfg.get("tickers", [])]
+    if not tickers:
+        sys.exit("No tickers in watchlist.json — add some under \"tickers\".")
+    days = cfg.get("lookback_days", 30)
+    since = (date.today() - timedelta(days=days)).isoformat()
+    state = load_json(ROOT / "state.json", {"seen": []})
+    seen = set(state["seen"])
+    tmap = ticker_map()
+
+    lines = [f"# Watchlist monitor — {datetime.now():%Y-%m-%d %H:%M} UTC",
+             f"Lookback: {days} days (since {since}). Tickers: {', '.join(tickers)}", ""]
+    new_count = 0
+
+    lines.append("## Insider activity (SEC Form 4)")
+    for t in tickers:
+        if t not in tmap:
+            lines.append(f"- **{t}**: not found in SEC ticker list"); continue
+        cik, name = tmap[t]
+        alerts = score_insiders(insider_activity(t, cik, since), cfg)
+        if not alerts:
+            lines.append(f"- **{t}** ({name}): no open-market buys or large sells"); continue
+        lines.append(f"- **{t}** ({name}):")
+        for r, flags in sorted(alerts, key=lambda a: a[0]["date"], reverse=True):
+            key = f"f4:{r['accession']}:{r['owner']}:{r['date']}:{r['shares']}"
+            is_new = key not in seen
+            seen.add(key)
+            if args.new_only and not is_new: continue
+            new_count += is_new
+            lines.append(f"  - {'🆕 ' if is_new else ''}{r['date']} {r['owner']} ({r['role'] or 'insider'}) "
+                         f"{CODES.get(r['code'], r['code'])} {r['shares']:,.0f} sh @ ${r['price']:,.2f} "
+                         f"— {'; '.join(flags)} — filed {r['filed']} [filing]({r['link']})")
+
+    lines += ["", "## FDA 510(k) clearances"]
+    overrides = cfg.get("fda_applicants", {})
+    for t in tickers:
+        names = overrides.get(t) or ([fda_term(tmap[t][1])] if t in tmap else [])
+        names = [names] if isinstance(names, str) else names
+        hits = [r for n in names for r in fda_clearances(n, since)]
+        if not hits:
+            lines.append(f"- **{t}** (searched: {', '.join(names) or '-'}): none"); continue
+        lines.append(f"- **{t}**:")
+        for r in hits:
+            key = f"510k:{r['k_number']}"
+            is_new = key not in seen
+            seen.add(key)
+            if args.new_only and not is_new: continue
+            new_count += is_new
+            lines.append(f"  - {'🆕 ' if is_new else ''}{r['decision_date']} **{r['device_name']}** "
+                         f"({r['applicant']}) {r['k_number']} — {r.get('decision_description', '')} "
+                         f"[FDA](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID={r['k_number']})")
+
+    lines += ["", f"**New since last run: {new_count}**"]
+    report = "\n".join(lines)
+    (ROOT / "reports").mkdir(exist_ok=True)
+    (ROOT / "reports" / "latest.md").write_text(report + "\n")
+    state["seen"] = sorted(seen)
+    (ROOT / "state.json").write_text(json.dumps(state, indent=1))
+    print(report)
+
+
+if __name__ == "__main__":
+    main()

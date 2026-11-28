@@ -1,0 +1,12 @@
+{
+  "tickers": ["MDT", "ISRG", "DXCM", "PODD"],
+  "lookback_days": 30,
+  "big_buy_usd": 100000,
+  "big_sell_usd": 1000000,
+  "fda_applicants": {
+    "MDT": ["Medtronic"],
+    "ISRG": ["Intuitive Surgical"],
+    "DXCM": ["Dexcom"],
+    "PODD": ["Insulet"]
+  }
+}
