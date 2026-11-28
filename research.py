@@ -62,10 +62,13 @@ def main():
     out_dir = ROOT / "reports" / "research"
     out_dir.mkdir(parents=True, exist_ok=True)
     cmd = command()
+    env = dict(os.environ)
+    if env.get("HTTPS_PROXY") or env.get("https_proxy"):
+        env.setdefault("NODE_USE_ENV_PROXY", "1")  # Node's fetch ignores HTTPS_PROXY without this
     for t in tickers:
         print(f"Researching {t}...", file=sys.stderr)
         r = subprocess.run(cmd + ["-p", question(t), "--limit", f"question.time={limit}"],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, env=env)
         if r.returncode != 0:
             print(f"  {t} failed: {r.stderr.strip()[-500:]}", file=sys.stderr)
             continue
