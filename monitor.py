@@ -104,10 +104,12 @@ def insider_activity(ticker, cik, since):
             owners, txs = parse_form4(xml)
         except ET.ParseError:
             continue
-        for o_name, o_role in owners or [("?", "")]:
-            for t in txs:
-                out.append({"ticker": ticker, "filed": fdate, "accession": acc, "owner": o_name,
-                            "role": o_role, "link": url.rsplit("/", 1)[0] + "/", **t})
+        o_name, o_role = (owners or [("?", "")])[0]
+        if len(owners) > 1:
+            o_name += f" (+{len(owners) - 1} related joint filers)"
+        for t in txs:
+            out.append({"ticker": ticker, "filed": fdate, "accession": acc, "owner": o_name,
+                        "role": o_role, "link": url.rsplit("/", 1)[0] + "/", **t})
     return out
 
 
@@ -117,7 +119,7 @@ def score_insiders(rows, cfg):
     buys = [r for r in rows if r["code"] == "P"]
     by_ticker = {}
     for b in buys:
-        by_ticker.setdefault(b["ticker"], set()).add(b["owner"])
+        by_ticker.setdefault(b["ticker"], set()).add(b["owner"].split(" (+")[0])
     for b in buys:
         flags = ["open-market BUY"]
         if b["value"] >= cfg.get("big_buy_usd", 100_000): flags.append(f"large (${b['value']:,.0f})")
@@ -146,6 +148,24 @@ def fda_clearances(applicant, since):
         {"search": q, "sort": "decision_date:desc", "limit": 100})
     d = get(url)
     return d.get("results", []) if d else []
+
+
+def drug_approvals(sponsor, since):
+    since_s = since.replace("-", "")
+    first = re.sub(r"[^A-Z0-9]", "", sponsor.upper().split()[0])
+    q = (f'(sponsor_name:"{sponsor.upper()}" OR sponsor_name:{first}*) AND '
+         f'submissions.submission_status_date:[{since_s} TO {date.today():%Y%m%d}]')
+    d = get("https://api.fda.gov/drug/drugsfda.json?" + urllib.parse.urlencode({"search": q, "limit": 100}))
+    out = []
+    for app in (d or {}).get("results", []):
+        names = ", ".join(sorted({p.get("brand_name", "") for p in app.get("products", [])})) or "?"
+        for sub in app.get("submissions", []):
+            if sub.get("submission_status") == "AP" and sub.get("submission_status_date", "") >= since_s:
+                out.append({"date": sub["submission_status_date"], "app": app["application_number"],
+                            "name": names, "sponsor": app.get("sponsor_name", ""),
+                            "type": f"{sub.get('submission_type', '')} {sub.get('submission_class_code_description', '')}".strip(),
+                            "num": sub.get("submission_number", "")})
+    return out
 
 
 # ---------------- main ----------------
@@ -205,6 +225,24 @@ def main():
             lines.append(f"  - {'🆕 ' if is_new else ''}{r['decision_date']} **{r['device_name']}** "
                          f"({r['applicant']}) {r['k_number']} — {r.get('decision_description', '')} "
                          f"[FDA](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID={r['k_number']})")
+
+    lines += ["", "## FDA drug approvals (Drugs@FDA)"]
+    for t in tickers:
+        names = overrides.get(t) or ([fda_term(tmap[t][1])] if t in tmap else [])
+        names = [names] if isinstance(names, str) else names
+        hits = [r for n in names for r in drug_approvals(n, since)]
+        if not hits:
+            continue
+        lines.append(f"- **{t}**:")
+        for r in sorted(hits, key=lambda r: r["date"], reverse=True):
+            key = f"drug:{r['app']}:{r['num']}:{r['date']}"
+            is_new = key not in seen
+            seen.add(key)
+            if args.new_only and not is_new: continue
+            new_count += is_new
+            lines.append(f"  - {'🆕 ' if is_new else ''}{r['date']} **{r['name']}** ({r['sponsor']}) "
+                         f"{r['app']} — approved {r['type']}")
+    lines.append("- (only tickers with approvals are listed)")
 
     lines += ["", f"**New since last run: {new_count}**"]
     report = "\n".join(lines)

@@ -1,12 +1,65 @@
 {
-  "tickers": ["MDT", "ISRG", "DXCM", "PODD"],
+  "tickers": [
+    "GOOGL",
+    "GOOG",
+    "ASC",
+    "ATRO",
+    "BE",
+    "BORR",
+    "BTSG",
+    "CAPR",
+    "CRDF",
+    "CRVO",
+    "CSTM",
+    "DAR",
+    "DELL",
+    "ENLT",
+    "EVC",
+    "FORM",
+    "GTBIF",
+    "HPE",
+    "DINO",
+    "HONA",
+    "INSW",
+    "MU",
+    "MYRG",
+    "NESR",
+    "SMR",
+    "NUVB",
+    "NVDA",
+    "ECO",
+    "PWCM",
+    "PRME",
+    "QSI",
+    "SB",
+    "SANA",
+    "STX",
+    "SLS",
+    "SHEL",
+    "SIMO",
+    "LAB",
+    "SU",
+    "TSEM",
+    "TRX",
+    "URG",
+    "WRD",
+    "CEF",
+    "HAUZ"
+  ],
   "lookback_days": 30,
   "big_buy_usd": 100000,
   "big_sell_usd": 1000000,
   "fda_applicants": {
-    "MDT": ["Medtronic"],
-    "ISRG": ["Intuitive Surgical"],
-    "DXCM": ["Dexcom"],
-    "PODD": ["Insulet"]
+    "LAB": [
+      "Standard BioTools",
+      "Fluidigm",
+      "SomaLogic"
+    ],
+    "QSI": [
+      "Quantum-Si"
+    ],
+    "BTSG": [
+      "BrightSpring"
+    ]
   }
 }
