@@ -45,7 +45,7 @@ def get(url, as_json=True):
 
 def load_json(path, default):
     try:
-        return json.loads(path.read_text())
+        return json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return default
 
@@ -422,9 +422,9 @@ def main():
     lines += ["", f"**New since last run: {new_count}**"]
     report = "\n".join(lines)
     (ROOT / "reports").mkdir(exist_ok=True)
-    (ROOT / "reports" / "latest.md").write_text(report + "\n")
+    (ROOT / "reports" / "latest.md").write_text(report + "\n", encoding="utf-8")
     state["seen"] = sorted(seen)
-    (ROOT / "state.json").write_text(json.dumps(state, indent=1))
+    (ROOT / "state.json").write_text(json.dumps(state, indent=1), encoding="utf-8")
     print(report)
 
 

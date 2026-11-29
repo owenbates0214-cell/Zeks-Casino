@@ -68,12 +68,12 @@ def main():
     for t in tickers:
         print(f"Researching {t}...", file=sys.stderr)
         r = subprocess.run(cmd + ["-p", question(t), "--limit", f"question.time={limit}"],
-                           capture_output=True, text=True, env=env)
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", env=env)
         if r.returncode != 0:
             print(f"  {t} failed: {r.stderr.strip()[-500:]}", file=sys.stderr)
             continue
         path = out_dir / f"{t}.md"
-        path.write_text(f"# {t} research — {datetime.now():%Y-%m-%d %H:%M}\n\n{r.stdout.strip()}\n")
+        path.write_text(f"# {t} research — {datetime.now():%Y-%m-%d %H:%M}\n\n{r.stdout.strip()}\n", encoding="utf-8")
         print(f"  saved {path.relative_to(ROOT)}", file=sys.stderr)
 
 
