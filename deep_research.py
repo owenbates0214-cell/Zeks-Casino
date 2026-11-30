@@ -129,6 +129,22 @@ def price_stats(t):
             "from_high": (last / hi - 1) * 100, "from_low": (last / lo - 1) * 100, "dollar_vol_20d": dv}
 
 
+def close_on(t, day):
+    """Daily close on (or just before) a date, from Yahoo's chart API (timestamps kept here)."""
+    d = indicators._get_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=6mo&interval=1d",
+                             {"User-Agent": "Mozilla/5.0"})
+    try:
+        res = d["chart"]["result"][0]
+        ts, cl = res["timestamp"], res["indicators"]["quote"][0]["close"]
+    except (TypeError, KeyError, IndexError):
+        return None
+    best = None
+    for x, c in zip(ts, cl):
+        if c is not None and datetime.fromtimestamp(x, timezone.utc).date().isoformat() <= day:
+            best = c
+    return best
+
+
 # ---------------- insiders ----------------
 def insider_summary(t, cik):
     since = (date.today() - timedelta(days=90)).isoformat()
@@ -152,18 +168,33 @@ def insider_summary(t, cik):
     return s
 
 
+def _doc_text(url):
+    t = monitor.get(url, as_json=False)
+    t = t.decode("utf-8", "ignore") if isinstance(t, (bytes, bytearray)) else (t or "")
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t))
+
+
 def risk_flags(cik):
     cut = (date.today() - timedelta(days=180)).isoformat()
     out = set()
-    for f in monitor.filing_index(cik, 80):
+    fl = monitor.filing_index(cik, 80)
+    ipo_dates = [f["filed"] for f in fl if f["form"] in ("424B4", "424B1")]
+    for f in fl:
         if (f["filed"] or "") < cut:
             continue
         items = {x.strip() for x in f["items"].split(",")}
         if f["form"].startswith("8-K") and "3.01" in items:
-            out.add("delisting notice")
+            # item 3.01 also covers a voluntary move to another exchange (QBTS left the NYSE, 2026-07-14)
+            if re.search(r"voluntar\w* (to )?(withdraw|transfer|delist)", _doc_text(f["url"]), re.I):
+                out.add("voluntary listing transfer (not a risk)")
+            else:
+                out.add("delisting notice")
         if f["form"].startswith("8-K") and {"5.03", "3.03"} <= items:
-            out.add("reverse-split charter change")
-        if f["form"] in ("S-1", "S-1/A", "S-3", "S-3/A", "F-1", "F-3") or f["form"].startswith("424B"):
+            # charter amendments filed right after an IPO are not reverse splits (ANT, SPCX)
+            if not any(0 <= (date.fromisoformat(f["filed"]) - date.fromisoformat(d)).days <= 45 for d in ipo_dates):
+                out.add("reverse-split charter change")
+        if (f["form"] in ("S-3", "S-3/A", "F-3") or f["form"].startswith("424B") and f["form"] not in ("424B4", "424B1")
+                or f["form"] in ("S-1", "S-1/A", "F-1") and not ipo_dates):
             out.add("share offering registered/priced")
         if f["form"] in ("NT 10-K", "NT 10-Q"):
             out.add("late filing")
@@ -198,6 +229,11 @@ def score(r):
     if ins.get("sell_usd_unplanned", 0) > max(1_000_000, 3 * ins.get("buy_usd", 0)):
         add(-2, f"insiders sold ${ins['sell_usd_unplanned']:,.0f} outside trading plans")
     lbp = ins.get("last_buy_price")
+    mkt = r.get("close_on_last_buy")
+    if lbp and mkt and abs(lbp / mkt - 1) > 0.15:
+        add(-2, f"latest insider 'buy' at ${lbp:,.2f} vs market close ${mkt:,.2f} that day: off-market "
+                "(private placement / negotiated deal?), not an open-market signal; verify the filing")
+        lbp = None
     if lbp and now and 1 / 3 < now / lbp < 3:
         gap = (now / lbp - 1) * 100
         r["vs_last_buy"] = gap
@@ -266,6 +302,9 @@ def research(t, tmap, cdb, now):
         r["name"], r["cik"] = name, cik
         try:
             r["insiders"] = insider_summary(t, cik)
+            d = r["insiders"].get("last_buy_date")
+            if d:
+                r["close_on_last_buy"] = close_on(t, d)
         except Exception as e:
             r["insiders"] = {"error": str(e)[:100]}
         try:
