@@ -360,11 +360,14 @@ def main():
         lines.append(f"- **{t}** ({name}):")
         # Compare with the MOST RECENT open-market buy, not the first: a founder still buying at higher prices
         # (BORR: $3.38 then $4.18) means the stock is near his latest conviction price, not "already ran".
-        buys = [r for r, _ in alerts if r["code"] == "P" and r["price"]]
+        buys = [r for r, _ in alerts if r["code"] == "P" and r["price"] > 0 and r["shares"] > 0]
+        day_shares = 0
         if buys:
             latest_day = max(r["date"] for r in buys)
             day = [r for r in buys if r["date"] == latest_day]
-            avg = sum(r["value"] for r in day) / sum(r["shares"] for r in day)
+            day_shares = sum(r["shares"] for r in day)
+        if day_shares > 0:  # filings with zero shares or no price would otherwise divide by zero and stop the run
+            avg = sum(r["value"] for r in day) / day_shares
             total = sum(r["value"] for r in buys)
             lines.append(f"  - 📌 Latest insider buy {latest_day} @ ${avg:,.2f}{vs_insider(t, avg)}; "
                          f"{len(buys)} buys totalling ${total:,.0f} in window")
