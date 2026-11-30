@@ -3528,6 +3528,27 @@
    "window_end": "2036-01-31",
    "window_start": "2036-01-01"
   },
+  "1b4aff90dff8dc8238725ff7": {
+   "accepted_at": "2026-11-30T22:45:19.000Z",
+   "accession": "0001085146-26-000958",
+   "category": "shareholder_meeting",
+   "certainty": "inferred",
+   "cik": 1564180,
+   "company": null,
+   "context": "Giveans\") and Tomasz \"Thomas\" Egeman (together with Mr.",
+   "date_text": "December 22, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "SCHEDULE 13D",
+   "id": "1b4aff90dff8dc8238725ff7",
+   "precision": "day",
+   "quote": "Giveans, the \"Nominees\"), for election as directors at the Issuer's 2026 annual meeting of limited partners, currently scheduled for December 22, 2026 (including any adjournment or postponement thereof or any special meeting held in lieu thereof, the \"Annual Meeting\"), in accordance with the Fourth Amended and Restated Agreement of Limited Partnership of the Issuer, dated September 10, 2021 (the \"Partnership Agreement\").",
+   "retrieved_at": "2026-11-30T23:21:08+00:00",
+   "section": "Item 4. Purpose of Transaction",
+   "symbol": "KNOP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000108514626000958/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "window_end": "2026-12-22",
+   "window_start": "2026-12-22"
+  },
   "1b79eeb93876348fcec46af1": {
    "accepted_at": "2026-07-27T20:08:03.000Z",
    "accession": "0001104659-26-087088",
@@ -30810,6 +30831,11 @@
    "at": "2026-11-30T17:09:34+00:00",
    "events": 0,
    "symbol": "MXF"
+  },
+  "0001085146-26-000958": {
+   "at": "2026-11-30T23:21:08+00:00",
+   "events": 1,
+   "symbol": "KNOP"
   },
   "0001104659-26-060735": {
    "at": "2026-11-30T18:07:45+00:00",

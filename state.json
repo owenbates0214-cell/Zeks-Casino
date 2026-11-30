@@ -1,11 +1,14 @@
 {
  "seen": [
   "13d:0000921895-26-003263",
+  "13d:0000921895-26-003268",
   "13d:0000947871-26-001052",
   "13d:0001072613-26-000934",
+  "13d:0001085146-26-000958",
   "13d:0001104659-26-132204",
   "13d:0001178913-26-005355",
   "13d:0001193125-26-476713",
+  "13d:0001193125-26-482346",
   "13d:0001213900-26-124667",
   "13d:0001493152-26-054322",
   "13d:0001493152-26-054496",
@@ -411,7 +414,9 @@
   "mkt:000162828026076150",
   "mkt:000162828026076221",
   "mkt:000166612026000044",
+  "mkt:000173354726000004",
   "mkt:000177068626000012",
+  "mkt:000190044526000008",
   "move:ANT:2026-11-30:up",
   "move:ARQQ:2026-11-30:up",
   "move:BE:2026-11-30:up",
@@ -424,6 +429,7 @@
   "news:Anthropic plans announcement around the security of post-quantum encryption - iTnews",
   "news:Anthropic plans announcement around the security of post-quantum encryption, sources say - Al Arabiya English",
   "news:Anthropic plans announcement around \u2018the security of post-quantum encryption\u2019, sources say - bdnews24.com",
+  "news:Anthropic\u2019s AI Finds Crack in Quantum-Proof Encryption Standards - WSJ",
   "news:At MIT, Dar\u00edo Gil SM \u201900, PhD \u201903 says, \u201cwe are in the middle of a computing revolution\u201d - MIT News",
   "news:Auburn physics students take on new questions in quantum materials and fusion - Auburn University",
   "news:CPI | EU Eyes Quantum Takeover Curbs to Protect Strategic Assets - PYMNTS.com",
@@ -451,6 +457,7 @@
   "news:Nvidia-Backed Riverlane Got More From Its Bank Than Its Customers - Business Model Analyst",
   "news:QTREX Chooses Not to Grant a Leading Quantum Computing Company Preferential Rights to Acquire QTREX - Yahoo Finance Sing",
   "news:Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference - The Malaysian Reserve",
+  "news:Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference - Yahoo Finance Singapore",
   "news:Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference | Corporate - EQS News",
   "news:Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027? - TradingView",
   "news:Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027? - Yahoo Finance",
@@ -471,6 +478,6 @@
   "news:WISeQey, Wecan and SEALSQ Bring Post-Quantum Readiness Solutions to the Financial Sector - Yahoo Finance",
   "news:Why Rigetti (RGTI) Stock Is Surging Toward New Highs\u2014And Is It Buyable at $26? - TradingKey"
  ],
- "market_last": "2026-11-30T17:19:34-05:00",
- "13d_last": "2026-11-30T17:16:29-05:00"
+ "market_last": "2026-11-30T18:19:14-05:00",
+ "13d_last": "2026-11-30T18:00:03-05:00"
 }
