@@ -1,72 +1,186 @@
 [
  {
-  "ticker": "LPG",
-  "price": 45.91,
-  "today": 0.27301517,
+  "ticker": "DINO",
+  "price": 88.48,
+  "today": 1.7596394,
   "prices": {
-   "ret_1m": -15.965617215642158,
-   "ret_3m": -8.17346138640611,
-   "ret_1y": 86.48539732612008,
-   "from_high": -21.197050796183103,
-   "from_low": 92.01838770140343,
-   "dollar_vol_20d": 27162577.971697234
+   "ret_1m": -20.92680404259042,
+   "ret_3m": -12.926879300591532,
+   "ret_1y": 66.8709877598007,
+   "from_high": -31.00288433128292,
+   "from_low": 92.84000962155095,
+   "dollar_vol_20d": 228326648.98366547
   },
   "tech": {
-   "close": 45.95000076293945,
-   "rsi": 38.90631932293946,
+   "close": 88.4749984741211,
+   "rsi": 30.94913677352791,
    "rsi_read": "neutral",
-   "macd": -1.7919643969064012,
-   "signal": -1.965693660206715,
-   "hist": 0.1737292633003138,
+   "macd": -6.817810066958046,
+   "signal": -6.1309254992226245,
+   "hist": -0.6868845677354214,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "HF Sinclair Corp",
+  "cik": 1915657,
+  "insiders": {
+   "buy_usd": 1108000.0,
+   "exec_buy_usd": 1108000.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 74876.4,
+   "sell_usd_unplanned": 74876.4,
+   "last_buy_date": "2026-10-29",
+   "last_buy_price": 110.8
+  },
+  "fund": {
+   "revenue_fy": 26869000000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -5.986703988803354,
+   "revenue_q": 10857000000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 49.731071576334294,
+   "net_income_fy": 579000000,
+   "net_income_q": 2015000000,
+   "cash": 3333000000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": -6.837287205689002,
+   "shares": 171371164
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": -20.144404332129962,
+  "score": 6,
+  "why": [
+   "+3 executives bought $1,108,000 on the open market (90d)",
+   "+2 price is -20.1% vs the latest insider buy (at or below their price)",
+   "+1 revenue growth +50% y/y"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "TEAM",
+  "price": 145.405,
+  "today": -0.3734143,
+  "prices": {
+   "ret_1m": -28.740814261592007,
+   "ret_3m": -25.09656290213259,
+   "ret_1y": -4.0506658632263655,
+   "from_high": -36.101224879662986,
+   "from_low": 154.48818645358654,
+   "dollar_vol_20d": 557368987.3318634
+  },
+  "tech": {
+   "close": 145.44000244140625,
+   "rsi": 35.664223818503814,
+   "rsi_read": "neutral",
+   "macd": -13.449148695279888,
+   "signal": -14.301660104262151,
+   "hist": 0.852511408982263,
    "trend": "bullish",
    "momentum": "rising",
    "cross": null,
-   "cross_days_ago": 2,
+   "cross_days_ago": 1,
    "cross_dir": "bullish"
   },
-  "name": "DORIAN LPG LTD.",
-  "cik": 1596993,
+  "name": "Atlassian Corp",
+  "cik": 1650372,
   "insiders": {
-   "buy_usd": 961460.0,
-   "exec_buy_usd": 961460.0,
+   "buy_usd": 21179618.6721,
+   "exec_buy_usd": 21179618.6721,
    "fund_buy_usd": 0,
+   "director_buy_usd": 0,
    "buyers": 1,
-   "sell_usd": 6711027.187,
-   "sell_usd_unplanned": 6711027.187,
-   "last_buy_date": "2026-11-13",
-   "last_buy_price": 48.073
+   "sell_usd": 3090781.5988,
+   "sell_usd_unplanned": 3090781.5988,
+   "last_buy_date": "2026-11-25",
+   "last_buy_price": 138.84784477611942
   },
   "fund": {
-   "revenue_fy": 389749215,
-   "revenue_fy_end": "2023-03-31",
-   "revenue_growth_fy": 42.129369472223054,
-   "revenue_q": 111562907,
-   "revenue_q_end": "2023-06-30",
-   "revenue_growth_q_yoy": 45.21934644093395,
-   "net_income_fy": 193700000,
-   "net_income_q": 213856959,
-   "cash": 578774436,
-   "cash_date": "2026-09-30",
-   "shares_change_1y": 0.292176728415261,
-   "shares": 42963277
+   "revenue_fy": 6572308000,
+   "revenue_fy_end": "2026-06-30",
+   "revenue_growth_fy": 26.019652929148517,
+   "revenue_q": 1772150000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 23.70571978837781,
+   "net_income_fy": -53800000,
+   "net_income_q": 90721000,
+   "cash": 1120504000,
+   "cash_date": "2026-09-30"
   },
   "risks": [],
-  "catalysts": [
-   {
-    "window": "2027-01-01..2027-01-01",
-    "category": "deployment",
-    "certainty": "estimated",
-    "quote": "For the North-East Atlantic ECA, the requirement is expected to apply to ships (i) contracted on or after January 1, 2027, (ii) in the absence of a building contract, constructed on or after July 1, 2",
-    "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm"
-   }
-  ],
-  "vs_last_buy": -4.49940715162358,
-  "score": 4,
+  "catalysts": [],
+  "vs_last_buy": 4.722547357111262,
+  "score": 5,
   "why": [
-   "+3 executives bought $961,460 on the open market (90d)",
-   "-2 insiders sold $6,711,027 outside trading plans",
-   "+2 price is -4.5% vs the latest insider buy (at or below their price)",
-   "+1 revenue growth +45% y/y"
+   "+3 executives bought $21,179,619 on the open market (90d)",
+   "+1 price is +4.7% vs the latest insider buy",
+   "+1 revenue growth +24% y/y"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "PRE",
+  "price": 10.66,
+  "today": 5.9642086,
+  "prices": {
+   "ret_1m": -43.83561588771203,
+   "ret_3m": -59.39047677176339,
+   "ret_1y": -27.77777993151378,
+   "from_high": -59.39047677176339,
+   "from_low": 21.13635927685045,
+   "dollar_vol_20d": 4327910.888256073
+  },
+  "tech": {
+   "close": 10.65999984741211,
+   "rsi": 32.550708507133976,
+   "rsi_read": "neutral",
+   "macd": -2.3918634704168173,
+   "signal": -2.103727972589962,
+   "hist": -0.2881354978268553,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 7,
+   "cross_dir": "bearish"
+  },
+  "name": "Prenetics Global Ltd",
+  "cik": 1876431,
+  "insiders": {
+   "buy_usd": 1264440.0,
+   "exec_buy_usd": 1264440.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 3,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-24",
+   "last_buy_price": 10.229148220293961
+  },
+  "fund": {
+   "revenue_fy": 21742675,
+   "revenue_fy_end": "2023-12-31",
+   "revenue_growth_fy": 65.16968717565032,
+   "net_income_fy": -49806000,
+   "cash": 52251000,
+   "cash_date": "2024-12-31",
+   "shares_change_1y": 29.95218887496838,
+   "shares": 16874089
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": 4.212000553978257,
+  "score": 5,
+  "why": [
+   "+3 executives bought $1,264,440 on the open market (90d)",
+   "+1 cluster: 3 different insiders bought",
+   "+1 price is +4.2% vs the latest insider buy",
+   "+1 revenue growth +65% y/y",
+   "-1 share count up 30% in a year (dilution)"
   ],
   "verdict": "STRONG CANDIDATE"
  },
@@ -75,20 +189,20 @@
   "price": 4.345,
   "today": 4.1966357,
   "prices": {
-   "ret_1m": 7.019700774108739,
-   "ret_3m": -3.013397953282948,
-   "ret_1y": 25.94202116341493,
-   "from_high": -34.2662677393699,
-   "from_low": 39.26281889632368,
-   "dollar_vol_20d": 35207989.95203078
+   "ret_1m": 6.9014780425294076,
+   "ret_3m": -3.1205373018105664,
+   "ret_1y": 25.802895286077753,
+   "from_high": -34.33888260680593,
+   "from_low": 39.10897777419131,
+   "dollar_vol_20d": 35212638.73672533
   },
   "tech": {
-   "close": 4.34499979019165,
-   "rsi": 65.54807562926734,
+   "close": 4.340199947357178,
+   "rsi": 65.46477224284297,
    "rsi_read": "neutral",
-   "macd": 0.027802715751325202,
-   "signal": -0.12114363223888651,
-   "hist": 0.14894634799021172,
+   "macd": 0.027419822305839947,
+   "signal": -0.12122021092798356,
+   "hist": 0.14864003323382352,
    "trend": "bullish",
    "momentum": "rising",
    "cross": null,
@@ -100,7 +214,8 @@
   "insiders": {
    "buy_usd": 86144625.0,
    "exec_buy_usd": 1673200.0,
-   "fund_buy_usd": 84471425.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 84471425.0,
    "buyers": 3,
    "sell_usd": 1869513.6505,
    "sell_usd_unplanned": 1869513.6505,
@@ -134,24 +249,2715 @@
   "verdict": "STRONG CANDIDATE"
  },
  {
-  "ticker": "QTUM",
-  "price": 124.02,
-  "today": 3.1351323,
+  "ticker": "URG",
+  "price": 0.5256,
+  "today": 7.0686507,
   "prices": {
-   "ret_1m": -12.05540559956695,
-   "ret_3m": -16.09774371258276,
-   "ret_1y": 15.207910210791242,
-   "from_high": -26.448800639791394,
-   "from_low": 21.500582958609794,
-   "dollar_vol_20d": 52609538.66590576
+   "ret_1m": -41.55555146417489,
+   "ret_3m": -62.95774374753553,
+   "ret_1y": -59.53845829371153,
+   "from_high": -74.95237872497825,
+   "from_low": 14.347828988316769,
+   "dollar_vol_20d": 8357940.549919265
   },
   "tech": {
-   "close": 124.125,
-   "rsi": 46.414515036042,
+   "close": 0.5260000228881836,
+   "rsi": 35.755111075094916,
    "rsi_read": "neutral",
-   "macd": -5.286250048377909,
-   "signal": -5.567215304570961,
-   "hist": 0.2809652561930527,
+   "macd": -0.10812703953825809,
+   "signal": -0.11263298044347521,
+   "hist": 0.004505940905217123,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "UR-ENERGY INC",
+  "cik": 1375205,
+  "insiders": {
+   "buy_usd": 337099.96,
+   "exec_buy_usd": 337099.96,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 2,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-11",
+   "last_buy_price": 0.6670645490220314
+  },
+  "fund": {
+   "revenue_fy": 8316000,
+   "revenue_fy_end": "2020-12-31",
+   "revenue_growth_fy": -74.21795070531701,
+   "revenue_q": 0,
+   "revenue_q_end": "2020-09-30",
+   "revenue_growth_q_yoy": -100.0,
+   "net_income_fy": -74898000,
+   "net_income_q": -17734000,
+   "cash": 50165000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 5.9879689206153275,
+   "shares": 398741181
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-11-01..2026-11-30",
+    "category": "debt_maturity",
+    "certainty": "estimated",
+    "quote": "During the third quarter, we also amended the inventory loan under which we previously borrowed 250,000 pounds of U\u2083O\u2088 by extending the maturity date for repayment from November 2026 to November 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "production",
+    "certainty": "estimated",
+    "quote": "We expect to spend approximately $4.6 million during the fourth quarter of 2026 and approximately $3.8 million in 2027 to finalize the production facility.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "Due to lower than expected production in 2026, we entered into these transactions to increase our ability to satisfy delivery commitments in the fourth quarter of 2026 and in 2027 from our inventory a",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm"
+   }
+  ],
+  "vs_last_buy": -21.20702550141954,
+  "score": 4,
+  "why": [
+   "+3 executives bought $337,100 on the open market (90d)",
+   "+2 price is -21.2% vs the latest insider buy (at or below their price)",
+   "-1 revenue shrinking -100% y/y"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "LPG",
+  "price": 45.96,
+  "today": 0.38221958,
+  "prices": {
+   "ret_1m": -15.874177499509212,
+   "ret_3m": -8.073542848944548,
+   "ret_1y": 86.68831631272344,
+   "from_high": -21.11130352147381,
+   "from_low": 92.22732726021208,
+   "dollar_vol_20d": 27169508.653894044
+  },
+  "tech": {
+   "close": 46.0,
+   "rsi": 39.192300373810255,
+   "rsi_read": "neutral",
+   "macd": -1.7879758537790593,
+   "signal": -1.9648959515812465,
+   "hist": 0.1769200978021872,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "DORIAN LPG LTD.",
+  "cik": 1596993,
+  "insiders": {
+   "buy_usd": 961460.0,
+   "exec_buy_usd": 961460.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 6711027.187,
+   "sell_usd_unplanned": 6711027.187,
+   "last_buy_date": "2026-11-13",
+   "last_buy_price": 48.073
+  },
+  "fund": {
+   "revenue_fy": 389749215,
+   "revenue_fy_end": "2023-03-31",
+   "revenue_growth_fy": 42.129369472223054,
+   "revenue_q": 111562907,
+   "revenue_q_end": "2023-06-30",
+   "revenue_growth_q_yoy": 45.21934644093395,
+   "net_income_fy": 193700000,
+   "net_income_q": 213856959,
+   "cash": 578774436,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 0.292176728415261,
+   "shares": 42963277
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-01-01",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "For the North-East Atlantic ECA, the requirement is expected to apply to ships (i) contracted on or after January 1, 2027, (ii) in the absence of a building contract, constructed on or after July 1, 2",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm"
+   }
+  ],
+  "vs_last_buy": -4.395398664531025,
+  "score": 4,
+  "why": [
+   "+3 executives bought $961,460 on the open market (90d)",
+   "-2 insiders sold $6,711,027 outside trading plans",
+   "+2 price is -4.4% vs the latest insider buy (at or below their price)",
+   "+1 revenue growth +45% y/y"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "TEN",
+  "price": 46.06,
+  "today": -0.51835394,
+  "prices": {
+   "ret_1m": -15.712711228107912,
+   "ret_3m": 8.360844437190917,
+   "ret_1y": 90.0910200653549,
+   "from_high": -18.537236787586707,
+   "from_low": 111.63059250281049,
+   "dollar_vol_20d": 15413103.783322524
+  },
+  "tech": {
+   "close": 45.94499969482422,
+   "rsi": 46.70210756227503,
+   "rsi_read": "neutral",
+   "macd": -1.1301969912067307,
+   "signal": -1.3285110849490434,
+   "hist": 0.19831409374231268,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "TSAKOS ENERGY NAVIGATION LTD",
+  "cik": 1166663,
+  "insiders": {
+   "buy_usd": 853966.0000000001,
+   "exec_buy_usd": 853966.0000000001,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 796014.0,
+   "sell_usd_unplanned": 796014.0,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 42.6983
+  },
+  "fund": {
+   "revenue_fy": 798689000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -0.6681085141550192,
+   "revenue_q": 298405000,
+   "revenue_q_end": "2026-06-30",
+   "revenue_growth_q_yoy": 54.366842723308274,
+   "net_income_fy": 160904000,
+   "net_income_q": 139300000,
+   "cash": 463989000,
+   "cash_date": "2026-06-30",
+   "shares_change_1y": 0.0,
+   "shares": 30127603
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "As at June 30, 2026, the Company had twenty vessels under construction and the remaining yard installments to be paid for those vessels amounted to $2.2 billion ($228.3 million in the second half of 2",
+    "url": "https://www.sec.gov/Archives/edgar/data/1166663/000119312526394366/d67788d6k.htm"
+   }
+  ],
+  "vs_last_buy": 7.873147174477668,
+  "score": 4,
+  "why": [
+   "+3 executives bought $853,966 on the open market (90d)",
+   "+1 revenue growth +54% y/y"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "KNOP",
+  "price": 9.09,
+  "today": 0.72022754,
+  "prices": {
+   "ret_1m": -8.147776273799511,
+   "ret_3m": -15.972225472269663,
+   "ret_1y": -8.885544432653314,
+   "from_high": -21.360486661492807,
+   "from_low": 23.975404323049876,
+   "dollar_vol_20d": 1545441.992118168
+  },
+  "tech": {
+   "close": 9.074999809265137,
+   "rsi": 50.56742408043298,
+   "rsi_read": "neutral",
+   "macd": -0.22458017031266664,
+   "signal": -0.34957829173076893,
+   "hist": 0.12499812141810229,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 3,
+   "cross_dir": "bullish"
+  },
+  "name": "KNOT Offshore Partners LP",
+  "cik": 1564180,
+  "insiders": {
+   "buy_usd": 78363368.03999999,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 78363368.03999999,
+   "buyers": 1,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 12.5
+  },
+  "fund": {
+   "revenue_fy": 269306000,
+   "revenue_fy_end": "2021-12-31",
+   "revenue_growth_fy": -3.3293727856530064,
+   "revenue_q": 63788000,
+   "revenue_q_end": "2022-06-30",
+   "revenue_growth_q_yoy": -4.096943454662993,
+   "net_income_fy": 23259000,
+   "net_income_q": 3411000,
+   "cash": 95255000,
+   "cash_date": "2026-06-30",
+   "shares_change_1y": 0.0,
+   "shares": 34045081
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-01-31",
+    "category": "debt_maturity",
+    "certainty": "conditional",
+    "quote": "As of September 9, 2026, we believe our sources of funds (assuming the current contracted rates are earned from our existing charters), including the undrawn portion of our revolving credit facilities",
+    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926106128/knop-20260630x6k.htm"
+   }
+  ],
+  "vs_last_buy": -27.280000000000005,
+  "score": 4,
+  "why": [
+   "+2 directors / founders bought $78,363,368 personally (90d)",
+   "+2 price is -27.3% vs the latest insider buy (at or below their price)"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "CSTM",
+  "price": 20.92,
+  "today": 0.23957467,
+  "prices": {
+   "ret_1m": -12.905913082394438,
+   "ret_3m": -20.84752238085602,
+   "ret_1y": 23.860277278135488,
+   "from_high": -42.13001606288225,
+   "from_low": 23.860277278135488,
+   "dollar_vol_20d": 30474966.798110485
+  },
+  "tech": {
+   "close": 20.920000076293945,
+   "rsi": 40.541019645297425,
+   "rsi_read": "neutral",
+   "macd": -0.9226580436021692,
+   "signal": -0.9255263165959255,
+   "hist": 0.00286827299375636,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "CONSTELLIUM SE",
+  "cik": 1563411,
+  "insiders": {
+   "buy_usd": 42138.0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 42138.0,
+   "buyers": 1,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-02",
+   "last_buy_price": 23.41
+  },
+  "fund": {
+   "revenue_fy": 8449000000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 15.187457396046344,
+   "revenue_q": 2639000000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 21.837488457987074,
+   "net_income_fy": 273000000,
+   "net_income_q": 117000000,
+   "cash": 158000000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": -2.3694723128356743,
+   "shares": 134536604
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": -10.636480136693717,
+  "score": 3,
+  "why": [
+   "+2 price is -10.6% vs the latest insider buy (at or below their price)",
+   "+1 revenue growth +22% y/y"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "WRD",
+  "price": 3.295,
+  "today": 4.2721515,
+  "prices": {
+   "ret_1m": -24.426606068977552,
+   "ret_3m": -42.79513983745814,
+   "ret_1y": -61.23529322007123,
+   "from_high": -66.75075552948269,
+   "from_low": 13.816929119267773,
+   "dollar_vol_20d": 10495523.281946564
+  },
+  "tech": {
+   "close": 3.2950000762939453,
+   "rsi": 37.9402640295218,
+   "rsi_read": "neutral",
+   "macd": -0.3953418027665756,
+   "signal": -0.34247963303486745,
+   "hist": -0.05286216973170815,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 7,
+   "cross_dir": "bearish"
+  },
+  "name": "WeRide Inc.",
+  "cik": 1867729,
+  "insiders": {
+   "buy_usd": 593911.9493999999,
+   "exec_buy_usd": 593911.9493999999,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-24",
+   "last_buy_price": 0.9932999999999998
+  },
+  "fund": {},
+  "risks": [],
+  "catalysts": [],
+  "score": 3,
+  "why": [
+   "+3 executives bought $593,912 on the open market (90d)"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "GLXY",
+  "price": 11.89,
+  "today": 1.7108706,
+  "prices": {
+   "ret_1m": -34.36293342869025,
+   "ret_3m": -51.62601856098301,
+   "ret_1y": -52.01612909428164,
+   "from_high": -65.31623683409714,
+   "from_low": 6.06060013652332,
+   "dollar_vol_20d": 132297809.44677229
+  },
+  "tech": {
+   "close": 11.899999618530273,
+   "rsi": 39.179502828230504,
+   "rsi_read": "neutral",
+   "macd": -1.58886303968859,
+   "signal": -1.6183854212323836,
+   "hist": 0.029522381543793497,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Galaxy Digital Inc.",
+  "cik": 1859392,
+  "insiders": {
+   "buy_usd": 16327910.928,
+   "exec_buy_usd": 15957785.928,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 370125.0,
+   "buyers": 3,
+   "sell_usd": 332384.79000000004,
+   "sell_usd_unplanned": 332384.79000000004,
+   "last_buy_date": "2026-11-25",
+   "last_buy_price": 10.936812720595462
+  },
+  "fund": {
+   "revenue_fy": 60243860000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 41.739476618166904,
+   "revenue_q": 10014578000,
+   "revenue_q_end": "2026-03-31",
+   "revenue_growth_q_yoy": -22.628115740236765,
+   "net_income_fy": -241349000,
+   "net_income_q": 322772000,
+   "cash": 1324759000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": 8.715402775523074,
+  "score": 3,
+  "why": [
+   "+3 executives bought $15,957,786 on the open market (90d)",
+   "+1 cluster: 3 different insiders bought",
+   "-1 revenue shrinking -23% y/y"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "MED",
+  "price": 11.65,
+  "today": 0.0,
+  "prices": {
+   "ret_1m": -4.934751098008938,
+   "ret_3m": -3.995062575252084,
+   "ret_1y": 8.519552899001258,
+   "from_high": -12.82722638195577,
+   "from_low": 23.33333299694027,
+   "dollar_vol_20d": 1421867.2274408818
+  },
+  "tech": {
+   "close": 11.654999732971191,
+   "rsi": 38.74438629073519,
+   "rsi_read": "neutral",
+   "macd": -0.1717207502681024,
+   "signal": -0.03451963508784333,
+   "hist": -0.13720111518025907,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 9,
+   "cross_dir": "bearish"
+  },
+  "name": "MEDIFAST INC",
+  "cik": 910329,
+  "insiders": {
+   "buy_usd": 1543288.1076,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 1543288.1076,
+   "buyers": 1,
+   "sell_usd": 226288.766,
+   "sell_usd_unplanned": 226288.766,
+   "last_buy_date": "2026-11-23",
+   "last_buy_price": 11.9897
+  },
+  "fund": {
+   "revenue_fy": 385788000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -35.9648642323263,
+   "revenue_q": 72048000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": -19.417508304533104,
+   "net_income_fy": -19000000,
+   "net_income_q": -17511000,
+   "cash": 58372000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 1.740690091129582,
+   "shares": 11182597
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": -2.83326521931323,
+  "score": 3,
+  "why": [
+   "+2 directors / founders bought $1,543,288 personally (90d)",
+   "+2 price is -2.8% vs the latest insider buy (at or below their price)",
+   "-1 revenue shrinking -19% y/y"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "ADTN",
+  "price": 4.91,
+  "today": 7.6754365,
+  "prices": {
+   "ret_1m": -29.250723243097287,
+   "ret_3m": -36.64516325919859,
+   "ret_1y": -37.926675826441404,
+   "from_high": -74.6907219383539,
+   "from_low": 23.057639991890188,
+   "dollar_vol_20d": 10392253.696120357
+  },
+  "tech": {
+   "close": 4.909999847412109,
+   "rsi": 46.82524679708958,
+   "rsi_read": "neutral",
+   "macd": -0.44129419696567407,
+   "signal": -0.5416187381602063,
+   "hist": 0.10032454119453227,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 4,
+   "cross_dir": "bullish"
+  },
+  "name": "ADTRAN Holdings, Inc.",
+  "cik": 926282,
+  "insiders": {
+   "buy_usd": 1694016.448,
+   "exec_buy_usd": 1694016.448,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 2,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-09",
+   "last_buy_price": 4.298
+  },
+  "fund": {
+   "revenue_fy": 1083807000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 17.45784203225247,
+   "revenue_q": 281167000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 0.6198221411061633,
+   "net_income_fy": -45656000,
+   "net_income_q": -9228000,
+   "cash": 64627000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 1.7222902867273904,
+   "shares": 81495825
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "The payment of all benefits to each Plan's participants and beneficiaries will be in the form of lump sum or installment distributions which are expected to occur prior to December 31, 2026, but can o",
+    "url": "https://www.sec.gov/Archives/edgar/data/926282/000119312526331632/adtn-20260630.htm"
+   }
+  ],
+  "vs_last_buy": 14.239181014425316,
+  "score": 3,
+  "why": [
+   "+3 executives bought $1,694,016 on the open market (90d)"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "COHR",
+  "price": 242.8,
+  "today": 8.395281,
+  "prices": {
+   "ret_1m": 2.3817527474117917,
+   "ret_3m": -12.583231884505297,
+   "ret_1y": 48.5443395212156,
+   "from_high": -43.10712671103316,
+   "from_low": 48.5443395212156,
+   "dollar_vol_20d": 2176850767.062381
+  },
+  "tech": {
+   "close": 242.8699951171875,
+   "rsi": 55.317025890500325,
+   "rsi_read": "neutral",
+   "macd": -6.650609561398255,
+   "signal": -11.5333679566777,
+   "hist": 4.8827583952794456,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "COHERENT CORP.",
+  "cik": 820318,
+  "insiders": {
+   "buy_usd": 51091858.845699996,
+   "exec_buy_usd": 997400.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 50094458.845699996,
+   "buyers": 3,
+   "sell_usd": 8157141.9487000005,
+   "sell_usd_unplanned": 8157141.9487000005,
+   "last_buy_date": "2026-11-24",
+   "last_buy_price": 195.39803065856526
+  },
+  "fund": {
+   "revenue_fy": 7118181000,
+   "revenue_fy_end": "2026-06-30",
+   "revenue_growth_fy": 22.513599128416573,
+   "revenue_q": 2370324000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 49.88977967317112,
+   "net_income_fy": 787000000,
+   "net_income_q": 384673000,
+   "cash": 1552929000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 25.328758115523044,
+   "shares": 196958669
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "commercial_launch",
+    "certainty": "estimated",
+    "quote": "Fifty percent of the award is tied to the public demonstration of specific products by the end of calendar 2026, with the remaining 50% tied to the commercialization of the same products by the end of",
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000110465926114847/tm264288-6_def14a.htm"
+   }
+  ],
+  "vs_last_buy": 24.25918479406992,
+  "score": 3,
+  "why": [
+   "+3 executives bought $997,400 on the open market (90d)",
+   "+1 cluster: 3 different insiders bought",
+   "-1 already +24% above the latest insider buy",
+   "+1 revenue growth +50% y/y",
+   "-1 share count up 25% in a year (dilution)"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "DXYZ",
+  "price": 24.83,
+  "today": 2.307373,
+  "prices": {
+   "ret_1m": -7.2975056522733395,
+   "ret_3m": -22.704642829538834,
+   "ret_1y": 9.164831140539142,
+   "from_high": -65.13896711231799,
+   "from_low": 17.53431174093636,
+   "dollar_vol_20d": 38158704.14943962
+  },
+  "tech": {
+   "close": 24.834999084472656,
+   "rsi": 44.70241580593112,
+   "rsi_read": "neutral",
+   "macd": -0.9928531574898116,
+   "signal": -1.0270605528992531,
+   "hist": 0.03420739540944151,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Destiny Tech100 Inc.",
+  "cik": 1843974,
+  "insiders": {
+   "buy_usd": 10802197.1356,
+   "exec_buy_usd": 1792343.6356,
+   "fund_buy_usd": 9009853.5,
+   "director_buy_usd": 0,
+   "buyers": 3,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-25",
+   "last_buy_price": 23.35
+  },
+  "fund": {},
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "vs_last_buy": 6.338329764453943,
+  "score": 3,
+  "why": [
+   "+3 executives bought $1,792,344 on the open market (90d)",
+   "+1 cluster: 3 different insiders bought",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "PLTR",
+  "price": 172.07,
+  "today": -0.05807681,
+  "prices": {
+   "ret_1m": -12.421339589939262,
+   "ret_3m": -7.70361698295482,
+   "ret_1y": 2.705831710566775,
+   "from_high": -17.71250865218217,
+   "from_low": 60.363576542488026,
+   "dollar_vol_20d": 4062109215.0045853
+  },
+  "tech": {
+   "close": 172.02200317382812,
+   "rsi": 51.43247880769438,
+   "rsi_read": "neutral",
+   "macd": -5.142568429395254,
+   "signal": -6.980995203924623,
+   "hist": 1.8384267745293688,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "Palantir Technologies Inc.",
+  "cik": 1321655,
+  "insiders": {
+   "buy_usd": 122253519.3377,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 122253519.3377,
+   "buyers": 1,
+   "sell_usd": 225834291.9928,
+   "sell_usd_unplanned": 225834291.9928,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 143.81075089718857
+  },
+  "fund": {
+   "revenue_fy": 4475446000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 56.183390932215495,
+   "revenue_q": 2313411000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 95.87051643733086,
+   "net_income_fy": 1625033000,
+   "net_income_q": 1128012000,
+   "cash": 3619414000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": 19.650303559720772,
+  "score": 3,
+  "why": [
+   "+2 directors / founders bought $122,253,519 personally (90d)",
+   "+1 revenue growth +96% y/y"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "DAR",
+  "price": 49.08,
+  "today": 0.38863254,
+  "prices": {
+   "ret_1m": -11.006345470318612,
+   "ret_3m": -25.93933255285633,
+   "ret_1y": 33.47838243143635,
+   "from_high": -28.182609802332358,
+   "from_low": 42.798962340157566,
+   "dollar_vol_20d": 122381010.00064392
+  },
+  "tech": {
+   "close": 49.08000183105469,
+   "rsi": 36.51692285899919,
+   "rsi_read": "neutral",
+   "macd": -2.253593776859617,
+   "signal": -2.094276263304268,
+   "hist": -0.15931751355534907,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 3,
+   "cross_dir": "bearish"
+  },
+  "name": "DARLING INGREDIENTS INC.",
+  "cik": 916540,
+  "insiders": {
+   "buy_usd": 25595.0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 25595.0,
+   "buyers": 1,
+   "sell_usd": 341000.0,
+   "sell_usd_unplanned": 341000.0,
+   "last_buy_date": "2026-11-10",
+   "last_buy_price": 51.19
+  },
+  "fund": {
+   "revenue_fy": 6135877000,
+   "revenue_fy_end": "2026-01-03",
+   "revenue_growth_fy": 7.361139422677354,
+   "revenue_q": 1791116000,
+   "revenue_q_end": "2026-10-03",
+   "revenue_growth_q_yoy": 14.523973027546644,
+   "net_income_fy": 62804000,
+   "net_income_q": 266986000,
+   "cash": 121716000,
+   "cash_date": "2026-10-03",
+   "shares_change_1y": -2.055185234311574,
+   "shares": 154935065
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": -4.121898808361002,
+  "score": 2,
+  "why": [
+   "+2 price is -4.1% vs the latest insider buy (at or below their price)"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "UPST",
+  "price": 17.525,
+  "today": -0.31285724,
+  "prices": {
+   "ret_1m": -29.42833905409944,
+   "ret_3m": -38.877264643954945,
+   "ret_1y": -60.393128442309774,
+   "from_high": -65.42406228234312,
+   "from_low": 11.941257071866618,
+   "dollar_vol_20d": 108256428.63281813
+  },
+  "tech": {
+   "close": 17.530000686645508,
+   "rsi": 37.174215867952114,
+   "rsi_read": "neutral",
+   "macd": -1.6513586314386828,
+   "signal": -1.6098605192757132,
+   "hist": -0.041498112162969614,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Upstart Holdings, Inc.",
+  "cik": 1647639,
+  "insiders": {
+   "buy_usd": 5066953.0,
+   "exec_buy_usd": 4115965.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 950988.0,
+   "buyers": 2,
+   "sell_usd": 6680273.797499999,
+   "sell_usd_unplanned": 6680273.797499999,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 15.8498
+  },
+  "fund": {
+   "revenue_fy": 907272000,
+   "revenue_fy_end": "2022-12-31",
+   "revenue_growth_fy": 13.228542011169697,
+   "revenue_q": 146755000,
+   "revenue_q_end": "2023-09-30",
+   "revenue_growth_q_yoy": -18.17304904431608,
+   "net_income_fy": 53601000,
+   "net_income_q": 36578000,
+   "cash": 461484000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 1.6674197003563318,
+   "shares": 98908658
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": 10.569218539035186,
+  "score": 2,
+  "why": [
+   "+3 executives bought $4,115,965 on the open market (90d)",
+   "-1 revenue shrinking -18% y/y"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "SJT",
+  "price": 4.88,
+  "today": -2.4975023,
+  "prices": {
+   "ret_1m": 43.82352145072932,
+   "ret_3m": 77.17390881819624,
+   "ret_1y": -13.297872655222964,
+   "from_high": -20.8737863703116,
+   "from_low": 102.06610381493357,
+   "dollar_vol_20d": 1422340.3823901892
+  },
+  "tech": {
+   "close": 4.889999866485596,
+   "rsi": 61.98233548787067,
+   "rsi_read": "neutral",
+   "macd": 0.33345748983983636,
+   "signal": 0.27299208633945515,
+   "hist": 0.06046540350038121,
+   "trend": "bullish",
+   "momentum": "falling",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "SAN JUAN BASIN ROYALTY TRUST",
+  "cik": 319655,
+  "insiders": {
+   "buy_usd": 8197613.33,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 8197613.33,
+   "buyers": 1,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 4.51
+  },
+  "fund": {},
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": 8.203991130820398,
+  "score": 2,
+  "why": [
+   "+2 directors / founders bought $8,197,613 personally (90d)"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "MXF",
+  "price": 20.55,
+  "today": 0.5873663,
+  "prices": {
+   "ret_1m": 2.03574905579611,
+   "ret_3m": -5.430282236694161,
+   "ret_1y": 5.8732581072144185,
+   "from_high": -9.907936351582315,
+   "from_low": 5.8732581072144185,
+   "dollar_vol_20d": 830717.8242301941
+  },
+  "tech": {
+   "close": 20.549999237060547,
+   "rsi": 51.25655996045994,
+   "rsi_read": "neutral",
+   "macd": -0.09346876418722871,
+   "signal": -0.05738059912534836,
+   "hist": -0.03608816506188035,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 6,
+   "cross_dir": "bearish"
+  },
+  "name": "MEXICO FUND INC",
+  "cik": 65433,
+  "insiders": {
+   "buy_usd": 10418776.23,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 10401831.14,
+   "director_buy_usd": 16945.09,
+   "buyers": 2,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-25",
+   "last_buy_price": 20.146532429747374
+  },
+  "fund": {},
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": 2.0026650822395853,
+  "score": 2,
+  "why": [
+   "+1 funds/10% owners/directors bought $10,401,831 (weaker than executives)",
+   "+1 price is +2.0% vs the latest insider buy"
+  ],
+  "verdict": "CANDIDATE (buy on dips)"
+ },
+ {
+  "ticker": "ATRO",
+  "price": 61.275,
+  "today": 2.1250026,
+  "prices": {
+   "ret_1m": -2.552480144677005,
+   "ret_3m": -16.825026403070233,
+   "ret_1y": 44.4545146819026,
+   "from_high": -34.43017279089221,
+   "from_low": 51.91447024342632,
+   "dollar_vol_20d": 35880450.43051796
+  },
+  "tech": {
+   "close": 61.275001525878906,
+   "rsi": 53.50608647082274,
+   "rsi_read": "neutral",
+   "macd": -0.8050742762539116,
+   "signal": -1.382681264366621,
+   "hist": 0.5776069881127095,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "ASTRONICS CORP",
+  "cik": 8063,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 862128000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 8.385695212376753,
+   "revenue_q": 271679000,
+   "revenue_q_end": "2026-10-03",
+   "revenue_growth_q_yoy": 28.485625239421708,
+   "net_income_fy": 29359000,
+   "net_income_q": 52204000,
+   "cash": 7925000,
+   "cash_date": "2026-10-03",
+   "shares_change_1y": 1.2324910243588727,
+   "shares": 32282681
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-12-09..2026-12-09",
+    "category": "debt_maturity",
+    "certainty": "confirmed",
+    "quote": "The decision of the Court of Appeal on validity is due on December 9, 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/8063/000162828026073081/atro-20261003.htm"
+   }
+  ],
+  "score": 1,
+  "why": [
+   "+1 revenue growth +28% y/y"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "EVC",
+  "price": 9.35,
+  "today": 2.1858008,
+  "prices": {
+   "ret_1m": 49.122813555225605,
+   "ret_3m": 17.02128472228024,
+   "ret_1y": 231.5603050641883,
+   "from_high": -30.637977010505413,
+   "from_low": 242.49085407123738,
+   "dollar_vol_20d": 15050344.400248338
+  },
+  "tech": {
+   "close": 9.350000381469727,
+   "rsi": 61.28235456186168,
+   "rsi_read": "neutral",
+   "macd": 0.48815935879161465,
+   "signal": 0.5074107851938507,
+   "hist": -0.019251426402236094,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bearish"
+  },
+  "name": "ENTRAVISION COMMUNICATIONS CORP",
+  "cik": 1109116,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 293964.99999999994,
+   "sell_usd_unplanned": 293964.99999999994
+  },
+  "fund": {
+   "revenue_fy": 447594000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 22.64596600063571,
+   "revenue_q": 226310000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 87.60673132719887,
+   "net_income_fy": -79000000,
+   "net_income_q": 9016000,
+   "cash": 87349000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "The transaction is subject to regulatory approval and other customary conditions, and is expected to close in the fourth quarter of 2026 or the first quarter of 2027 . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109116/000119312526449765/evc-20261103.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "The transaction is subject to regulatory approval and other customary conditions, and is expected to close in the fourth quarter of 2026 or the first quarter of 2027. . . . 24 . . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109116/000119312526449824/evc-20260930.htm"
+   },
+   {
+    "window": "2027-01-01..2027-03-31",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "The transaction is subject to regulatory approval and other customary conditions, and is expected to close in the fourth quarter of 2026 or the first quarter of 2027. . . . 24 . . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109116/000119312526449824/evc-20260930.htm"
+   }
+  ],
+  "score": 1,
+  "why": [
+   "+1 revenue growth +88% y/y"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "MYRG",
+  "price": 277.4264,
+  "today": 2.2167156,
+  "prices": {
+   "ret_1m": -1.969472932310068,
+   "ret_3m": -4.8018739899076905,
+   "ret_1y": 27.75795505378276,
+   "from_high": -44.63983619052352,
+   "from_low": 30.76898401275883,
+   "dollar_vol_20d": 77887590.98778076
+  },
+  "tech": {
+   "close": 277.4263916015625,
+   "rsi": 52.12425155180249,
+   "rsi_read": "neutral",
+   "macd": -3.5477909418484614,
+   "signal": -4.845336605895223,
+   "hist": 1.297545664046762,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "MYR GROUP INC.",
+  "cik": 700923,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 3657889000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 8.791597393443151,
+   "revenue_q": 1259032000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 32.473905723905716,
+   "net_income_fy": 118416000,
+   "net_income_q": 60005000,
+   "cash": 26010000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 0.3039006923606813,
+   "shares": 15570008
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 1,
+  "why": [
+   "+1 revenue growth +32% y/y"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "TRX",
+  "price": null,
+  "today": null,
+  "prices": {
+   "ret_1m": -22.882352116198668,
+   "ret_3m": -30.999999686291336,
+   "ret_1y": 4.879999160766602,
+   "from_high": -63.91743258632858,
+   "from_low": 15.676468445871139,
+   "dollar_vol_20d": 1236366.920229584
+  },
+  "tech": {
+   "close": 0.7865999937057495,
+   "rsi": 41.227225518237645,
+   "rsi_read": "neutral",
+   "macd": -0.0773479084757519,
+   "signal": -0.07943177795325876,
+   "hist": 0.0020838694775068556,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "TRX GOLD Corp",
+  "cik": 1173643,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 57613000,
+   "revenue_fy_end": "2025-08-31",
+   "revenue_growth_fy": 39.98007677729725,
+   "revenue_q": 25117000,
+   "revenue_q_end": "2025-11-30",
+   "revenue_growth_q_yoy": 100.48690932311621,
+   "net_income_fy": 6566000,
+   "net_income_q": -496000,
+   "cash": 9162000,
+   "cash_date": "2025-11-30",
+   "shares_change_1y": 1.667135418781296,
+   "shares": 284861895
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 1,
+  "why": [
+   "+1 revenue growth +100% y/y"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "EDRY",
+  "price": 37.295,
+  "today": -1.0480247,
+  "prices": {
+   "ret_1m": -16.733651693192396,
+   "ret_3m": -24.350915322308264,
+   "ret_1y": 197.1712956345502,
+   "from_high": -48.09325127212325,
+   "from_low": 197.1712956345502,
+   "dollar_vol_20d": 3614830.005130768
+  },
+  "tech": {
+   "close": 37.29499816894531,
+   "rsi": 45.036944613983465,
+   "rsi_read": "neutral",
+   "macd": -2.5970251384617313,
+   "signal": -3.1343550914249745,
+   "hist": 0.5373299529632432,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "EuroDry Ltd.",
+  "cik": 1731388,
+  "insiders": {
+   "buy_usd": 252824.165,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 252824.165,
+   "buyers": 1,
+   "sell_usd": 256734.59999999998,
+   "sell_usd_unplanned": 256734.59999999998,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 33.6221
+  },
+  "fund": {
+   "revenue_fy": 74569867,
+   "revenue_fy_end": "2022-12-31",
+   "revenue_growth_fy": 8.850426941271717,
+   "net_income_fy": 33542671,
+   "cash": 25617371,
+   "cash_date": "2026-06-30",
+   "shares_change_1y": 2.258820099925818,
+   "shares": 2890547
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "vs_last_buy": 10.92406482640882,
+  "score": 1,
+  "why": [
+   "+2 directors / founders bought $252,824 personally (90d)",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "CAMT",
+  "price": 102.685,
+  "today": 3.5339758,
+  "prices": {
+   "ret_1m": -18.935028781133887,
+   "ret_3m": -23.36940480701959,
+   "ret_1y": -2.575905055009453,
+   "from_high": -50.50371433747283,
+   "from_low": 15.117714205950206,
+   "dollar_vol_20d": 56090231.754125975
+  },
+  "tech": {
+   "close": 102.68499755859375,
+   "rsi": 46.39989080610534,
+   "rsi_read": "neutral",
+   "macd": -7.170451086501757,
+   "signal": -8.83249894864866,
+   "hist": 1.6620478621469026,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 4,
+   "cross_dir": "bullish"
+  },
+  "name": "CAMTEK LTD",
+  "cik": 1109138,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 496072000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 15.571459856395343,
+   "revenue_q": 67450000,
+   "revenue_q_end": "2021-06-30",
+   "revenue_growth_q_yoy": 82.29729729729729,
+   "net_income_fy": 50722000,
+   "net_income_q": 15652000,
+   "cash": 177848000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": 0.8335154776620834,
+   "shares": 45828133
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "guidance",
+    "certainty": "estimated",
+    "quote": "Expects revenues of ~$180 million in Q4 2026; . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm"
+   }
+  ],
+  "score": 1,
+  "why": [
+   "+1 revenue growth +82% y/y"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "KDK",
+  "price": 1.46,
+  "today": 14.960634,
+  "prices": {
+   "ret_1m": 14.06250552972792,
+   "ret_3m": -61.37566007414061,
+   "ret_1y": -75.37942528817891,
+   "from_high": -86.6300363741163,
+   "from_low": 70.96019735698758,
+   "dollar_vol_20d": 7405352.581141472
+  },
+  "tech": {
+   "close": 1.4600000381469727,
+   "rsi": 56.935024275072166,
+   "rsi_read": "neutral",
+   "macd": -0.08905821091294697,
+   "signal": -0.1634578495092561,
+   "hist": 0.07439963859630913,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Kodiak AI, Inc.",
+  "cik": 1853138,
+  "insiders": {
+   "buy_usd": 2213400.0,
+   "exec_buy_usd": 2213400.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 93285.92,
+   "sell_usd_unplanned": 93285.92,
+   "last_buy_date": "2026-11-24",
+   "last_buy_price": 1.1067
+  },
+  "fund": {
+   "revenue_fy": 3797000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -74.57309314940066,
+   "revenue_q": 2969000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 285.5844155844156,
+   "net_income_fy": -585525000,
+   "net_income_q": 27414000,
+   "cash": 30883000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 12.624325502129619,
+   "shares": 204083603
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "vs_last_buy": 31.92373723683022,
+  "score": 1,
+  "why": [
+   "+3 executives bought $2,213,400 on the open market (90d)",
+   "-1 already +32% above the latest insider buy",
+   "+1 revenue growth +286% y/y",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "ASC",
+  "price": 18.12,
+  "today": 0.33223352,
+  "prices": {
+   "ret_1m": -15.023469343712659,
+   "ret_3m": 4.082812057163876,
+   "ret_1y": 50.082916680735856,
+   "from_high": -15.023469343712659,
+   "from_low": 73.20574843859784,
+   "dollar_vol_20d": 14108481.49497347
+  },
+  "tech": {
+   "close": 18.100000381469727,
+   "rsi": 47.41792583457132,
+   "rsi_read": "neutral",
+   "macd": -0.32326541854116897,
+   "signal": -0.325204813039856,
+   "hist": 0.0019393944986870193,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Ardmore Shipping Corp",
+  "cik": 1577437,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 285000.0,
+   "sell_usd_unplanned": 285000.0
+  },
+  "fund": {
+   "revenue_fy": 310197000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -23.556128383573526,
+   "revenue_q": 87711000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 7.958643608837468,
+   "net_income_fy": 41014000,
+   "net_income_q": 16348000,
+   "cash": 54476651,
+   "cash_date": "2021-09-30",
+   "shares_change_1y": 0.6827323234270821,
+   "shares": 40731441
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "BTSG",
+  "price": 65.255,
+  "today": 0.5237562,
+  "prices": {
+   "ret_1m": 8.29457823968005,
+   "ret_3m": 11.669511359501893,
+   "ret_1y": 81.65736369364689,
+   "from_high": -10.554117319593237,
+   "from_low": 88.81005966787174,
+   "dollar_vol_20d": 164758913.02635956
+  },
+  "tech": {
+   "close": 65.21499633789062,
+   "rsi": 48.69114411752595,
+   "rsi_read": "neutral",
+   "macd": 0.24846665631736187,
+   "signal": 1.0092773739590988,
+   "hist": -0.7608107176417369,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 6,
+   "cross_dir": "bearish"
+  },
+  "name": "BrightSpring Health Services, Inc.",
+  "cik": 1865782,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 874383.09,
+   "sell_usd_unplanned": 874383.09
+  },
+  "fund": {
+   "revenue_fy": 12910564000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 28.180000941203186,
+   "revenue_q": 4213234000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 26.367727960658716,
+   "net_income_fy": 189113000,
+   "net_income_q": 100138000,
+   "cash": 717840000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 10.331066091162677,
+   "shares": 198984612
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "score": 0,
+  "why": [
+   "+1 revenue growth +26% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "GTBIF",
+  "price": 6.19,
+  "today": -2.7035513,
+  "prices": {
+   "ret_1m": -3.732500428078156,
+   "ret_3m": -19.922379793701616,
+   "ret_1y": -7.61193681437754,
+   "from_high": -36.15265340828161,
+   "from_low": 12.341194194044846,
+   "dollar_vol_20d": 3526225.090635252
+  },
+  "tech": {
+   "close": 6.190000057220459,
+   "rsi": 49.16148393915758,
+   "rsi_read": "neutral",
+   "macd": -0.14964807838559757,
+   "signal": -0.18155523725479833,
+   "hist": 0.03190715886920076,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "Green Thumb Industries Inc.",
+  "cik": 1795139,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 1175295000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 3.3552567359720564,
+   "revenue_q": 311129000,
+   "revenue_q_end": "2025-12-31",
+   "revenue_growth_q_yoy": 5.710053240827251,
+   "net_income_fy": 114152000,
+   "net_income_q": -4827000,
+   "cash": 316000000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "HONA",
+  "price": 166.815,
+  "today": -0.46837926,
+  "prices": {
+   "ret_1m": 4.23332256904092,
+   "ret_3m": 5.505661752862445,
+   "ret_1y": -16.59249877929687,
+   "from_high": -38.205225079422576,
+   "from_low": 11.514811501571366,
+   "dollar_vol_20d": 467068439.743811
+  },
+  "tech": {
+   "close": 166.81500244140625,
+   "rsi": 56.61000254629898,
+   "rsi_read": "neutral",
+   "macd": 0.044163842089716354,
+   "signal": -0.5652257619595175,
+   "hist": 0.6093896040492338,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "Honeywell Aerospace Inc.",
+  "cik": 2089271,
+  "insiders": {
+   "buy_usd": 998400.0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 998400.0,
+   "buyers": 1,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-09-01",
+   "last_buy_price": 156.0
+  },
+  "fund": {
+   "revenue_q": 4644000000,
+   "revenue_q_end": "2026-09-26",
+   "revenue_growth_q_yoy": 2.4487094639311646,
+   "net_income_q": 726000000,
+   "cash": 1558000000,
+   "cash_date": "2026-09-26",
+   "shares": 317031836
+  },
+  "risks": [
+   "reverse-split charter change",
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "vs_last_buy": 6.932692307692312,
+  "score": 0,
+  "why": [
+   "+2 directors / founders bought $998,400 personally (90d)",
+   "-1 share offering registered/priced",
+   "-1 reverse-split charter change"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "NUVB",
+  "price": 4.305,
+  "today": -0.46242732,
+  "prices": {
+   "ret_1m": -9.748430910843942,
+   "ret_3m": -35.36036145689363,
+   "ret_1y": -45.36802327643036,
+   "from_high": -54.87421545542197,
+   "from_low": 13.888885209589796,
+   "dollar_vol_20d": 22430186.956856348
+  },
+  "tech": {
+   "close": 4.304999828338623,
+   "rsi": 49.20178914133115,
+   "rsi_read": "neutral",
+   "macd": -0.15870410266352675,
+   "signal": -0.23779059864259874,
+   "hist": 0.079086495979072,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 3,
+   "cross_dir": "bullish"
+  },
+  "name": "Nuvation Bio Inc.",
+  "cik": 1811063,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 62902000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 698.9584656420678,
+   "revenue_q": 44951000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 242.6143292682927,
+   "net_income_fy": -204627000,
+   "net_income_q": -41899000,
+   "cash": 153766000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 2.9705985530296797,
+   "shares": 353017638
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2027-01-04..2027-01-04",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "\u2022 In May 2026, we announced the FDA had accepted a supplemental New Drug Application with updated data for IBTROZI in both TKI-na\u00efve and TKI-pretreated advanced ROS1+ NSCLC with a target action date o",
+    "url": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526336646/nuvb-20260630.htm"
+   }
+  ],
+  "score": 0,
+  "why": [
+   "+1 revenue growth +243% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "ECO",
+  "price": 82.31,
+  "today": 1.3170848,
+  "prices": {
+   "ret_1m": -19.039652658723583,
+   "ret_3m": 23.28438929118304,
+   "ret_1y": 125.23953333918124,
+   "from_high": -19.039652658723583,
+   "from_low": 157.44681206599762,
+   "dollar_vol_20d": 72647289.58512726
+  },
+  "tech": {
+   "close": 82.27999877929688,
+   "rsi": 45.47426196981364,
+   "rsi_read": "neutral",
+   "macd": -1.9212582399808582,
+   "signal": -1.4654937100067391,
+   "hist": -0.4557645299741191,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Okeanis Eco Tankers Corp.",
+  "cik": 1964954,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 391548819,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -0.4274884221588948,
+   "net_income_fy": 122951543,
+   "cash": 116636741,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": 10.062201443816976,
+   "shares": 35433544
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "SB",
+  "price": 7.97,
+  "today": 0.9499659,
+  "prices": {
+   "ret_1m": -1.9211781119526705,
+   "ret_3m": -7.717263969201293,
+   "ret_1y": 52.27533835607883,
+   "from_high": -13.246187796127295,
+   "from_low": 66.26305403948768,
+   "dollar_vol_20d": 8307937.828181362
+  },
+  "tech": {
+   "close": 7.964000225067139,
+   "rsi": 53.002878527864254,
+   "rsi_read": "neutral",
+   "macd": -0.04959458134116801,
+   "signal": -0.09230324681058162,
+   "hist": 0.04270866546941361,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "SAFE BULKERS, INC.",
+  "cik": 1434754,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "net_income_fy": 38563000,
+   "cash": 196568000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 1.4567989341287335,
+   "shares": 103005748
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-01-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "The vessel is expected to be delivered to her new owners in January 2027. . . . . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm"
+   }
+  ],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "SIMO",
+  "price": 164.94,
+  "today": 9.930692,
+  "prices": {
+   "ret_1m": -27.43798265342,
+   "ret_3m": -33.04975005727301,
+   "ret_1y": 86.29240921248325,
+   "from_high": -50.946869248797434,
+   "from_low": 95.48142029471265,
+   "dollar_vol_20d": 175190908.11855468
+  },
+  "tech": {
+   "close": 165.25999450683594,
+   "rsi": 47.18942583684801,
+   "rsi_read": "neutral",
+   "macd": -17.68454742541806,
+   "signal": -20.046105460016044,
+   "hist": 2.3615580345979836,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "Silicon Motion Technology CORP",
+  "cik": 1329394,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 885627000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 10.214024730197924,
+   "net_income_fy": 122635000,
+   "cash": 201842000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": -0.38559121810138874,
+   "shares": 134244840
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "SU",
+  "price": 65.59,
+  "today": 1.1722883,
+  "prices": {
+   "ret_1m": -15.483700976863268,
+   "ret_3m": -1.8108337174481903,
+   "ret_1y": 46.45089671357865,
+   "from_high": -17.450933770465237,
+   "from_low": 55.40028117805655,
+   "dollar_vol_20d": 285167604.59764785
+  },
+  "tech": {
+   "close": 65.61000061035156,
+   "rsi": 39.90235653061443,
+   "rsi_read": "neutral",
+   "macd": -2.3284262539909832,
+   "signal": -2.083959301159446,
+   "hist": -0.2444669528315373,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "SUNCOR ENERGY INC",
+  "cik": 311337,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "shares_change_1y": -4.083486022469018,
+   "shares": 1193519494
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "TSEM",
+  "price": 134.705,
+  "today": 3.7069848,
+  "prices": {
+   "ret_1m": -28.31789956173204,
+   "ret_3m": -34.30626684894364,
+   "ret_1y": 20.42285097090286,
+   "from_high": -57.486192445567994,
+   "from_low": 21.80577474610308,
+   "dollar_vol_20d": 487112905.4970192
+  },
+  "tech": {
+   "close": 134.7050018310547,
+   "rsi": 43.158744388284425,
+   "rsi_read": "neutral",
+   "macd": -15.427244352434059,
+   "signal": -16.969906515988452,
+   "hist": 1.5426621635543931,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "TOWER SEMICONDUCTOR LTD",
+  "cik": 928876,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 49893.92,
+   "sell_usd_unplanned": 49893.92
+  },
+  "fund": {
+   "revenue_fy": 1566104000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 9.050902360662949,
+   "revenue_q": 351181000,
+   "revenue_q_end": "2024-06-30",
+   "revenue_growth_q_yoy": -1.6825731891341067,
+   "net_income_fy": 220470000,
+   "net_income_q": 53445000,
+   "cash": 235369000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": 0.8817895917357266,
+   "shares": 112534404
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "CEF",
+  "price": 33.89,
+  "today": -1.1376879,
+  "prices": {
+   "ret_1m": -11.822918581051878,
+   "ret_3m": -25.680422322810625,
+   "ret_1y": -19.2270942525104,
+   "from_high": -42.81371198461803,
+   "from_low": 3.928786701530518,
+   "dollar_vol_20d": 34001280.65700378
+  },
+  "tech": {
+   "close": 33.86000061035156,
+   "rsi": 36.71038818648743,
+   "rsi_read": "neutral",
+   "macd": -1.7033471042097972,
+   "signal": -1.571478792694694,
+   "hist": -0.13186831151510314,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Sprott Physical Gold & Silver Trust",
+  "cik": 1726122,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "net_income_fy": 4358847000,
+   "cash": 18819000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": -4.777819539113604,
+   "shares": 190937369
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "HAUZ",
+  "price": 21.44,
+  "today": -0.6947643,
+  "prices": {
+   "ret_1m": 0.18738363724795093,
+   "ret_3m": -4.879774421761985,
+   "ret_1y": -8.45388707795738,
+   "from_high": -16.249611731624427,
+   "from_low": 3.0278724959861725,
+   "dollar_vol_20d": 2645587.040218258
+  },
+  "tech": {
+   "close": 21.440099716186523,
+   "rsi": 48.66418098981776,
+   "rsi_read": "neutral",
+   "macd": -0.0495329305344967,
+   "signal": -0.02486317264622082,
+   "hist": -0.02466975788827588,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 8,
+   "cross_dir": "bearish"
+  },
+  "name": "(not an SEC filer: fund, ETF or foreign listing)",
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "CNQ",
+  "price": 46.95,
+  "today": 1.5794019,
+  "prices": {
+   "ret_1m": -14.784898230538591,
+   "ret_3m": -6.24126227091436,
+   "ret_1y": 37.8707804601903,
+   "from_high": -16.3339882656079,
+   "from_low": 53.46518293774088,
+   "dollar_vol_20d": 361723046.7256737
+  },
+  "tech": {
+   "close": 46.94499969482422,
+   "rsi": 44.131788997993254,
+   "rsi_read": "neutral",
+   "macd": -1.5509242357027162,
+   "signal": -1.4379787995594409,
+   "hist": -0.11294543614327535,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "CANADIAN NATURAL RESOURCES Ltd",
+  "cik": 1017413,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "shares_change_1y": -1.0184517707118812,
+   "shares": 2081578000
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "CVE",
+  "price": 27.755,
+  "today": 1.5179188,
+  "prices": {
+   "ret_1m": -13.616563217889965,
+   "ret_3m": -13.670302197574014,
+   "ret_1y": 55.22930907999333,
+   "from_high": -18.17511598164807,
+   "from_low": 75.11040058532137,
+   "dollar_vol_20d": 205307648.67112857
+  },
+  "tech": {
+   "close": 27.7549991607666,
+   "rsi": 42.052584263821004,
+   "rsi_read": "neutral",
+   "macd": -1.023876446913718,
+   "signal": -1.081696742128575,
+   "hist": 0.05782029521485699,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "CENOVUS ENERGY INC.",
+  "cik": 1475260,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "shares_change_1y": 3.2029101058086873,
+   "shares": 1883400091
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "FET",
+  "price": 77.77,
+  "today": 1.0131171,
+  "prices": {
+   "ret_1m": -12.556336192235984,
+   "ret_3m": -5.312923376941036,
+   "ret_1y": 139.2570935556896,
+   "from_high": -14.62435954546233,
+   "from_low": 143.45984914355677,
+   "dollar_vol_20d": 11103266.975333786
+  },
+  "tech": {
+   "close": 77.61499786376953,
+   "rsi": 52.80041120761661,
+   "rsi_read": "neutral",
+   "macd": -1.504943288760515,
+   "signal": -2.245059957250488,
+   "hist": 0.7401166684899732,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "FORUM ENERGY TECHNOLOGIES, INC.",
+  "cik": 1401257,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 450674.0,
+   "sell_usd_unplanned": 450674.0
+  },
+  "fund": {
+   "revenue_fy": 791474000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -3.05612885445693,
+   "revenue_q": 236813000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 20.680728325290087,
+   "net_income_fy": -9660000,
+   "net_income_q": 11230000,
+   "cash": 35169000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 0.8326713809279296,
+   "shares": 11472699
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "contract",
+    "certainty": "estimated",
+    "quote": "As a result of the modification, the awards are expected to be accounted for as liability-classified awards beginning in the fourth quarter 2026 and will be remeasured at fair value at each reporting ",
+    "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm"
+   }
+  ],
+  "score": 0,
+  "why": [
+   "+1 revenue growth +21% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "FTI",
+  "price": 60.81,
+  "today": 0.5955345,
+  "prices": {
+   "ret_1m": -9.156082946735545,
+   "ret_3m": -22.17530581277847,
+   "ret_1y": 33.26029909767865,
+   "from_high": -24.050951168636857,
+   "from_low": 39.75183606408797,
+   "dollar_vol_20d": 211249895.48834077
+  },
+  "tech": {
+   "close": 60.81999969482422,
+   "rsi": 40.36103803875675,
+   "rsi_read": "neutral",
+   "macd": -2.2933322644658958,
+   "signal": -2.183194536890846,
+   "hist": -0.11013772757504992,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 9,
+   "cross_dir": "bearish"
+  },
+  "name": "TechnipFMC plc",
+  "cik": 1681459,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 431099.99999999994,
+   "sell_usd_unplanned": 431099.99999999994
+  },
+  "fund": {
+   "revenue_fy": 9932600000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 9.350126055508468,
+   "revenue_q": 2895800000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 9.386922524836617,
+   "net_income_fy": 963900000,
+   "net_income_q": 418400000,
+   "cash": 1049300000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": -3.877864299672873,
+   "shares": 388833346
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "ANAB",
+  "price": 51.16,
+  "today": -0.07812679,
+  "prices": {
+   "ret_1m": 5.180922058769544,
+   "ret_3m": -10.29282668337651,
+   "ret_1y": 85.76615158559258,
+   "from_high": -26.715367946443635,
+   "from_low": 87.62836304856619,
+   "dollar_vol_20d": 18323422.498929404
+  },
+  "tech": {
+   "close": 51.15999984741211,
+   "rsi": 61.097999611505806,
+   "rsi_read": "neutral",
+   "macd": 0.44064501252949384,
+   "signal": -0.1815083629919922,
+   "hist": 0.6221533755214861,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 6,
+   "cross_dir": "bullish"
+  },
+  "name": "ANAPTYSBIO, INC",
+  "cik": 1370053,
+  "insiders": {
+   "buy_usd": 19401520.5197,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 19401520.5197,
+   "director_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 249371.5,
+   "sell_usd_unplanned": 249371.5,
+   "last_buy_date": "2026-11-23",
+   "last_buy_price": 46.4862
+  },
+  "fund": {
+   "revenue_fy": 234603000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 157.01468010517092,
+   "revenue_q": 30274000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": -60.33280922431865,
+   "net_income_fy": -13232000,
+   "net_income_q": 3876000,
+   "cash": 135394000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 7.372660894588967,
+   "shares": 29729847
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-12-12..2026-12-12",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "The FDA accepted the BLA filing for Quimilza in GPP in February 2026 with a target action date of December 12, 2026. .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458494/anab-20260930.htm"
+   }
+  ],
+  "vs_last_buy": 10.054166612887272,
+  "score": 0,
+  "why": [
+   "+1 funds/10% owners/directors bought $19,401,521 (weaker than executives)",
+   "-1 revenue shrinking -60% y/y"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "ASTS",
+  "price": 29.645,
+  "today": 10.409683,
+  "prices": {
+   "ret_1m": -31.32110486812768,
+   "ret_3m": -49.949237415532856,
+   "ret_1y": -43.774948525878024,
+   "from_high": -77.77443779575441,
+   "from_low": 27.116456131556067,
+   "dollar_vol_20d": 603334943.4029485
+  },
+  "tech": {
+   "close": 29.579999923706055,
+   "rsi": 43.5724738182989,
+   "rsi_read": "neutral",
+   "macd": -4.675644855176785,
+   "signal": -5.225971251554194,
+   "hist": 0.5503263963774092,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "AST SpaceMobile, Inc.",
+  "cik": 1780312,
+  "insiders": {
+   "buy_usd": 1644601.06,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 1644601.06,
+   "buyers": 1,
+   "sell_usd": 3063880.0,
+   "sell_usd_unplanned": 3063880.0,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 23.537801854742447
+  },
+  "fund": {
+   "revenue_fy": 13825000,
+   "revenue_fy_end": "2024-12-31",
+   "revenue_growth_fy": 0.0,
+   "revenue_q": 2394000,
+   "revenue_q_end": "2023-03-31",
+   "revenue_growth_q_yoy": 0.0,
+   "net_income_fy": -341940000,
+   "net_income_q": -132380000,
+   "cash": 2798911000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "vs_last_buy": 25.946340201802066,
+  "score": 0,
+  "why": [
+   "+2 directors / founders bought $1,644,601 personally (90d)",
+   "-1 already +26% above the latest insider buy",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "QUBT",
+  "price": 5.07,
+  "today": 4.9689493,
+  "prices": {
+   "ret_1m": -25.733138860220784,
+   "ret_3m": -38.45686100920302,
+   "ret_1y": -53.74429090916693,
+   "from_high": -62.70250305098535,
+   "from_low": 15.90389450484988,
+   "dollar_vol_20d": 44202115.20280838
+  },
+  "tech": {
+   "close": 5.065000057220459,
+   "rsi": 41.40442567201194,
+   "rsi_read": "neutral",
+   "macd": -0.5802856831115344,
+   "signal": -0.5747187993892542,
+   "hist": -0.0055668837222802026,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Quantum Computing Inc.",
+  "cik": 1758009,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 682000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 82.84182305630029,
+   "revenue_q": 9500000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 2373.958333333333,
+   "net_income_fy": -18674000,
+   "net_income_q": -15145000,
+   "cash": 174280000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 1.2530843289727756,
+   "shares": 226931758
+  },
+  "risks": [
+   "reverse-split charter change"
+  ],
+  "catalysts": [],
+  "score": 0,
+  "why": [
+   "+1 revenue growth +2374% y/y",
+   "-1 reverse-split charter change"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "QNT",
+  "price": 36.12,
+  "today": 6.172835,
+  "prices": {
+   "ret_1m": -3.5999959309895857,
+   "ret_3m": -27.844306133957254,
+   "ret_1y": -40.129180380275656,
+   "from_high": -56.534805432547316,
+   "from_low": 30.31723801063948,
+   "dollar_vol_20d": 91924897.69585952
+  },
+  "tech": {
+   "close": 36.150001525878906,
+   "rsi": 52.17260653574721,
+   "rsi_read": "neutral",
+   "macd": -1.7054948879159255,
+   "signal": -2.1797585980759804,
+   "hist": 0.47426371016005486,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "Quantinuum Inc.",
+  "cik": 2110105,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_q": 9050000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 233.33333333333334,
+   "net_income_q": -16952000,
+   "cash": 1936114000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "score": 0,
+  "why": [
+   "+1 revenue growth +233% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "XNDU",
+  "price": 2.175,
+  "today": 3.571431,
+  "prices": {
+   "ret_1m": -30.212219374231708,
+   "ret_3m": -79.82899760145597,
+   "ret_1y": -72.9038721319228,
+   "from_high": -93.99114072969923,
+   "from_low": 27.670579021942498,
+   "dollar_vol_20d": 12057684.619380247
+  },
+  "tech": {
+   "close": 2.1703999042510986,
+   "rsi": 38.87052928999444,
+   "rsi_read": "neutral",
+   "macd": -0.4311727425925236,
+   "signal": -0.5262728473049689,
+   "hist": 0.09510010471244534,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Xanadu Quantum Technologies Ltd",
+  "cik": 2097163,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_q": 2832000,
+   "revenue_q_end": "2026-03-31",
+   "revenue_growth_q_yoy": 305.15021459227466,
+   "net_income_q": -20604000,
+   "cash": 272465000,
+   "cash_date": "2026-03-31"
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "contract",
+    "certainty": "estimated",
+    "quote": "The following table sets out, for each of the non-employee directors, the value of the option-based awards, share-based awards and non-equity incentive plan compensation expected to vest in accordance",
+    "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026063514/ea0292850-424b3_xanadu.htm"
+   },
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "contract",
+    "certainty": "estimated",
+    "quote": "The following table sets out information concerning the expected compensation to be earned by, paid to, or awarded to the NEOs in the fiscal year ending December 31, 2026, as applicable.. . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm"
+   },
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "contract",
+    "certainty": "estimated",
+    "quote": "The following table sets out, for each of the non-employee directors, the value of the option-based awards, share-based awards and non-equity incentive plan compensation expected to vest in accordance",
+    "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026092647/ea0302975-424b3_xanadu.htm"
+   }
+  ],
+  "score": 0,
+  "why": [
+   "+1 revenue growth +305% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "HQ",
+  "price": 9.505,
+  "today": 2.2043002,
+  "prices": {
+   "ret_1m": -37.956917077145036,
+   "ret_3m": -35.82039267297388,
+   "ret_1y": -3.502540646372354,
+   "from_high": -75.24094747184637,
+   "from_low": 20.775098508984115,
+   "dollar_vol_20d": 1600433.7704803944
+  },
+  "tech": {
+   "close": 9.505000114440918,
+   "rsi": 39.84516705376585,
+   "rsi_read": "neutral",
+   "macd": -1.3788549661285838,
+   "signal": -1.275199740196151,
+   "hist": -0.10365522593243282,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Horizon Quantum Holdings Ltd.",
+  "cik": 2088256,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "cash": 0,
+   "cash_date": "2025-12-31"
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "QTUM",
+  "price": 124.285,
+  "today": 3.3555124,
+  "prices": {
+   "ret_1m": -11.942040385735787,
+   "ret_3m": -15.989589285471162,
+   "ret_1y": 15.356419274539036,
+   "from_high": -26.353989270202906,
+   "from_low": 21.65720360893648,
+   "dollar_vol_20d": 52634143.17985992
+  },
+  "tech": {
+   "close": 124.28500366210938,
+   "rsi": 46.57604899983865,
+   "rsi_read": "neutral",
+   "macd": -5.273486223480305,
+   "signal": -5.56466253959144,
+   "hist": 0.2911763161111356,
    "trend": "bullish",
    "momentum": "rising",
    "cross": "bullish cross",
@@ -166,24 +2972,1709 @@
   "verdict": "NEUTRAL / HOLD"
  },
  {
-  "ticker": "IONQ",
-  "price": 26.47,
-  "today": 5.8376613,
+  "ticker": "GOOGL",
+  "price": 292.35,
+  "today": 6.3245616,
   "prices": {
-   "ret_1m": -16.48801909032336,
-   "ret_3m": -32.612569713323225,
-   "ret_1y": -43.78183282768894,
-   "from_high": -63.24406842890473,
-   "from_low": 27.847493479619857,
-   "dollar_vol_20d": 654417953.9363078
+   "ret_1m": 3.0406612148924816,
+   "ret_3m": -13.820537219079332,
+   "ret_1y": -7.126298516153218,
+   "from_high": -27.36326666490817,
+   "from_low": 10.237853966335987,
+   "dollar_vol_20d": 10680236299.646343
   },
   "tech": {
-   "close": 26.489999771118164,
-   "rsi": 45.80542510098594,
+   "close": 292.45001220703125,
+   "rsi": 49.70329807208573,
    "rsi_read": "neutral",
-   "macd": -2.6368613765272677,
-   "signal": -2.7302502144425,
-   "hist": 0.09338883791523234,
+   "macd": -9.881404994019533,
+   "signal": -11.963861053937011,
+   "hist": 2.0824560599174777,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 4,
+   "cross_dir": "bullish"
+  },
+  "name": "Alphabet Inc.",
+  "cik": 1652044,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 141545.35,
+   "sell_usd_unplanned": 141545.35
+  },
+  "fund": {
+   "revenue_fy": 350018000000,
+   "revenue_fy_end": "2024-12-31",
+   "revenue_growth_fy": 13.86624332290156,
+   "revenue_q": 90234000000,
+   "revenue_q_end": "2025-03-31",
+   "revenue_growth_q_yoy": 12.03764635766522,
+   "net_income_fy": 132170000000,
+   "net_income_q": 26468000000,
+   "cash": 56334000000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "GOOG",
+  "price": 288.94,
+  "today": 6.0563793,
+  "prices": {
+   "ret_1m": 2.305886610639951,
+   "ret_3m": -13.887485936993183,
+   "ret_1y": -8.342856357034755,
+   "from_high": -27.61878999916104,
+   "from_low": 9.405297944040015,
+   "dollar_vol_20d": 6930640076.991013
+  },
+  "tech": {
+   "close": 288.8299865722656,
+   "rsi": 49.03272073901342,
+   "rsi_read": "neutral",
+   "macd": -9.863280562205262,
+   "signal": -11.822036834820866,
+   "hist": 1.958756272615604,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 4,
+   "cross_dir": "bullish"
+  },
+  "name": "Alphabet Inc.",
+  "cik": 1652044,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 141545.35,
+   "sell_usd_unplanned": 141545.35
+  },
+  "fund": {
+   "revenue_fy": 350018000000,
+   "revenue_fy_end": "2024-12-31",
+   "revenue_growth_fy": 13.86624332290156,
+   "revenue_q": 90234000000,
+   "revenue_q_end": "2025-03-31",
+   "revenue_growth_q_yoy": 12.03764635766522,
+   "net_income_fy": 132170000000,
+   "net_income_q": 26468000000,
+   "cash": 56334000000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "DELL",
+  "price": 326.4,
+  "today": 3.0042884,
+  "prices": {
+   "ret_1m": -31.42521085245129,
+   "ret_3m": -28.492800686576903,
+   "ret_1y": 146.86198471695172,
+   "from_high": -44.58192164472104,
+   "from_low": 193.5806135483952,
+   "dollar_vol_20d": 3422501913.805046
+  },
+  "tech": {
+   "close": 326.0799865722656,
+   "rsi": 42.79247035306925,
+   "rsi_read": "neutral",
+   "macd": -38.35263255480436,
+   "signal": -42.72634106930606,
+   "hist": 4.3737085145017005,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "Dell Technologies Inc.",
+  "cik": 1571996,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 1026600301.12,
+   "sell_usd_unplanned": 1026600301.12
+  },
+  "fund": {
+   "revenue_fy": 113538000000,
+   "revenue_fy_end": "2026-01-30",
+   "revenue_growth_fy": 18.80460828528676,
+   "revenue_q": 46971000000,
+   "revenue_q_end": "2026-07-31",
+   "revenue_growth_q_yoy": 57.747850617947336,
+   "net_income_fy": 5936000000,
+   "net_income_q": 4133000000,
+   "cash": 11569000000,
+   "cash_date": "2026-07-31"
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $1,026,600,301 outside trading plans",
+   "+1 revenue growth +58% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "HPE",
+  "price": 44.27,
+  "today": 3.3018339,
+  "prices": {
+   "ret_1m": -24.749447866785868,
+   "ret_3m": -15.199085348956064,
+   "ret_1y": 101.91430336700927,
+   "from_high": -39.69507243510938,
+   "from_low": 121.49999618530272,
+   "dollar_vol_20d": 860301090.7444038
+  },
+  "tech": {
+   "close": 44.29999923706055,
+   "rsi": 42.94530758835551,
+   "rsi_read": "neutral",
+   "macd": -3.676839828472268,
+   "signal": -3.700241063782281,
+   "hist": 0.023401235310013035,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Hewlett Packard Enterprise Co",
+  "cik": 1645590,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 38454984.6988,
+   "sell_usd_unplanned": 38454984.6988
+  },
+  "fund": {
+   "revenue_fy": 34296000000,
+   "revenue_fy_end": "2025-10-31",
+   "revenue_growth_fy": 13.838085438311154,
+   "revenue_q": 12213000000,
+   "revenue_q_end": "2026-07-31",
+   "revenue_growth_q_yoy": 33.679947460595436,
+   "net_income_fy": 57000000,
+   "net_income_q": 1540000000,
+   "cash": 6216000000,
+   "cash_date": "2026-07-31",
+   "shares_change_1y": 0.6074285970210536,
+   "shares": 1327464779
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $38,454,985 outside trading plans",
+   "+1 revenue growth +34% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "INSW",
+  "price": 103.2,
+  "today": 0.48195815,
+  "prices": {
+   "ret_1m": -9.094775684716339,
+   "ret_3m": 4.692147277016168,
+   "ret_1y": 100.55997294372894,
+   "from_high": -17.41176209297769,
+   "from_low": 120.61168640337132,
+   "dollar_vol_20d": 65313812.49219475
+  },
+  "tech": {
+   "close": 103.2683334350586,
+   "rsi": 50.22188071150229,
+   "rsi_read": "neutral",
+   "macd": -1.592585981191732,
+   "signal": -2.25616337434374,
+   "hist": 0.6635773931520079,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 3,
+   "cross_dir": "bullish"
+  },
+  "name": "International Seaways, Inc.",
+  "cik": 1679049,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 134408810.7938,
+   "sell_usd_unplanned": 134408810.7938
+  },
+  "fund": {
+   "revenue_fy": 843302000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -11.381832740830566,
+   "revenue_q": 483202000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 146.044564841029,
+   "net_income_fy": 309260000,
+   "net_income_q": 344238000,
+   "cash": 163627000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 3.5647995119135745,
+   "shares": 51155347
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-11-01..2026-11-30",
+    "category": "deployment",
+    "certainty": "confirmed",
+    "quote": "The second dual-fuel VLCC is scheduled for delivery in November 2026 and the remaining two VLCC newbuildings are scheduled for delivery between August and October 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm"
+   },
+   {
+    "window": "2026-11-01..2026-11-30",
+    "category": "deployment",
+    "certainty": "confirmed",
+    "quote": "The second dual-fuel VLCC is scheduled for delivery in November 2026 and the remaining two VLCC newbuildings are scheduled for delivery between August and October 2027.. \u200b .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $134,408,811 outside trading plans",
+   "+1 revenue growth +146% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "MU",
+  "price": 699.4304,
+  "today": 8.111973,
+  "prices": {
+   "ret_1m": -25.03879903939876,
+   "ret_3m": -26.951275007270258,
+   "ret_1y": 191.25010700379414,
+   "from_high": -42.29045180779851,
+   "from_low": 210.54452535809475,
+   "dollar_vol_20d": 26075277651.33031
+  },
+  "tech": {
+   "close": 700.3400268554688,
+   "rsi": 45.29287758906859,
+   "rsi_read": "neutral",
+   "macd": -64.04550107552859,
+   "signal": -65.19300158491016,
+   "hist": 1.1475005093815724,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "MICRON TECHNOLOGY INC",
+  "cik": 723125,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 31573675.78972,
+   "sell_usd_unplanned": 31573675.78972
+  },
+  "fund": {
+   "revenue_fy": 133188000000,
+   "revenue_fy_end": "2026-09-03",
+   "revenue_growth_fy": 256.3272513243084,
+   "revenue_q": 41456000000,
+   "revenue_q_end": "2026-05-28",
+   "revenue_growth_q_yoy": 345.7155144608107,
+   "net_income_fy": 84969000000,
+   "net_income_q": 28243000000,
+   "cash": 38364000000,
+   "cash_date": "2026-09-03",
+   "shares_change_1y": 0.7979909164912868,
+   "shares": 1131423212
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-03-31",
+    "category": "production",
+    "certainty": "estimated",
+    "quote": "To develop new product and process technology, support future growth, achieve operating efficiencies, and maintain product quality, we must continue to invest in manufacturing technologies, facilities",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+   },
+   {
+    "window": "2027-01-13..2027-01-13",
+    "category": "shareholder_meeting",
+    "certainty": "conditional",
+    "quote": "Unless you are planning to vote at the Annual Meeting, your vote must be received by 11:59 p.m., Eastern Standard Time, on January 13, 2027. . . . . . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm"
+   },
+   {
+    "window": "2027-01-14..2027-01-14",
+    "category": "shareholder_meeting",
+    "certainty": "confirmed",
+    "quote": "NOTICE IS HEREBY GIVEN that the Annual Meeting of Shareholders (the \"Annual Meeting\") of Micron Technology, Inc., a Delaware corporation, for the fiscal year ended September 3, 2026 (\"Fiscal 2026\"), w",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $31,573,676 outside trading plans",
+   "+1 revenue growth +346% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "NESR",
+  "price": 19.74,
+  "today": 0.35587034,
+  "prices": {
+   "ret_1m": -7.792814057452935,
+   "ret_3m": -43.71973829286705,
+   "ret_1y": 41.5472791897266,
+   "from_high": -45.5797315297902,
+   "from_low": 41.75036458888117,
+   "dollar_vol_20d": 41449488.72353716
+  },
+  "tech": {
+   "close": 19.760000228881836,
+   "rsi": 45.62308703902699,
+   "rsi_read": "neutral",
+   "macd": -0.8857263494550978,
+   "signal": -1.0173405327127576,
+   "hist": 0.13161418325765983,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "National Energy Services Reunited Corp.",
+  "cik": 1698514,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 5744835.800000001,
+   "sell_usd_unplanned": 5744835.800000001
+  },
+  "fund": {
+   "revenue_fy": 1324047000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 1.7164424477454254,
+   "revenue_q": 504725000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 70.91072244891048,
+   "net_income_fy": 51132000,
+   "net_income_q": 34328000,
+   "cash": 106843000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 6.32751818048245,
+   "shares": 102123175
+  },
+  "risks": [
+   "auditor change"
+  ],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $5,744,836 outside trading plans",
+   "+1 revenue growth +71% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "PRME",
+  "price": 4.295,
+  "today": 3.9951563,
+  "prices": {
+   "ret_1m": -18.110685557184247,
+   "ret_3m": 19.526462171703752,
+   "ret_1y": 22.599996839250846,
+   "from_high": -19.944033908814685,
+   "from_low": 58.925919021925765,
+   "dollar_vol_20d": 20340474.121399544
+  },
+  "tech": {
+   "close": 4.290999889373779,
+   "rsi": 53.98102630322861,
+   "rsi_read": "neutral",
+   "macd": 0.0182364799642194,
+   "signal": 0.03231337247284649,
+   "hist": -0.014076892508627092,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Prime Medicine, Inc.",
+  "cik": 1894562,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 4632000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 55.279919544083135,
+   "revenue_q": 4213000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 243.91836734693877,
+   "net_income_fy": -201142000,
+   "net_income_q": -39043000,
+   "cash": 54886000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 0.7815311381780043,
+   "shares": 181921405
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-11-01..2026-11-30",
+    "category": "financing",
+    "certainty": "estimated",
+    "quote": "We believe our existing cash, cash equivalents, and investments, including funds from our November 2026 offering, will be sufficient to fund our operating expenses and capital expenditure requirements",
+    "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073392/prme-20260930.htm"
+   },
+   {
+    "window": "2027-01-01..2027-06-30",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "We continue to engage in regulatory dialogue with the FDA toward a Biologics License Application submission for PM359, which is planned for the first half of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073392/prme-20260930.htm"
+   },
+   {
+    "window": "2027-01-01..2027-06-30",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "We continue to engage in regulatory dialogue with the FDA toward a Biologics License Application submission for PM359, which is planned for the first half of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026053883/prme-20260630.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "+1 revenue growth +244% y/y",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "SANA",
+  "price": 2.12,
+  "today": 8.163258,
+  "prices": {
+   "ret_1m": -22.05882855662007,
+   "ret_3m": -45.219639580097436,
+   "ret_1y": -47.00000286102295,
+   "from_high": -59.07335992636455,
+   "from_low": 33.33332333674741,
+   "dollar_vol_20d": 6208007.151942229
+  },
+  "tech": {
+   "close": 2.119999885559082,
+   "rsi": 48.438008312402246,
+   "rsi_read": "neutral",
+   "macd": -0.169005933988845,
+   "signal": -0.19613596916867762,
+   "hist": 0.027130035179832618,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "Sana Biotechnology, Inc.",
+  "cik": 1770121,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "net_income_fy": -244166000,
+   "net_income_q": 20401000,
+   "cash": 41104000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 12.489888353668999,
+   "shares": 299634951
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "financing",
+    "certainty": "conditional",
+    "quote": "We will remain an emerging growth company until the earliest to occur of (1) December 31, 2026, (2) the last day of the fiscal year in which we have total annual gross revenue of at least $1.235 billi",
+    "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526449836/sana-20260930.htm"
+   },
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "financing",
+    "certainty": "conditional",
+    "quote": "We will remain an emerging growth company until the earliest to occur of (1) December 31, 2026, (2) the last day of the fiscal year in which we have total annual gross revenue of at least $1.235 billi",
+    "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526342395/sana-20260630.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "STX",
+  "price": 556.83,
+  "today": 9.255193,
+  "prices": {
+   "ret_1m": -20.46482812704221,
+   "ret_3m": -32.74584226643653,
+   "ret_1y": 106.26434006953396,
+   "from_high": -49.076818468673935,
+   "from_low": 115.37865473256032,
+   "dollar_vol_20d": 2657561932.9293947
+  },
+  "tech": {
+   "close": 557.1199951171875,
+   "rsi": 49.25641810700631,
+   "rsi_read": "neutral",
+   "macd": -42.746847903385856,
+   "signal": -54.23755156923452,
+   "hist": 11.490703665848663,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Seagate Technology Holdings plc",
+  "cik": 1137789,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 301192735.8987,
+   "sell_usd_unplanned": 301192735.8987
+  },
+  "fund": {
+   "revenue_fy": 12195000000,
+   "revenue_fy_end": "2026-07-03",
+   "revenue_growth_fy": 34.05518302737167,
+   "revenue_q": 4233000000,
+   "revenue_q_end": "2026-10-02",
+   "revenue_growth_q_yoy": 61.011791555724606,
+   "net_income_fy": 3184000000,
+   "net_income_q": 1761000000,
+   "cash": 1258000000,
+   "cash_date": "2026-10-02",
+   "shares_change_1y": 7.493508804322513,
+   "shares": 229561109
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $301,192,736 outside trading plans",
+   "+1 revenue growth +61% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "SHEL",
+  "price": 95.95,
+  "today": 0.52383447,
+  "prices": {
+   "ret_1m": -10.843313477208394,
+   "ret_3m": 4.969935429207473,
+   "ret_1y": 29.181813888352725,
+   "from_high": -11.680006817248877,
+   "from_low": 36.53108530772362,
+   "dollar_vol_20d": 476332899.2016304
+  },
+  "tech": {
+   "close": 95.99500274658203,
+   "rsi": 43.306680211619636,
+   "rsi_read": "neutral",
+   "macd": -1.8754864581806459,
+   "signal": -1.629317616394157,
+   "hist": -0.2461688417864889,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Shell plc",
+  "cik": 1306965,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 266886000000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -6.129182025380564,
+   "revenue_q": 65406000000,
+   "revenue_q_end": "2025-06-30",
+   "revenue_growth_q_yoy": -12.163087707989206,
+   "net_income_fy": 18119000000,
+   "net_income_q": 3644000000,
+   "cash": 30216000000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": -6.481293627233164,
+   "shares": 5689891670
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "ETON",
+  "price": 64.385,
+  "today": -3.730555,
+  "prices": {
+   "ret_1m": 19.96460654527301,
+   "ret_3m": 6.527140303041223,
+   "ret_1y": 316.73141055716866,
+   "from_high": -5.869882017662498,
+   "from_low": 348.67596114750876,
+   "dollar_vol_20d": 42586114.48341294
+  },
+  "tech": {
+   "close": 64.38500213623047,
+   "rsi": 57.19758036985706,
+   "rsi_read": "neutral",
+   "macd": 2.912900709538306,
+   "signal": 2.6923301309531253,
+   "hist": 0.2205705785851806,
+   "trend": "bullish",
+   "momentum": "falling",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Eton Pharmaceuticals, Inc.",
+  "cik": 1710340,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 5810415.100099999,
+   "sell_usd_unplanned": 5810415.100099999
+  },
+  "fund": {
+   "revenue_fy": 79950000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 104.94219579093075,
+   "revenue_q": 57925000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 157.9144218353444,
+   "net_income_fy": -4601000,
+   "net_income_q": 35249000,
+   "cash": 55628000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 7.549836329103332,
+   "shares": 28842215
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $5,810,415 outside trading plans",
+   "+1 revenue growth +158% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "LLY",
+  "price": 1397.335,
+  "today": 0.14225717,
+  "prices": {
+   "ret_1m": 1.7365584470402151,
+   "ret_3m": 20.8194718999672,
+   "ret_1y": 32.107783830002305,
+   "from_high": -3.182885091033083,
+   "from_low": 64.18451588153783,
+   "dollar_vol_20d": 4167095853.8244753
+  },
+  "tech": {
+   "close": 1397.5550537109375,
+   "rsi": 57.09057177308958,
+   "rsi_read": "neutral",
+   "macd": 24.523148423093517,
+   "signal": 33.13314564933477,
+   "hist": -8.609997226241255,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 8,
+   "cross_dir": "bearish"
+  },
+  "name": "ELI LILLY & Co",
+  "cik": 59478,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 7012600.0,
+   "sell_usd_unplanned": 7012600.0
+  },
+  "fund": {
+   "revenue_fy": 65179000000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 44.70394955930998,
+   "revenue_q": 24397000000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 38.61144253167434,
+   "net_income_fy": 20640000000,
+   "net_income_q": 6451000000,
+   "cash": 4885000000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": -0.49067121850285833,
+   "shares": 940745031
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $7,012,600 outside trading plans",
+   "+1 revenue growth +39% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "MPC",
+  "price": 368.73,
+  "today": 2.405089,
+  "prices": {
+   "ret_1m": -14.756886723065143,
+   "ret_3m": -1.2415647901773519,
+   "ret_1y": 87.9703266574251,
+   "from_high": -23.969935793640463,
+   "from_low": 126.70170724292839,
+   "dollar_vol_20d": 943998343.9738922
+  },
+  "tech": {
+   "close": 368.68499755859375,
+   "rsi": 40.34095906233602,
+   "rsi_read": "neutral",
+   "macd": -18.320263380924985,
+   "signal": -15.845145460325227,
+   "hist": -2.4751179205997573,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Marathon Petroleum Corp",
+  "cik": 1510295,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 1470667.725,
+   "sell_usd_unplanned": 1470667.725
+  },
+  "fund": {
+   "revenue_fy": 132699000000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -4.439595575527133,
+   "revenue_q": 56032000000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 60.96986411560228,
+   "net_income_fy": 4047000000,
+   "net_income_q": 7447000000,
+   "cash": 12805000000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": -9.421146190880215,
+   "shares": 272282280
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "The transaction is expected to close in the fourth quarter of 2026, pending satisfaction of customary closing conditions and regulatory approvals. .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm"
+   },
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "merger_acquisition",
+    "certainty": "estimated",
+    "quote": "At the time of acquisition, the system had 150 MMcf/d of sour gas treating capacity, with in-process expansion projects expected to increase capacity to over 400 MMcf/d by the second half of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm"
+   },
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "merger_acquisition",
+    "certainty": "estimated",
+    "quote": "At the time of acquisition, the system had 150 MMcf/d of sour gas treating capacity, with in-process expansion projects expected to increase capacity to over 400 MMcf/d by the second half of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000061/mpc-20260630.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $1,470,668 outside trading plans",
+   "+1 revenue growth +61% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "PBF",
+  "price": 58.05,
+  "today": 0.89510626,
+  "prices": {
+   "ret_1m": -23.10696534220824,
+   "ret_3m": -20.420604487639473,
+   "ret_1y": 67.39192451692686,
+   "from_high": -36.28934929137928,
+   "from_low": 123.23212168561528,
+   "dollar_vol_20d": 146568393.21220285
+  },
+  "tech": {
+   "close": 58.084999084472656,
+   "rsi": 33.195782828094906,
+   "rsi_read": "neutral",
+   "macd": -5.041743860201564,
+   "signal": -4.270379117879255,
+   "hist": -0.7713647423223087,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "PBF Energy Inc.",
+  "cik": 1534504,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 79015049.1644,
+   "sell_usd_unplanned": 79015049.1644
+  },
+  "fund": {
+   "revenue_fy": 29332300000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -11.423722569325957,
+   "revenue_q": 12132800000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 58.575891048345994,
+   "net_income_fy": -158500000,
+   "net_income_q": 1529300000,
+   "cash": 2544300000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-01-01",
+    "category": "contract",
+    "certainty": "estimated",
+    "quote": "The foregoing 2026 long-term incentive awards were allocated (i) 40% to restricted shares of the Company's Class A common stock (\"Common Stock\"), (ii) 30% to performance share units for the three-year",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000043/pbf-20261027.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $79,015,049 outside trading plans",
+   "+1 revenue growth +59% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "PSX",
+  "price": 244.47,
+  "today": 0.9330723,
+  "prices": {
+   "ret_1m": -10.6538431337732,
+   "ret_3m": -0.8597595512388811,
+   "ret_1y": 74.91415020190931,
+   "from_high": -17.77052719989809,
+   "from_low": 91.3581265861974,
+   "dollar_vol_20d": 887930756.6043075
+  },
+  "tech": {
+   "close": 244.4600067138672,
+   "rsi": 41.300181009705625,
+   "rsi_read": "neutral",
+   "macd": -8.03361462865172,
+   "signal": -7.082863275409247,
+   "hist": -0.9507513532424721,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Phillips 66",
+  "cik": 1534701,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 6202380.600000001,
+   "sell_usd_unplanned": 6202380.600000001
+  },
+  "fund": {
+   "revenue_fy": 132376000000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -7.528308872325418,
+   "revenue_q": 50540000000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 46.42908880197017,
+   "net_income_fy": 4403000000,
+   "net_income_q": 5616000000,
+   "cash": 5848000000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": -3.1889051935684587,
+   "shares": 390072362
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $6,202,381 outside trading plans",
+   "+1 revenue growth +46% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "SNDK",
+  "price": 89.9395,
+  "today": 5.364923,
+  "prices": {
+   "ret_1m": -42.929936176241746,
+   "ret_3m": -51.804704994972475,
+   "ret_1y": 242.3959616954078,
+   "from_high": -69.18143098818923,
+   "from_low": 270.2096760721972,
+   "dollar_vol_20d": 12567202423.019442
+  },
+  "tech": {
+   "close": 89.95169830322266,
+   "rsi": 28.0534506627763,
+   "rsi_read": "oversold",
+   "macd": -21.338132883434895,
+   "signal": -20.484410164960728,
+   "hist": -0.8537227184741667,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Sandisk Corp",
+  "cik": 2023554,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 123716780.1578,
+   "sell_usd_unplanned": 123716780.1578
+  },
+  "fund": {
+   "revenue_fy": 20248000000,
+   "revenue_fy_end": "2026-07-03",
+   "revenue_growth_fy": 175.29571719918425,
+   "revenue_q": 11031000000,
+   "revenue_q_end": "2026-10-02",
+   "revenue_growth_q_yoy": 377.946273830156,
+   "net_income_fy": 11433000000,
+   "net_income_q": 8101000000,
+   "cash": 5136000000,
+   "cash_date": "2026-10-02",
+   "shares_change_1y": -2.909397141088288,
+   "shares": 142289365
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "financing",
+    "certainty": "estimated",
+    "quote": "Because the performance metrics for fiscal 2027 and 2028 were not set as of the end of fiscal 2026, the numbers above reflect target performance for the fiscal 2027 and 2028 tranches. .",
+    "url": "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "-2 insiders sold $123,716,780 outside trading plans",
+   "+1 revenue growth +378% y/y"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "VMAR",
+  "price": 5.11,
+  "today": 7.8059154,
+  "prices": {
+   "ret_1m": -22.10365582184375,
+   "ret_3m": -34.3187661219834,
+   "ret_1y": -99.88171295987235,
+   "from_high": -99.88171295987235,
+   "from_low": 75.60137397919368,
+   "dollar_vol_20d": 96657.80506038666
+  },
+  "tech": {
+   "close": 5.110000133514404,
+   "rsi": 50.61504173090617,
+   "rsi_read": "neutral",
+   "macd": -0.5089577013924709,
+   "signal": -0.6771934870616703,
+   "hist": 0.1682357856691994,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "Vision Marine Technologies Inc.",
+  "cik": 1813783,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 58819776,
+   "revenue_fy_end": "2026-08-31",
+   "revenue_growth_fy": 325.2270946887907,
+   "net_income_fy": -21448990,
+   "cash": 6380935,
+   "cash_date": "2026-08-31",
+   "shares_change_1y": -85.38946436588178,
+   "shares": 716959
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-11-01..2026-11-30",
+    "category": "merger_acquisition",
+    "certainty": "estimated",
+    "quote": "At August 31, 2026, the fair value of $ 5,319,106 reflected:. \u25cf management's estimate of expected net cash proceeds from property sales or, for properties expected to be acquired through the exercise ",
+    "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926129700/vmar-20260831x10k.htm"
+   },
+   {
+    "window": "2026-11-01..2026-11-30",
+    "category": "merger_acquisition",
+    "certainty": "estimated",
+    "quote": "At August 31, 2026, the fair value of $5,319,106 reflected:. \u25cf management's estimate of expected net cash proceeds from property sales or, for properties expected to be acquired through the exercise o",
+    "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926129700/vmar-20260831x10k.htm"
+   },
+   {
+    "window": "2027-01-01..2027-01-31",
+    "category": "merger_acquisition",
+    "certainty": "estimated",
+    "quote": "At August 31, 2026, the fair value of $5,319,106 reflected:. \u25cf management's estimate of expected net cash proceeds from property sales or, for properties expected to be acquired through the exercise o",
+    "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926129700/vmar-20260831x10k.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "+1 revenue growth +325% y/y",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)",
+   "-1 thin trading (~$96,658/day): wide spreads, hard to exit"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "IBM",
+  "price": 245.98,
+  "today": -0.8984372,
+  "prices": {
+   "ret_1m": -4.702262788393064,
+   "ret_3m": 5.244366376927778,
+   "ret_1y": -19.476892173125627,
+   "from_high": -25.239198647338036,
+   "from_low": 19.616557027878343,
+   "dollar_vol_20d": 983152968.1385345
+  },
+  "tech": {
+   "close": 246.13499450683594,
+   "rsi": 55.46467268966326,
+   "rsi_read": "neutral",
+   "macd": -0.42197307563171194,
+   "signal": -0.8880035482328188,
+   "hist": 0.46603047260110686,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+  "cik": 51143,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 67535000000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 7.6203528118177655,
+   "revenue_q": 17103000000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 4.727205927377387,
+   "net_income_fy": 10593000000,
+   "net_income_q": 2190000000,
+   "cash": 9233000000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 1.1110739098447953,
+   "shares": 945120805
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "Transaction Signed \u2014 On July 22, 2026, the company entered into a definitive agreement to acquire a business which is expected to close in the second half of 2026, subject to regulatory approval and o",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000078/ibm-20260630.htm"
+   }
+  ],
+  "score": -1,
+  "why": [
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "BE",
+  "price": 175.88,
+  "today": 7.815852,
+  "prices": {
+   "ret_1m": -20.87719434322446,
+   "ret_3m": -14.74067048582638,
+   "ret_1y": 77.79237728400805,
+   "from_high": -49.142692992463566,
+   "from_low": 128.51759984426002,
+   "dollar_vol_20d": 3132331880.811873
+  },
+  "tech": {
+   "close": 175.88999938964844,
+   "rsi": 46.170984568609576,
+   "rsi_read": "neutral",
+   "macd": -16.483159633368956,
+   "signal": -17.48715508102463,
+   "hist": 1.0039954476556723,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Bloom Energy Corp",
+  "cik": 1664703,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 9646156.75,
+   "sell_usd_unplanned": 9646156.75
+  },
+  "fund": {
+   "revenue_fy": 2001614000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 38.86654169505355,
+   "revenue_q": 1231028000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 139.81173940401027,
+   "net_income_fy": -302116000,
+   "net_income_q": -57077000,
+   "cash": 2486702000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 25.007714342631047,
+   "shares": 295656689
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "financing",
+    "certainty": "estimated",
+    "quote": "These funds will be released to us by the end of 2026 as long as the Energy Server systems continue to perform in compliance with our warranty obligations.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+   }
+  ],
+  "score": -2,
+  "why": [
+   "-2 insiders sold $9,646,157 outside trading plans",
+   "+1 revenue growth +140% y/y",
+   "-1 share count up 25% in a year (dilution)"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "ENLT",
+  "price": 65.95,
+  "today": 1.4927571,
+  "prices": {
+   "ret_1m": -4.267676683777156,
+   "ret_3m": -15.594810078514366,
+   "ret_1y": 66.12089592151219,
+   "from_high": -38.60547563544079,
+   "from_low": 69.9742222810376,
+   "dollar_vol_20d": 12443335.076329041
+  },
+  "tech": {
+   "close": 65.94999694824219,
+   "rsi": 50.26654063193854,
+   "rsi_read": "neutral",
+   "macd": -1.530853017621581,
+   "signal": -1.6211529036563035,
+   "hist": 0.09029988603472239,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Enlight Renewable Energy Ltd.",
+  "cik": 1922641,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 1054498.5519,
+   "sell_usd_unplanned": 1054498.5519
+  },
+  "fund": {
+   "revenue_fy": 488596000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 29.280431820286566,
+   "net_income_fy": 160702000,
+   "cash": 528497000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": 11.442752245225174,
+   "shares": 132133899
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "construction",
+    "certainty": "estimated",
+    "quote": "The construction of CO Bars 1-3 is fully mobilized, and CO Bars 4 and 5 are expected to be fully mobilized in the second half of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326003326/zk2635606.htm"
+   }
+  ],
+  "score": -2,
+  "why": [
+   "-2 insiders sold $1,054,499 outside trading plans",
+   "+1 revenue growth +29% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "FORM",
+  "price": 80.85,
+  "today": 8.683962,
+  "prices": {
+   "ret_1m": -17.08393359561563,
+   "ret_3m": -19.679955204891066,
+   "ret_1y": 47.35593970413281,
+   "from_high": -49.4716430567116,
+   "from_low": 50.120740869033796,
+   "dollar_vol_20d": 126615697.45097046
+  },
+  "tech": {
+   "close": 80.80999755859375,
+   "rsi": 44.62664776314274,
+   "rsi_read": "neutral",
+   "macd": -7.711841199025798,
+   "signal": -8.235962379028038,
+   "hist": 0.5241211800022398,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "FORMFACTOR INC",
+  "cik": 1039399,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 3425064.52,
+   "sell_usd_unplanned": 3425064.52
+  },
+  "fund": {
+   "revenue_fy": 784993000,
+   "revenue_fy_end": "2025-12-27",
+   "revenue_growth_fy": 2.8017323228553215,
+   "revenue_q": 280547000,
+   "revenue_q_end": "2026-09-26",
+   "revenue_growth_q_yoy": 38.42142138191005,
+   "net_income_fy": 54361000,
+   "net_income_q": 73820000,
+   "cash": 138179000,
+   "cash_date": "2026-09-26",
+   "shares_change_1y": 1.1429968797722179,
+   "shares": 78403115
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-12-01..2026-12-31",
+    "category": "production",
+    "certainty": "estimated",
+    "quote": "The Baldwin Park site manufactured through January 2026 and the Carlsbad site is expected to manufacture through December 2026. . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000033/form-20260627.htm"
+   },
+   {
+    "window": "2026-12-01..2026-12-31",
+    "category": "production",
+    "certainty": "estimated",
+    "quote": "The Baldwin Park site manufactured through January 2026 and the Carlsbad site is expected to manufacture through December 2026. . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "production",
+    "certainty": "estimated",
+    "quote": "Production ramps are expected to begin at this site late in the fourth quarter of fiscal 2026. . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000033/form-20260627.htm"
+   }
+  ],
+  "score": -2,
+  "why": [
+   "-2 insiders sold $3,425,065 outside trading plans",
+   "+1 revenue growth +38% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "SMR",
+  "price": 3.675,
+  "today": 5.6034465,
+  "prices": {
+   "ret_1m": -37.83783751129669,
+   "ret_3m": -60.302050862627695,
+   "ret_1y": -79.64601724399304,
+   "from_high": -83.8949671539546,
+   "from_low": 13.230771284836983,
+   "dollar_vol_20d": 133635563.01098299
+  },
+  "tech": {
+   "close": 3.680000066757202,
+   "rsi": 34.77535964571868,
+   "rsi_read": "neutral",
+   "macd": -0.7229686300314304,
+   "signal": -0.7188181802250545,
+   "hist": -0.004150449806375911,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 8,
+   "cross_dir": "bearish"
+  },
+  "name": "NUSCALE POWER Corp",
+  "cik": 1822966,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 347600.0,
+   "sell_usd_unplanned": 347600.0
+  },
+  "fund": {
+   "revenue_fy": 31479000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -15.024969631529217,
+   "revenue_q": 281000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": -96.59063334142198,
+   "net_income_fy": -355794000,
+   "net_income_q": -43653000,
+   "cash": 513359000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-12-16..2026-12-16",
+    "category": "debt_maturity",
+    "certainty": "confirmed",
+    "quote": "The plaintiff's opposition to this motion is due on or before November 16, 2026, and the Company's reply in support of its motion is due on or before December 16, 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm"
+   }
+  ],
+  "score": -2,
+  "why": [
+   "-1 revenue shrinking -97% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "NVDA",
+  "price": 150.805,
+  "today": 0.20930772,
+  "prices": {
+   "ret_1m": -29.45099783451749,
+   "ret_3m": -31.72615207728392,
+   "ret_1y": -16.22109707403897,
+   "from_high": -36.99423292537142,
+   "from_low": 20.078867263728227,
+   "dollar_vol_20d": 57489399365.71974
+  },
+  "tech": {
+   "close": 150.73500061035156,
+   "rsi": 38.26301346152289,
+   "rsi_read": "neutral",
+   "macd": -15.715091614962432,
+   "signal": -16.157178315011716,
+   "hist": 0.4420867000492841,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "NVIDIA CORP",
+  "cik": 1045810,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 972142094.9499,
+   "sell_usd_unplanned": 972142094.9499
+  },
+  "fund": {
+   "revenue_fy": 26914000000,
+   "revenue_fy_end": "2022-01-30",
+   "revenue_growth_fy": 61.403298350824585,
+   "revenue_q": 3105000000,
+   "revenue_q_end": "2020-01-26",
+   "revenue_growth_q_yoy": 40.816326530612244,
+   "net_income_fy": 120067000000,
+   "net_income_q": 59688000000,
+   "cash": 22443000000,
+   "cash_date": "2026-07-26",
+   "shares_change_1y": -0.8230452674897082,
+   "shares": 24100000000
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-06-30",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "The transaction is expected to close in the first half of 2027, subject to the satisfaction or waiver of customary closing conditions, including receipt of required regulatory approvals. . . .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+   }
+  ],
+  "score": -2,
+  "why": [
+   "-2 insiders sold $972,142,095 outside trading plans",
+   "+1 revenue growth +41% y/y",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "ASX",
+  "price": 33.37,
+  "today": 5.7686205,
+  "prices": {
+   "ret_1m": -25.061730879311284,
+   "ret_3m": -9.648179615146091,
+   "ret_1y": 125.11799388593796,
+   "from_high": -29.86344665602505,
+   "from_low": 126.33897167141153,
+   "dollar_vol_20d": 416483140.54728854
+  },
+  "tech": {
+   "close": 33.3849983215332,
+   "rsi": 47.65478838725154,
+   "rsi_read": "neutral",
+   "macd": -2.440830566337702,
+   "signal": -2.58200111216223,
+   "hist": 0.14117054582452804,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "ASE Technology Holding Co., Ltd.",
+  "cik": 1122411,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 2256000.0,
+   "sell_usd_unplanned": 2256000.0
+  },
+  "fund": {
+   "revenue_fy": 20573405000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 13.300487320733856,
+   "net_income_fy": 1313243000,
+   "cash": 2947684000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": 0.7270611560246998,
+   "shares": 4447029782
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "financing",
+    "certainty": "estimated",
+    "quote": "Fourth Quarter 2026 Outlook (2/2) \uf06e ATM \uf06e In NT dollar terms, our ATM 4th quarter revenue should grow by 11 to 13 percent quarter over quarter; \uf06e Our ATM 4th quarter gross margin should increase by 10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326016323/dp255782_6k.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "guidance",
+    "certainty": "estimated",
+    "quote": "Fourth Quarter 2026 Outlook (1/2) Based on our current business outlook and exchange rate assumptions of 1 US dollar to 31 .9 NT dollars (versus 31 .9 in 3 rd quarter 2026) , management projects overa",
+    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326016323/dp255782_6k.htm"
+   },
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "financing",
+    "certainty": "estimated",
+    "quote": "Leading - edge advanced packaging and overall testing outpaced growth. \uf06e For ATM business, we expect to maintain the same growth m omentum into 2H2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326011353/dp250875_6k.htm"
+   }
+  ],
+  "score": -2,
+  "why": [
+   "-2 insiders sold $2,256,000 outside trading plans"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "IONQ",
+  "price": 26.51,
+  "today": 5.997601,
+  "prices": {
+   "ret_1m": -16.456492516873457,
+   "ret_3m": -32.58713031232481,
+   "ret_1y": -43.76060993059955,
+   "from_high": -63.23019271234558,
+   "from_low": 27.89575713412389,
+   "dollar_vol_20d": 654597146.9132713
+  },
+  "tech": {
+   "close": 26.5,
+   "rsi": 45.828697662256225,
+   "rsi_read": "neutral",
+   "macd": -2.6360636374711675,
+   "signal": -2.7300906666312796,
+   "hist": 0.09402702916011219,
    "trend": "bullish",
    "momentum": "rising",
    "cross": "bullish cross",
@@ -196,6 +4687,7 @@
    "buy_usd": 0,
    "exec_buy_usd": 0,
    "fund_buy_usd": 0,
+   "director_buy_usd": 0,
    "buyers": 0,
    "sell_usd": 89564.47,
    "sell_usd_unplanned": 89564.47
@@ -243,24 +4735,1201 @@
   "verdict": "WEAK"
  },
  {
-  "ticker": "PWCM",
-  "price": 0.459,
-  "today": 30.620378,
+  "ticker": "CAPR",
+  "price": 1.9582,
+  "today": 4.1595736,
   "prices": {
-   "ret_1m": -31.69642892780201,
-   "ret_3m": -59.73684235292789,
-   "ret_1y": -97.93010143310484,
-   "from_high": -98.08350740377765,
-   "from_low": 31.518619576948794,
-   "dollar_vol_20d": 152133.72666316628
+   "ret_1m": -70.43740566643638,
+   "ret_3m": -80.22199729237326,
+   "ret_1y": -70.52631563851614,
+   "from_high": -94.45387654305529,
+   "from_low": 4.2553214424603025,
+   "dollar_vol_20d": 49209386.42115841
   },
   "tech": {
-   "close": 0.45899999141693115,
-   "rsi": 44.9203578321563,
+   "close": 1.9600000381469727,
+   "rsi": 27.326948894441472,
+   "rsi_read": "oversold",
+   "macd": -1.467375077254598,
+   "signal": -0.6449162596792465,
+   "hist": -0.8224588175753514,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 6,
+   "cross_dir": "bearish"
+  },
+  "name": "CAPRICOR THERAPEUTICS, INC.",
+  "cik": 1133869,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 0,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -100.0,
+   "revenue_q": 2261642,
+   "revenue_q_end": "2024-09-30",
+   "revenue_growth_q_yoy": -63.4382475774409,
+   "net_income_fy": -105043946,
+   "net_income_q": -42656101,
+   "cash": 44279993,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 27.174220049990726,
+   "shares": 58142114
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "The contractual term is estimated to commence on the earlier of (i) the date on which the Company's lease contingency related to FDA approval is satisfied or waived or (ii) December 31, 2026, with ren",
+    "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926097294/capr-20260630x10q.htm"
+   },
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "In determining the lease term, the Company evaluated the right of either party to terminate the ARE Lease if FDA approval of Deramiocel is not received by December 31, 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926097294/capr-20260630x10q.htm"
+   },
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "Subject to the terms of the Lease, if Capricor does not receive FDA approval of Deramiocel for the treatment of Duchenne muscular dystrophy by December 31, 2026, then either Capricor or Landlord may t",
+    "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926083559/capr-20260709x8k.htm"
+   }
+  ],
+  "score": -3,
+  "why": [
+   "-1 revenue shrinking -63% y/y",
+   "-1 share count up 27% in a year (dilution)",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "SLS",
+  "price": 14.19,
+  "today": 3.8799396,
+  "prices": {
+   "ret_1m": 39.66535229818617,
+   "ret_3m": 6.371809730680655,
+   "ret_1y": 845.9999720255533,
+   "from_high": -25.900784004964084,
+   "from_low": 920.8632896704293,
+   "dollar_vol_20d": 248858484.51455098
+  },
+  "tech": {
+   "close": 14.1899995803833,
+   "rsi": 57.66035502903665,
    "rsi_read": "neutral",
-   "macd": -0.08613988993337485,
-   "signal": -0.09943913824625228,
-   "hist": 0.013299248312877432,
+   "macd": 0.9265993813644968,
+   "signal": 0.6030654997540186,
+   "hist": 0.32353388161047825,
+   "trend": "bullish",
+   "momentum": "falling",
+   "cross": null,
+   "cross_days_ago": 8,
+   "cross_dir": "bullish"
+  },
+  "name": "SELLAS Life Sciences Group, Inc.",
+  "cik": 1390478,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 716681.86,
+   "sell_usd_unplanned": 716681.86
+  },
+  "fund": {
+   "revenue_fy": 0,
+   "revenue_fy_end": "2023-12-31",
+   "revenue_growth_fy": -100.0,
+   "revenue_q": 0,
+   "revenue_q_end": "2023-09-30",
+   "net_income_fy": -26863000,
+   "net_income_q": -10091000,
+   "cash": 134711000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 43.11706445445582,
+   "shares": 203859151
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-11-01..2026-11-30",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "Upon completion of this analysis, we expect to announce the preliminary topline primary endpoint results from the trial in accordance with the study's pre-specified statistical analysis plan in Novemb",
+    "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm"
+   },
+   {
+    "window": "2027-01-01..2027-06-30",
+    "category": "regulatory_fda",
+    "certainty": "conditional",
+    "quote": "We expect this study will be used as the basis for submission of a Biologics License Application, or BLA, in the first half of 2027, subject to agreement with the U.S. Food and Drug Administration, or",
+    "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926130132/tm2629996d2_424b5.htm"
+   },
+   {
+    "window": "2027-01-01..2027-06-30",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "Based on these results, we plan to meet with the FDA to discuss an accelerated filing strategy and advance preparations for a BLA submission for GPS in the first half of 2027.. .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926129063/tm2629996d1_424b5.htm"
+   }
+  ],
+  "score": -3,
+  "why": [
+   "-1 revenue shrinking -100% y/y",
+   "-1 share count up 43% in a year (dilution)",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "DHT",
+  "price": 21.91,
+  "today": 0.1599993,
+  "prices": {
+   "ret_1m": -12.639553771679267,
+   "ret_3m": 11.785711331548265,
+   "ret_1y": 69.84496507999405,
+   "from_high": -17.600602776680685,
+   "from_low": 88.23023368706949,
+   "dollar_vol_20d": 110259787.51130581
+  },
+  "tech": {
+   "close": 21.90999984741211,
+   "rsi": 48.54267850483101,
+   "rsi_read": "neutral",
+   "macd": -0.38924177489987244,
+   "signal": -0.4666488962358396,
+   "hist": 0.07740712133596717,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 1,
+   "cross_dir": "bullish"
+  },
+  "name": "DHT Holdings, Inc.",
+  "cik": 1331284,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 1198800.0,
+   "sell_usd_unplanned": 1198800.0
+  },
+  "fund": {
+   "revenue_fy": 498400000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -12.83254018640264,
+   "revenue_q": 107348000,
+   "revenue_q_end": "2025-09-30",
+   "revenue_growth_q_yoy": -24.45973808468267,
+   "net_income_fy": 210962000,
+   "net_income_q": 44805000,
+   "cash": 79034000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": 0.5102432566879145,
+   "shares": 160799407
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -3,
+  "why": [
+   "-2 insiders sold $1,198,800 outside trading plans",
+   "-1 revenue shrinking -24% y/y"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "RGTI",
+  "price": 8.915,
+  "today": 4.5134845,
+  "prices": {
+   "ret_1m": -26.077946503617355,
+   "ret_3m": -43.071519484553036,
+   "ret_1y": -61.982943830252005,
+   "from_high": -70.34264763725756,
+   "from_low": 24.51117530505591,
+   "dollar_vol_20d": 181391716.6743815
+  },
+  "tech": {
+   "close": 8.914999961853027,
+   "rsi": 42.90102173175214,
+   "rsi_read": "neutral",
+   "macd": -1.1683060160629193,
+   "signal": -1.2014550370302843,
+   "hist": 0.03314902096736505,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Rigetti Computing, Inc.",
+  "cik": 1838359,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 2579810.4083,
+   "sell_usd_unplanned": 2579810.4083
+  },
+  "fund": {
+   "revenue_q": 2201000,
+   "revenue_q_end": "2023-03-31",
+   "revenue_growth_q_yoy": 4.610266159695819,
+   "net_income_fy": -216210000,
+   "net_income_q": -3137000,
+   "cash": 45799000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 3.8654339309513563,
+   "shares": 342783018
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "The system will be installed on-premises at C-DAC's Bengaluru center and is expected to be deployed in the fourth quarter of 2026.. \u200b .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926125161/rgti-20260930x10q.htm"
+   },
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "The system will be installed on-premises at C - DAC's Bengaluru center and is expected to be deployed in the second half of 2026.. \u200b .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926091993/rgti-20260630x10q.htm"
+   }
+  ],
+  "score": -3,
+  "why": [
+   "-2 insiders sold $2,579,810 outside trading plans",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "QBTS",
+  "price": 8.24,
+  "today": 8.707122,
+  "prices": {
+   "ret_1m": -28.93598741875928,
+   "ret_3m": -52.23837332444421,
+   "ret_1y": -61.647991954586224,
+   "from_high": -74.47965050308618,
+   "from_low": 25.99693522423159,
+   "dollar_vol_20d": 150775089.76149836
+  },
+  "tech": {
+   "close": 8.21500015258789,
+   "rsi": 41.33888480928399,
+   "rsi_read": "neutral",
+   "macd": -1.3707674874999238,
+   "signal": -1.4436143877848104,
+   "hist": 0.0728469002848866,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "D-Wave Quantum Inc.",
+  "cik": 1907982,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 19800.55,
+   "sell_usd_unplanned": 19800.55
+  },
+  "fund": {
+   "revenue_fy": 24587000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 178.54310637815792,
+   "revenue_q": 4513000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 20.700722118213434,
+   "net_income_fy": -355062000,
+   "net_income_q": -48197000,
+   "cash": 279366000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 8.701095831953687,
+   "shares": 376886897
+  },
+  "risks": [
+   "delisting notice",
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "score": -3,
+  "why": [
+   "+1 revenue growth +21% y/y",
+   "-3 delisting notice",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "ARQQ",
+  "price": 16.24,
+  "today": 17.980381,
+  "prices": {
+   "ret_1m": -7.72727602769514,
+   "ret_3m": -18.309856857700556,
+   "ret_1y": -38.53141663807208,
+   "from_high": -48.44444517105345,
+   "from_low": 63.216081230433495,
+   "dollar_vol_20d": 6315503.580215263
+  },
+  "tech": {
+   "close": 16.239999771118164,
+   "rsi": 55.741010427197864,
+   "rsi_read": "neutral",
+   "macd": -1.0929931947044889,
+   "signal": -1.3900498806724277,
+   "hist": 0.2970566859679389,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Arqit Quantum Inc.",
+  "cik": 1859690,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 369272.5027,
+   "sell_usd_unplanned": 369272.5027
+  },
+  "fund": {
+   "revenue_fy": 293000,
+   "revenue_fy_end": "2024-09-30",
+   "revenue_growth_fy": -54.21875000000001,
+   "net_income_fy": -54581000,
+   "cash": 24781000,
+   "cash_date": "2025-03-31",
+   "shares_change_1y": -92.94096444526312,
+   "shares": 11545354
+  },
+  "risks": [],
+  "catalysts": [],
+  "score": -3,
+  "why": [
+   "-1 revenue shrinking -54% y/y",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)",
+   "-1 up 18% today: buying after the move"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "LAES",
+  "price": 1.7482,
+  "today": 27.605843,
+  "prices": {
+   "ret_1m": 11.783435452158164,
+   "ret_3m": -29.518072750604496,
+   "ret_1y": -58.0143524568237,
+   "from_high": -66.11969008897616,
+   "from_low": 82.43242958566346,
+   "dollar_vol_20d": 16023845.07493118
+  },
+  "tech": {
+   "close": 1.7549999952316284,
+   "rsi": 62.183867531567564,
+   "rsi_read": "neutral",
+   "macd": -0.11096898248947773,
+   "signal": -0.17866205933858864,
+   "hist": 0.06769307684911091,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "SEALSQ Corp",
+  "cik": 1951222,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 170293.5,
+   "sell_usd_unplanned": 170293.5
+  },
+  "fund": {
+   "revenue_fy": 18252000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 66.21437027593116,
+   "net_income_fy": -34194000,
+   "cash": 417657000,
+   "cash_date": "2025-12-31",
+   "shares_change_1y": 91.44947008391753,
+   "shares": 191525129
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-03-31",
+    "category": "listing_compliance",
+    "certainty": "conditional",
+    "quote": "The Business Combination is expected to be completed in the first quarter of 2027, subject to customary closing conditions, including the approval of GigCapital8's shareholders, the effectiveness of t",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026109268/ea030803902-425_sealsq.htm"
+   }
+  ],
+  "score": -3,
+  "why": [
+   "+1 revenue growth +66% y/y",
+   "-3 share count up 91% in a year (heavy dilution)",
+   "-1 up 28% today: buying after the move"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "ANT",
+  "price": 101.62,
+  "today": 10.60079,
+  "prices": {},
+  "tech": null,
+  "name": "Anthropic, PBC",
+  "cik": 2130357,
+  "insiders": {
+   "buy_usd": 4999920.0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 4999920.0,
+   "buyers": 1,
+   "sell_usd": 560810748.0,
+   "sell_usd_unplanned": 560810748.0,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 83.0
+  },
+  "fund": {},
+  "risks": [
+   "reverse-split charter change",
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-12-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "SpaceXAI Arrangements, we agreed to spend an aggregate of up to $120.5 billion over terms extending into . 2029, consisting of approximately $3.1 billion in the aggregate per month once all capacity h",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+   },
+   {
+    "window": "2026-12-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "SpaceXAI Arrangements, we agreed to spend an aggregate of up to $120.5 billion over terms extending into . 2029, consisting of approximately $3.1 billion in the aggregate per month once all capacity h",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   },
+   {
+    "window": "2026-12-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "SpaceXAI Arrangements, we agreed to spend an aggregate of up to $120.5 billion over terms extending into . 2029, consisting of approximately $3.1 billion in the aggregate per month once all capacity h",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+   }
+  ],
+  "vs_last_buy": 22.43373493975904,
+  "score": -3,
+  "why": [
+   "+2 directors / founders bought $4,999,920 personally (90d)",
+   "-2 insiders sold $560,810,748 outside trading plans",
+   "-1 already +22% above the latest insider buy",
+   "-1 share offering registered/priced",
+   "-1 reverse-split charter change"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "SPCX",
+  "price": 136.6299,
+  "today": 2.2755458,
+  "prices": {
+   "ret_1m": -4.976025917353965,
+   "ret_3m": -4.843765464271133,
+   "ret_1y": -15.048152643638579,
+   "from_high": -35.318607255630376,
+   "from_low": 26.286136479985966,
+   "dollar_vol_20d": 13812282107.402018
+  },
+  "tech": {
+   "close": 136.72999572753906,
+   "rsi": 48.56711484385582,
+   "rsi_read": "neutral",
+   "macd": -3.5844915880352914,
+   "signal": -3.5783793564680884,
+   "hist": -0.006112231567203086,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 5,
+   "cross_dir": "bearish"
+  },
+  "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+  "cik": 1181412,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 52546492.515700005,
+   "sell_usd_unplanned": 52546492.515700005
+  },
+  "fund": {
+   "revenue_q": 14575000000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 161.38809182209468,
+   "net_income_q": 4404000000,
+   "cash": 51294000000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "reverse-split charter change",
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "construction",
+    "certainty": "estimated",
+    "quote": "In addition to . the under-construction Starship launch pad at LC-39A expected to be completed by the end of 2026, SpaceX is . constructing Space Launch Complex 37 (SLC-37) on Cape Canaveral Space For",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+   },
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "We expect Starship to commence payload delivery to orbit in the second half of 2026 . following additional flight tests.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+   },
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "We expect Starship to commence payload delivery to . orbit in the second half of 2026. .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+   }
+  ],
+  "score": -3,
+  "why": [
+   "-2 insiders sold $52,546,493 outside trading plans",
+   "+1 revenue growth +161% y/y",
+   "-1 share offering registered/priced",
+   "-1 reverse-split charter change"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "CRDF",
+  "price": 0.991,
+  "today": 13.127855,
+  "prices": {
+   "ret_1m": 8.901095395790225,
+   "ret_3m": 0.10100879957208875,
+   "ret_1y": -54.33179899446693,
+   "from_high": -69.12772632756068,
+   "from_low": 35.75342065331915,
+   "dollar_vol_20d": 1539056.8662234335
+  },
+  "tech": {
+   "close": 0.9909999966621399,
+   "rsi": 60.49425373967991,
+   "rsi_read": "neutral",
+   "macd": -0.008709400103690701,
+   "signal": -0.03311825982628925,
+   "hist": 0.02440885972259855,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 9,
+   "cross_dir": "bullish"
+  },
+  "name": "Cardiff Oncology, Inc.",
+  "cik": 1213037,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 593000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -13.17715959004392,
+   "revenue_q": 171000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 42.50000000000001,
+   "net_income_fy": -45851,
+   "net_income_q": -8857000,
+   "cash": 12060000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 15.490792208925086,
+   "shares": 77795249
+  },
+  "risks": [
+   "delisting notice",
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-12-24..2026-12-24",
+    "category": "shareholder_meeting",
+    "certainty": "estimated",
+    "quote": "Any appropriate proposal submitted by a stockholder and intended to be presented at the 2027 Annual Meeting of Stockholders (the \"2027 Annual Meeting\") must be submitted in writing to our Secretary at",
+    "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526352135/crdf_pre_14a_2026_proxy.htm"
+   },
+   {
+    "window": "2026-12-24..2026-12-24",
+    "category": "shareholder_meeting",
+    "certainty": "estimated",
+    "quote": "Any appropriate proposal submitted by a stockholder and intended to be presented at the 2027 Annual Meeting of Stockholders (the \"2027 Annual Meeting\") must be submitted in writing to our Secretary at",
+    "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526368249/crdf_def_14a_special_pro.htm"
+   },
+   {
+    "window": "2026-12-24..2026-12-24",
+    "category": "shareholder_meeting",
+    "certainty": "conditional",
+    "quote": "If you wish to submit a proposal that is not to be included in the proxy materials for the 2027 Annual Meeting, your proposal must be submitted in writing to our Secretary at 11055 Flintkote Avenue, S",
+    "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526368249/crdf_def_14a_special_pro.htm"
+   }
+  ],
+  "score": -4,
+  "why": [
+   "+1 revenue growth +43% y/y",
+   "-1 share count up 15% in a year (dilution)",
+   "-3 delisting notice",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "LAB",
+  "price": 23.26,
+  "today": 2.7317083,
+  "prices": {
+   "ret_1m": 2.2417678197309776,
+   "ret_3m": -0.6619636381053673,
+   "ret_1y": -53.199195428933535,
+   "from_high": -60.44217596822434,
+   "from_low": 23.205681371238107,
+   "dollar_vol_20d": 649623.5197392463
+  },
+  "tech": {
+   "close": 23.260000228881836,
+   "rsi": 52.84913824341072,
+   "rsi_read": "neutral",
+   "macd": -0.3897407623185565,
+   "signal": -0.4004709996385758,
+   "hist": 0.01073023732001932,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "STANDARD BIOTOOLS INC.",
+  "cik": 1162194,
+  "insiders": {
+   "buy_usd": 3299409.5203,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 3252512.0203,
+   "director_buy_usd": 46897.5,
+   "buyers": 2,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-27",
+   "last_buy_price": 0.6395
+  },
+  "fund": {
+   "revenue_fy": 85331000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -6.237913150492269,
+   "revenue_q": 19385000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": -0.854132569558097,
+   "net_income_fy": -74896000,
+   "net_income_q": 13483000,
+   "cash": 267487000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 2.6588524676844694,
+   "shares": 394790441
+  },
+  "risks": [
+   "delisting notice",
+   "reverse-split charter change",
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-11-30..2026-11-30",
+    "category": "listing_compliance",
+    "certainty": "estimated",
+    "quote": "The Company expects that its Common Stock will begin trading on The Nasdaq Stock Market LLC (\"Nasdaq\") on a split-adjusted basis at the open of trading on November 30, 2026, under the Company's existi",
+    "url": "https://www.sec.gov/Archives/edgar/data/1162194/000114036126045589/lab-20261124.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "merger_acquisition",
+    "certainty": "estimated",
+    "quote": "The Merger is expected to close in the fourth quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526445534/lab-20260930.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "shareholder_meeting",
+    "certainty": "estimated",
+    "quote": "The Merger is expected to close in the fourth quarter of 2026 following the effectiveness of the registration statement on Form S-4 of which this proxy statement/prospectus forms a part, receipt of ap",
+    "url": "https://www.sec.gov/Archives/edgar/data/1162194/000114036126041305/ny20077604x11_424b3.htm"
+   }
+  ],
+  "score": -4,
+  "why": [
+   "+1 funds/10% owners/directors bought $3,252,512 (weaker than executives)",
+   "-3 delisting notice",
+   "-1 share offering registered/priced",
+   "-1 reverse-split charter change"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "NANO",
+  "price": 3.71,
+  "today": -4.871796,
+  "prices": {
+   "ret_1m": -10.817303504111342,
+   "ret_3m": -65.29466619479561,
+   "ret_1y": -64.32692140164453,
+   "from_high": -67.39894551108941,
+   "from_low": 22.039476470438757,
+   "dollar_vol_20d": 906731.5387695313
+  },
+  "tech": {
+   "close": 3.7100000381469727,
+   "rsi": 37.36454289964041,
+   "rsi_read": "neutral",
+   "macd": -0.8943590530236052,
+   "signal": -1.1141527027496605,
+   "hist": 0.2197936497260553,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Forge Nano Holdings, Inc.",
+  "cik": 2101833,
+  "insiders": {
+   "buy_usd": 274659.44,
+   "exec_buy_usd": 24012.0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 250647.44,
+   "buyers": 2,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-24",
+   "last_buy_price": 3.068
+  },
+  "fund": {
+   "net_income_q": 37502040,
+   "cash": 0,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "delisting notice",
+   "reverse-split charter change",
+   "share offering registered/priced"
+  ],
+  "catalysts": [],
+  "vs_last_buy": 20.925684485006514,
+  "score": -4,
+  "why": [
+   "+2 executives bought $24,012 (90d)",
+   "-1 already +21% above the latest insider buy",
+   "-3 delisting notice",
+   "-1 share offering registered/priced",
+   "-1 reverse-split charter change"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "INFQ",
+  "price": 7.375,
+  "today": 4.609926,
+  "prices": {
+   "ret_1m": -21.84517871633621,
+   "ret_3m": -43.61132320089007,
+   "ret_1y": -52.726107675273596,
+   "from_high": -62.908910043893975,
+   "from_low": 16.613919072437078,
+   "dollar_vol_20d": 52351973.829632044
+  },
+  "tech": {
+   "close": 7.369999885559082,
+   "rsi": 42.78705009922158,
+   "rsi_read": "neutral",
+   "macd": -0.8179734109411889,
+   "signal": -0.8226139514320921,
+   "hist": 0.004640540490903233,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "Infleqtion, Inc.",
+  "cik": 2007825,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 1769178.0473,
+   "sell_usd_unplanned": 1769178.0473
+  },
+  "fund": {
+   "revenue_fy": 31108000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 10.728269381362576,
+   "revenue_q": 9149000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 25.140199699083567,
+   "net_income_fy": -32228000,
+   "net_income_q": -19679000,
+   "cash": 51890000,
+   "cash_date": "2026-09-30",
+   "shares": 226246945
+  },
+  "risks": [
+   "late filing",
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "contract",
+    "certainty": "estimated",
+    "quote": "The Company expects to recognize revenue of $ 17.2 million, $ 2.2 million, and $ 0.1 million from remaining performance obligations that are unsatisfied (or partially unsatisfied) for non-cancelable. ",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227206/d131935d10q.htm"
+   },
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "contract",
+    "certainty": "estimated",
+    "quote": "The Company expects to recognize revenue of $17.2 million, $2.2 million, and $0.1 million from remaining performance obligations that are unsatisfied (or partially unsatisfied) for non-cancelable cont",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227233/d117679d424b3.htm"
+   }
+  ],
+  "score": -4,
+  "why": [
+   "-2 insiders sold $1,769,178 outside trading plans",
+   "+1 revenue growth +25% y/y",
+   "-2 late filing",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "CRVO",
+  "price": 1.98,
+  "today": -9.174314,
+  "prices": {
+   "ret_1m": 13.142858232770639,
+   "ret_3m": -24.714831448043796,
+   "ret_1y": -78.52494618515287,
+   "from_high": -78.52494618515287,
+   "from_low": 48.87217708153977,
+   "dollar_vol_20d": 1984840.32927289
+  },
+  "tech": {
+   "close": 1.9800000190734863,
+   "rsi": 51.341404974513345,
+   "rsi_read": "neutral",
+   "macd": -0.010441000406077983,
+   "signal": -0.11878592217370255,
+   "hist": 0.10834492176762457,
+   "trend": "bullish",
+   "momentum": "falling",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "CervoMed Inc.",
+  "cik": 1053691,
+  "insiders": {
+   "buy_usd": 152621.104,
+   "exec_buy_usd": 152621.104,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-18",
+   "last_buy_price": 1.52621104
+  },
+  "fund": {
+   "revenue_fy": 4006510,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -58.8568422959437,
+   "revenue_q": 0,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": -100.0,
+   "net_income_fy": -26970000,
+   "net_income_q": -5895431,
+   "cash": 6059804,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 63.50372252739977,
+   "shares": 15128540
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-07-01..2026-12-31",
+    "category": "regulatory_fda",
+    "certainty": "estimated",
+    "quote": "We anticipate that our operating expenses may decline in the second half of 2026 as compared to our recent historical operating expenses as the number of our ongoing clinical trials and CMC activities",
+    "url": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926026592/crvo20260630_10q.htm"
+   }
+  ],
+  "vs_last_buy": 29.733041375457493,
+  "score": -5,
+  "why": [
+   "+2 executives bought $152,621 (90d)",
+   "-1 already +30% above the latest insider buy",
+   "-1 revenue shrinking -100% y/y",
+   "-3 share count up 64% in a year (heavy dilution)",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "QSI",
+  "price": 0.9206,
+  "today": 5.621848,
+  "prices": {
+   "ret_1m": -47.38857064928327,
+   "ret_3m": 20.195828499533942,
+   "ret_1y": -28.627903809004906,
+   "from_high": -47.38857064928327,
+   "from_low": 31.153843998517196,
+   "dollar_vol_20d": 6424359.347098788
+  },
+  "tech": {
+   "close": 0.9207000136375427,
+   "rsi": 39.78483364631007,
+   "rsi_read": "neutral",
+   "macd": -0.10107405015645399,
+   "signal": -0.06678892037982048,
+   "hist": -0.034285129776633505,
+   "trend": "bearish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "Quantum-Si Inc",
+  "cik": 1816431,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 39411.1564,
+   "sell_usd_unplanned": 39411.1564
+  },
+  "fund": {
+   "revenue_fy": 2436000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -20.34009156311315,
+   "revenue_q": 212000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": -61.59420289855073,
+   "net_income_fy": -101339000,
+   "net_income_q": -22316000,
+   "cash": 25578000,
+   "cash_date": "2026-09-30"
+  },
+  "risks": [
+   "delisting notice"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "commercial_launch",
+    "certainty": "estimated",
+    "quote": "On August 13, 2026, we announced the anticipated launch date of Proteus had moved from the end of 2026 to the second quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1816431/000181643126000074/qsi-20260930.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "commercial_launch",
+    "certainty": "estimated",
+    "quote": "On August 13, 2026, we announced the anticipated launch date of Proteus had moved from the end of 2026 to the second quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1816431/000181643126000056/qsi-20260630.htm"
+   },
+   {
+    "window": "2026-10-01..2026-12-31",
+    "category": "commercial_launch",
+    "certainty": "estimated",
+    "quote": "\u2022 our Proteus TM platform (\"Proteus\"), which was originally anticipated to be launched at the end of 2026, is now estimated to be commercially available in the second quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1816431/000181643126000056/qsi-20260630.htm"
+   }
+  ],
+  "score": -5,
+  "why": [
+   "-1 revenue shrinking -62% y/y",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)",
+   "-3 delisting notice"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "XTIA",
+  "price": 0.71015,
+  "today": -9.787852,
+  "prices": {
+   "ret_1m": -36.022523037731894,
+   "ret_3m": -47.39629697099797,
+   "ret_1y": -53.58496622792972,
+   "from_high": -76.79248311396486,
+   "from_low": 0.0,
+   "dollar_vol_20d": 730598.8762638569
+  },
+  "tech": {
+   "close": 0.7101500034332275,
+   "rsi": 37.657062308762676,
+   "rsi_read": "neutral",
+   "macd": -0.04680349912916082,
+   "signal": -0.025653391049771462,
+   "hist": -0.021150108079389357,
+   "trend": "bearish",
+   "momentum": "falling",
+   "cross": null,
+   "cross_days_ago": 9,
+   "cross_dir": "bearish"
+  },
+  "name": "XTI Aerospace, Inc.",
+  "cik": 1529113,
+  "insiders": {
+   "buy_usd": 94774.3858,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "director_buy_usd": 94774.3858,
+   "buyers": 2,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0,
+   "last_buy_date": "2026-11-20",
+   "last_buy_price": 0.79
+  },
+  "fund": {
+   "revenue_fy": 3202000,
+   "revenue_fy_end": "2024-12-31",
+   "revenue_growth_fy": -29.811486190267424,
+   "revenue_q": 918000,
+   "revenue_q_end": "2024-09-30",
+   "net_income_fy": 68491000,
+   "net_income_q": 26002000,
+   "cash": 5657000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 17.357504309049098,
+   "shares": 38477789
+  },
+  "risks": [
+   "auditor change",
+   "delisting notice",
+   "late filing"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-11-30..2026-11-30",
+    "category": "debt_maturity",
+    "certainty": "confirmed",
+    "quote": "The restructured Seller Notes have an aggregate principal amount of approximately $4.7 million, bear interest at 8.5% per annum from June 30, 2026, require aggregate monthly payments of principal and ",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000162828026073407/xtia-20260930.htm"
+   },
+   {
+    "window": "2026-11-30..2026-11-30",
+    "category": "debt_maturity",
+    "certainty": "confirmed",
+    "quote": "The restructured Seller Notes have an aggregate principal amount of approximately $4.7 million, bear interest at 8.5% per annum, require monthly payments of principal and interest of approximately $95",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000162828026073407/xtia-20260930.htm"
+   },
+   {
+    "window": "2026-11-30..2026-11-30",
+    "category": "debt_maturity",
+    "certainty": "conditional",
+    "quote": "The Restructured Notes have an aggregate principal amount of $ 4.7 million, bear interest at 8.5 % per annum (or 9.5 % per annum if the Company elects, before October 31, 2027, to pay interest in kind",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000162828026073407/xtia-20260930.htm"
+   }
+  ],
+  "vs_last_buy": -10.107594936708875,
+  "score": -5,
+  "why": [
+   "+2 price is -10.1% vs the latest insider buy (at or below their price)",
+   "-1 revenue shrinking -30% y/y",
+   "-1 share count up 17% in a year (dilution)",
+   "-3 delisting notice",
+   "-2 late filing"
+  ],
+  "verdict": "AVOID / TRIM"
+ },
+ {
+  "ticker": "PWCM",
+  "price": 0.4651,
+  "today": 32.356293,
+  "prices": {
+   "ret_1m": -30.952382008302248,
+   "ret_3m": -59.29824627447437,
+   "ret_1y": -97.90755353951451,
+   "from_high": -98.06263059763005,
+   "from_low": 32.9512829387173,
+   "dollar_vol_20d": 153464.7440037787
+  },
+  "tech": {
+   "close": 0.46399998664855957,
+   "rsi": 45.37715204172208,
+   "rsi_read": "neutral",
+   "macd": -0.08574102991489735,
+   "signal": -0.09935936624255678,
+   "hist": 0.013618336327659436,
    "trend": "bullish",
    "momentum": "rising",
    "cross": null,
@@ -273,6 +5942,7 @@
    "buy_usd": 0,
    "exec_buy_usd": 0,
    "fund_buy_usd": 0,
+   "director_buy_usd": 0,
    "buyers": 0,
    "sell_usd": 0,
    "sell_usd_unplanned": 0
@@ -322,8 +5992,8 @@
   "why": [
    "-3 delisting notice",
    "-1 reverse-split charter change",
-   "-1 up 31% today: buying after the move",
-   "-1 thin trading (~$152,134/day): wide spreads, hard to exit"
+   "-1 up 32% today: buying after the move",
+   "-1 thin trading (~$153,465/day): wide spreads, hard to exit"
   ],
   "verdict": "AVOID / TRIM"
  }
