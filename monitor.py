@@ -77,7 +77,10 @@ def vs_insider(ticker, paid):
     now = price(ticker)
     if not now or not paid:
         return ""
-    return f" — now ${now:,.2f} ({(now / paid - 1) * 100:+.1f}% vs insider)"
+    ratio = now / paid
+    if ratio > 3 or ratio < 1 / 3:  # a reverse split (LAB 1:35) or ADS-vs-ordinary share class (WRD), not a real move
+        return f" — now ${now:,.2f} (⚠ not comparable to insider ${paid:,.2f}: likely split or share-class difference)"
+    return f" — now ${now:,.2f} ({(ratio - 1) * 100:+.1f}% vs insider)"
 
 
 # ---------------- SEC Form 4 ----------------
@@ -355,6 +358,16 @@ def main():
         if not alerts:
             lines.append(f"- **{t}** ({name}): no open-market buys or large sells"); continue
         lines.append(f"- **{t}** ({name}):")
+        # Compare with the MOST RECENT open-market buy, not the first: a founder still buying at higher prices
+        # (BORR: $3.38 then $4.18) means the stock is near his latest conviction price, not "already ran".
+        buys = [r for r, _ in alerts if r["code"] == "P" and r["price"]]
+        if buys:
+            latest_day = max(r["date"] for r in buys)
+            day = [r for r in buys if r["date"] == latest_day]
+            avg = sum(r["value"] for r in day) / sum(r["shares"] for r in day)
+            total = sum(r["value"] for r in buys)
+            lines.append(f"  - 📌 Latest insider buy {latest_day} @ ${avg:,.2f}{vs_insider(t, avg)}; "
+                         f"{len(buys)} buys totalling ${total:,.0f} in window")
         for r, flags in sorted(alerts, key=lambda a: a[0]["date"], reverse=True):
             key = f"f4:{r['accession']}:{r['owner']}:{r['date']}:{r['shares']}:{r['price']}"
             if key in run_keys: continue
