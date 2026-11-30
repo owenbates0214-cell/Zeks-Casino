@@ -89,7 +89,9 @@
     "HQ",
     "ARQQ",
     "LAES",
-    "IBM"
+    "IBM",
+    "ANT",
+    "SPCX"
   ],
   "lookback_days": 30,
   "big_buy_usd": 100000,
@@ -169,6 +171,10 @@
       "ARQQ",
       "LAES",
       "IBM"
+    ],
+    "ipo_watch": [
+      "ANT",
+      "SPCX"
     ]
   },
   "gov_watch": {
@@ -207,5 +213,29 @@
   "gov_news_queries": [
     "quantum (DARPA OR Pentagon OR \"Department of Energy\" OR \"Commerce Department\" OR \"executive order\" OR \"White House\")",
     "(IonQ OR Rigetti OR \"D-Wave\" OR Quantinuum OR Infleqtion OR Xanadu) (contract OR award OR government OR federal)"
+  ],
+  "manual_catalysts": [
+    {
+      "symbol": "SPCX",
+      "category": "lockup_expiry",
+      "certainty": "estimated",
+      "window_start": "2026-12-07",
+      "window_end": "2026-12-10",
+      "quote": "IPO lock-up: 180 days after the June 2026 prospectus (424B4 filed 2026-06-12). Insiders and early holders may sell from about Dec 8-9, 2026; early-release terms can change the date.",
+      "form": "424B4",
+      "accepted_at": "2026-06-12",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1181412&type=424B4"
+    },
+    {
+      "symbol": "ANT",
+      "category": "lockup_expiry",
+      "certainty": "estimated",
+      "window_start": "2027-05-14",
+      "window_end": "2027-05-21",
+      "quote": "IPO lock-up: up to 180 days after the Nov 18, 2026 prospectus (424B4 filed 2026-11-19); co-founders and certain large holders are locked up longer.",
+      "form": "424B4",
+      "accepted_at": "2026-11-19",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130357&type=424B4"
+    }
   ]
 }

@@ -296,7 +296,7 @@ def save(db: dict, events: list[dict]) -> list[dict]:
 
 
 CERTAINTY_RANK = {"confirmed": 3, "estimated": 2, "conditional": 1, "inferred": 0}
-PRECISION_RANK = {"day": 4, "early_month": 3, "mid_month": 3, "late_month": 3, "month": 2, "quarter": 1,
+PRECISION_RANK = {"day": 4, "range": 3, "early_month": 3, "mid_month": 3, "late_month": 3, "month": 2, "quarter": 1,
                   "year_end": 1, "half": 0}
 WATCH_BUCKETS = [(0, "event window open"), (1, "1 day"), (3, "3 days"), (7, "7 days"), (14, "14 days"),
                  (30, "30 days")]

@@ -25,6 +25,13 @@ Jonathan, email to Owen.
 | 26 Notifications | Push (Jonathan) and email (Owen) through the scheduled task, de-duplicated by `state.json` fingerprints. Telegram not set up | scheduled task |
 | 27 Dashboard | `web/` dashboard exists for bot P&L (other session). Intelligence panels not built | `web/` |
 
+## IPO watch (added 2026-11-30)
+
+ANT (Anthropic, IPO Nov 19 at $83) and SPCX (SpaceX, IPO June 12 at $135) are on the watchlist. Lock-up expiries are
+hand-entered in `watchlist.json` → `manual_catalysts` because prospectuses state them only as "180 days after": SPCX about
+Dec 8-9, 2026; ANT about mid-May 2027 (co-founders and some holders longer). ANT's Nov 20 Form 4 trades at exactly $83
+(Amodei sales ~$280M each, director purchase ~$5M) were IPO transactions, not open-market signals.
+
 ## PWCM case study (verified 2026-11-30 against SEC filings)
 
 - **Nov 30 milestone: true.** 10-Q accepted 2026-11-16 21:30 UTC (acc. 0001640384-26-000019): "We are in the process of placing more efficient machines into both locations and expect total projected active hashrate to increase by November 30, 2026." That is a deadline estimate, not a scheduled announcement.

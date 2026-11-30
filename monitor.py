@@ -493,6 +493,15 @@ def main():
     findex = {t: [f for f in filing_index(tmap[t][0]) if f["filed"] >= recent_cut] for t in tickers if t in tmap}
     res = catalysts.refresh(cdb, lambda u: get(u, as_json=False), findex, {t: tmap[t][0] for t in findex},
                             max_docs=cfg.get("catalyst_docs_per_run", 40))
+    # Hand-entered catalysts that filings state only relatively (IPO lock-up "180 days after the prospectus"):
+    # watchlist.json "manual_catalysts", each with its source filing. Saved like any other event (alerts once).
+    for m in cfg.get("manual_catalysts", []):
+        mid = "manual-" + catalysts.hashlib.sha256(json.dumps(m, sort_keys=True).encode()).hexdigest()[:16]
+        new_m = catalysts.save(cdb, [{"id": mid, "cik": None, "company": None, "accession": None, "section": None,
+                                      "context": "", "precision": "day" if m["window_start"] == m["window_end"] else "range",
+                                      "date_text": m["window_start"], "evidence_class": "MANUAL_FROM_PRIMARY_SOURCE",
+                                      **m}])
+        res["new"] += new_m
     catalysts.store(cat_path, cdb)
     lines += ["", "## Catalyst calendar (future dates found in SEC filing text; a date is not proof of a move)"]
     cal = catalysts.calendar(cdb, now_utc, horizon_days=30, symbols=set(tickers))
