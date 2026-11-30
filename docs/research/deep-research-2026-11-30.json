@@ -1,0 +1,330 @@
+[
+ {
+  "ticker": "LPG",
+  "price": 45.91,
+  "today": 0.27301517,
+  "prices": {
+   "ret_1m": -15.965617215642158,
+   "ret_3m": -8.17346138640611,
+   "ret_1y": 86.48539732612008,
+   "from_high": -21.197050796183103,
+   "from_low": 92.01838770140343,
+   "dollar_vol_20d": 27162577.971697234
+  },
+  "tech": {
+   "close": 45.95000076293945,
+   "rsi": 38.90631932293946,
+   "rsi_read": "neutral",
+   "macd": -1.7919643969064012,
+   "signal": -1.965693660206715,
+   "hist": 0.1737292633003138,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 2,
+   "cross_dir": "bullish"
+  },
+  "name": "DORIAN LPG LTD.",
+  "cik": 1596993,
+  "insiders": {
+   "buy_usd": 961460.0,
+   "exec_buy_usd": 961460.0,
+   "fund_buy_usd": 0,
+   "buyers": 1,
+   "sell_usd": 6711027.187,
+   "sell_usd_unplanned": 6711027.187,
+   "last_buy_date": "2026-11-13",
+   "last_buy_price": 48.073
+  },
+  "fund": {
+   "revenue_fy": 389749215,
+   "revenue_fy_end": "2023-03-31",
+   "revenue_growth_fy": 42.129369472223054,
+   "revenue_q": 111562907,
+   "revenue_q_end": "2023-06-30",
+   "revenue_growth_q_yoy": 45.21934644093395,
+   "net_income_fy": 193700000,
+   "net_income_q": 213856959,
+   "cash": 578774436,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 0.292176728415261,
+   "shares": 42963277
+  },
+  "risks": [],
+  "catalysts": [
+   {
+    "window": "2027-01-01..2027-01-01",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "For the North-East Atlantic ECA, the requirement is expected to apply to ships (i) contracted on or after January 1, 2027, (ii) in the absence of a building contract, constructed on or after July 1, 2",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm"
+   }
+  ],
+  "vs_last_buy": -4.49940715162358,
+  "score": 4,
+  "why": [
+   "+3 executives bought $961,460 on the open market (90d)",
+   "-2 insiders sold $6,711,027 outside trading plans",
+   "+2 price is -4.5% vs the latest insider buy (at or below their price)",
+   "+1 revenue growth +45% y/y"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "BORR",
+  "price": 4.345,
+  "today": 4.1966357,
+  "prices": {
+   "ret_1m": 7.019700774108739,
+   "ret_3m": -3.013397953282948,
+   "ret_1y": 25.94202116341493,
+   "from_high": -34.2662677393699,
+   "from_low": 39.26281889632368,
+   "dollar_vol_20d": 35207989.95203078
+  },
+  "tech": {
+   "close": 4.34499979019165,
+   "rsi": 65.54807562926734,
+   "rsi_read": "neutral",
+   "macd": 0.027802715751325202,
+   "signal": -0.12114363223888651,
+   "hist": 0.14894634799021172,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": 5,
+   "cross_dir": "bullish"
+  },
+  "name": "Borr Drilling Ltd",
+  "cik": 1715497,
+  "insiders": {
+   "buy_usd": 86144625.0,
+   "exec_buy_usd": 1673200.0,
+   "fund_buy_usd": 84471425.0,
+   "buyers": 3,
+   "sell_usd": 1869513.6505,
+   "sell_usd_unplanned": 1869513.6505,
+   "last_buy_date": "2026-11-27",
+   "last_buy_price": 4.1757
+  },
+  "fund": {
+   "revenue_fy": 1020800000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 1.0093014051058669,
+   "revenue_q": 232300000,
+   "revenue_q_end": "2026-06-30",
+   "revenue_growth_q_yoy": -13.223757937990289,
+   "net_income_fy": 45000000,
+   "net_income_q": -241400000,
+   "cash": 223600000,
+   "cash_date": "2026-06-30",
+   "shares_change_1y": 25.431513684652774,
+   "shares": 307215419
+  },
+  "risks": [],
+  "catalysts": [],
+  "vs_last_buy": 4.054410039035372,
+  "score": 4,
+  "why": [
+   "+3 executives bought $1,673,200 on the open market (90d)",
+   "+1 cluster: 3 different insiders bought",
+   "+1 price is +4.1% vs the latest insider buy",
+   "-1 share count up 25% in a year (dilution)"
+  ],
+  "verdict": "STRONG CANDIDATE"
+ },
+ {
+  "ticker": "QTUM",
+  "price": 124.02,
+  "today": 3.1351323,
+  "prices": {
+   "ret_1m": -12.05540559956695,
+   "ret_3m": -16.09774371258276,
+   "ret_1y": 15.207910210791242,
+   "from_high": -26.448800639791394,
+   "from_low": 21.500582958609794,
+   "dollar_vol_20d": 52609538.66590576
+  },
+  "tech": {
+   "close": 124.125,
+   "rsi": 46.414515036042,
+   "rsi_read": "neutral",
+   "macd": -5.286250048377909,
+   "signal": -5.567215304570961,
+   "hist": 0.2809652561930527,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "(not an SEC filer: fund, ETF or foreign listing)",
+  "risks": [],
+  "catalysts": [],
+  "score": 0,
+  "why": [],
+  "verdict": "NEUTRAL / HOLD"
+ },
+ {
+  "ticker": "IONQ",
+  "price": 26.47,
+  "today": 5.8376613,
+  "prices": {
+   "ret_1m": -16.48801909032336,
+   "ret_3m": -32.612569713323225,
+   "ret_1y": -43.78183282768894,
+   "from_high": -63.24406842890473,
+   "from_low": 27.847493479619857,
+   "dollar_vol_20d": 654417953.9363078
+  },
+  "tech": {
+   "close": 26.489999771118164,
+   "rsi": 45.80542510098594,
+   "rsi_read": "neutral",
+   "macd": -2.6368613765272677,
+   "signal": -2.7302502144425,
+   "hist": 0.09338883791523234,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": "bullish cross",
+   "cross_days_ago": 0,
+   "cross_dir": "bullish"
+  },
+  "name": "IonQ, Inc.",
+  "cik": 1824920,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 89564.47,
+   "sell_usd_unplanned": 89564.47
+  },
+  "fund": {
+   "revenue_fy": 130016000,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": 201.850347085181,
+   "revenue_q": 173831000,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": 336.03822806401445,
+   "net_income_fy": -510000000,
+   "net_income_q": 563957000,
+   "cash": 209454000,
+   "cash_date": "2026-09-30",
+   "shares_change_1y": 22.068180608236055,
+   "shares": 432462651
+  },
+  "risks": [
+   "share offering registered/priced"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "merger_acquisition",
+    "certainty": "estimated",
+    "quote": "In connection with our acquisition of SkyWater on July 31, 2026, management intends to exclude SkyWater's internal control over financial reporting from the scope of management's annual assessment of ",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"
+   },
+   {
+    "window": "2027-01-01..2027-03-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "Merrill will also be granted initial equity awards, consisting of (i) restricted stock units (\"RSUs\") with a value of $7,000,000 vesting in quarterly installments over three years beginning on March 1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526461016/ionq-20261110.htm"
+   }
+  ],
+  "score": -2,
+  "why": [
+   "+1 revenue growth +336% y/y",
+   "-1 share count up 22% in a year (dilution)",
+   "-1 losing money with less than ~6 months of losses in cash (funding risk)",
+   "-1 share offering registered/priced"
+  ],
+  "verdict": "WEAK"
+ },
+ {
+  "ticker": "PWCM",
+  "price": 0.459,
+  "today": 30.620378,
+  "prices": {
+   "ret_1m": -31.69642892780201,
+   "ret_3m": -59.73684235292789,
+   "ret_1y": -97.93010143310484,
+   "from_high": -98.08350740377765,
+   "from_low": 31.518619576948794,
+   "dollar_vol_20d": 152133.72666316628
+  },
+  "tech": {
+   "close": 0.45899999141693115,
+   "rsi": 44.9203578321563,
+   "rsi_read": "neutral",
+   "macd": -0.08613988993337485,
+   "signal": -0.09943913824625228,
+   "hist": 0.013299248312877432,
+   "trend": "bullish",
+   "momentum": "rising",
+   "cross": null,
+   "cross_days_ago": null,
+   "cross_dir": null
+  },
+  "name": "POWERCOMPUTE, INC.",
+  "cik": 1640384,
+  "insiders": {
+   "buy_usd": 0,
+   "exec_buy_usd": 0,
+   "fund_buy_usd": 0,
+   "buyers": 0,
+   "sell_usd": 0,
+   "sell_usd_unplanned": 0
+  },
+  "fund": {
+   "revenue_fy": 8844733,
+   "revenue_fy_end": "2025-12-31",
+   "revenue_growth_fy": -19.59076326806094,
+   "revenue_q": 1888772,
+   "revenue_q_end": "2026-09-30",
+   "revenue_growth_q_yoy": -13.291585238600877,
+   "net_income_fy": -26975000,
+   "net_income_q": 386924,
+   "cash": 32559185,
+   "cash_date": "2021-12-31",
+   "shares_change_1y": -79.23683145127451,
+   "shares": 2535061
+  },
+  "risks": [
+   "delisting notice",
+   "reverse-split charter change"
+  ],
+  "catalysts": [
+   {
+    "window": "2026-11-30..2026-11-30",
+    "category": "mining_capacity",
+    "certainty": "estimated",
+    "quote": "We are in the process of placing more efficient machines into both locations and expect total projected active hashrate to increase by November 30, 2026. .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-20260930.htm"
+   },
+   {
+    "window": "2026-12-01..2026-12-31",
+    "category": "deployment",
+    "certainty": "estimated",
+    "quote": "This equipment is expected to be received and placed in service in December 2026. .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-20260930.htm"
+   },
+   {
+    "window": "2026-12-31..2026-12-31",
+    "category": "debt_maturity",
+    "certainty": "confirmed",
+    "quote": "The note matures on December 31, 2026 .",
+    "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526352417/lmfa-20260630.htm"
+   }
+  ],
+  "score": -6,
+  "why": [
+   "-3 delisting notice",
+   "-1 reverse-split charter change",
+   "-1 up 31% today: buying after the move",
+   "-1 thin trading (~$152,134/day): wide spreads, hard to exit"
+  ],
+  "verdict": "AVOID / TRIM"
+ }
+]
