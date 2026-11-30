@@ -256,6 +256,41 @@ def activist_scan(state, cik_to_ticker, watched, max_pages=3):
     return out
 
 
+# ---------------- Government watch ----------------
+def gov_awards(name, since):
+    """Federal contracts and grants (USAspending.gov) to a company, by last-modified date."""
+    out = []
+    for codes in (["A", "B", "C", "D"], ["02", "03", "04", "05"]):
+        body = json.dumps({"filters": {"recipient_search_text": [name], "award_type_codes": codes,
+                                       "time_period": [{"start_date": since, "end_date": date.today().isoformat(),
+                                                        "date_type": "last_modified_date"}]},
+                           "fields": ["Award ID", "Recipient Name", "Award Amount", "Awarding Agency",
+                                      "Description", "Last Modified Date", "generated_internal_id"],
+                           "sort": "Last Modified Date", "order": "desc", "limit": 25}).encode()
+        try:
+            req = urllib.request.Request("https://api.usaspending.gov/api/v2/search/spending_by_award/",
+                                         data=body, headers={"Content-Type": "application/json", "User-Agent": UA})
+            d = json.loads(urllib.request.urlopen(req, timeout=40).read())
+        except Exception:
+            continue
+        out += d.get("results", [])
+    return out
+
+
+def gov_news(query):
+    """Google News RSS headlines from the last day for a search query."""
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": query + " when:1d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    try:
+        xml = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}),
+                                     timeout=30).read()
+        root = ET.fromstring(xml)
+    except Exception:
+        return []
+    return [{"title": text(i, "title"), "link": text(i, "link"), "date": text(i, "pubDate")[:16]}
+            for i in root.iter("item")]
+
+
 # ---------------- FDA 510(k) ----------------
 def fda_term(name):
     base = re.sub(SUFFIXES, "", name, flags=re.I)
@@ -364,6 +399,35 @@ def main():
                      f"{a['form']} by {', '.join(a.get('filers', ['?']))} ({a['date']}) [filing]({a['link']})")
     if not acts:
         lines.append("- none")
+
+    gw = cfg.get("gov_watch", {})
+    if gw:
+        lines += ["", "## Government watch: federal awards (USAspending.gov) + gov news"]
+        gsince = (date.today() - timedelta(days=cfg.get("gov_lookback_days", 30))).isoformat()
+        for t, names in gw.items():
+            names = [names] if isinstance(names, str) else names
+            for a in [a for n in names for a in gov_awards(n, gsince)]:
+                key = f"award:{a.get('generated_internal_id')}:{a.get('Award Amount')}"
+                if key in run_keys: continue
+                run_keys.add(key)
+                is_new = key not in seen
+                seen.add(key)
+                if args.new_only and not is_new: continue
+                new_count += is_new
+                lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{t}** {a.get('Awarding Agency')} → {a.get('Recipient Name')}: "
+                             f"${(a.get('Award Amount') or 0):,.0f} — {(a.get('Description') or '')[:120]} "
+                             f"(updated {str(a.get('Last Modified Date'))[:10]}) "
+                             f"[award](https://www.usaspending.gov/award/{a.get('generated_internal_id')})")
+        for q in cfg.get("gov_news_queries", []):
+            for n in gov_news(q)[:10]:
+                key = "news:" + n["title"][:120]
+                if key in run_keys: continue
+                run_keys.add(key)
+                is_new = key not in seen
+                seen.add(key)
+                if args.new_only and not is_new: continue
+                new_count += is_new
+                lines.append(f"- {'🆕 ' if is_new else ''}📰 {n['title']} ({n['date']}) [link]({n['link']})")
 
     lines += ["", "## FDA 510(k) clearances"]
     overrides = cfg.get("fda_applicants", {})

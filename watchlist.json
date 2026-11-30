@@ -78,7 +78,18 @@
     "NANO",
     "VMAR",
     "DXYZ",
-    "PLTR"
+    "PLTR",
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "QUBT",
+    "QNT",
+    "INFQ",
+    "XNDU",
+    "HQ",
+    "ARQQ",
+    "LAES",
+    "IBM"
   ],
   "lookback_days": 30,
   "big_buy_usd": 100000,
@@ -145,6 +156,56 @@
       "VMAR",
       "DXYZ",
       "PLTR"
+    ],
+    "quantum": [
+      "IONQ",
+      "RGTI",
+      "QBTS",
+      "QUBT",
+      "QNT",
+      "INFQ",
+      "XNDU",
+      "HQ",
+      "ARQQ",
+      "LAES",
+      "IBM"
     ]
-  }
+  },
+  "gov_watch": {
+    "IONQ": [
+      "IonQ"
+    ],
+    "RGTI": [
+      "Rigetti"
+    ],
+    "QBTS": [
+      "D-Wave"
+    ],
+    "QUBT": [
+      "Quantum Computing Inc"
+    ],
+    "QNT": [
+      "Quantinuum"
+    ],
+    "INFQ": [
+      "Infleqtion",
+      "ColdQuanta"
+    ],
+    "XNDU": [
+      "Xanadu"
+    ],
+    "HQ": [
+      "Horizon Quantum"
+    ],
+    "ARQQ": [
+      "Arqit"
+    ],
+    "LAES": [
+      "SEALSQ"
+    ]
+  },
+  "gov_news_queries": [
+    "quantum (DARPA OR Pentagon OR \"Department of Energy\" OR \"Commerce Department\" OR \"executive order\" OR \"White House\")",
+    "(IonQ OR Rigetti OR \"D-Wave\" OR Quantinuum OR Infleqtion OR Xanadu) (contract OR award OR government OR federal)"
+  ]
 }
