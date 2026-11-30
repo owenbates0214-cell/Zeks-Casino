@@ -966,6 +966,27 @@
    "window_end": "2033-11-01",
    "window_start": "2033-11-01"
   },
+  "0886ffe70b80f9434b9a352e": {
+   "accepted_at": "2026-05-14T13:00:57.000Z",
+   "accession": "0001213900-26-056270",
+   "category": "debt_maturity",
+   "certainty": "inferred",
+   "cik": 1529113,
+   "company": null,
+   "context": "On March 31, 2026, the Company made a required aggregate principal payment of $ 2.0 million and aggregate accrued interest payment of approximately $ 0.2 million.",
+   "date_text": "June 30, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "0886ffe70b80f9434b9a352e",
+   "precision": "day",
+   "quote": "The Notes require remaining scheduled principal repayments as follows:. . \u25cf $ 1.5 million in the aggregate due no later than June 30, 2026; . . \u25cf $ 1.5 million in the aggregate due no later than September 30, 2026; and . . \u25cf The remaining outstanding principal and accrued interest due on or before the one-year anniversary of the Notes. . . . . . . . 14 . . . . . . . . .",
+   "retrieved_at": "2026-11-30T18:07:44+00:00",
+   "section": "Note 3 to the Company",
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026056270/ea0289941-10q_xtiaero.htm",
+   "window_end": "2026-06-30",
+   "window_start": "2026-06-30"
+  },
   "0895a7507f30b587a98c9aa3": {
    "accepted_at": "2026-11-06T22:05:38.000Z",
    "accession": "0001213900-26-116973",
@@ -1301,6 +1322,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526368249/crdf_def_14a_special_pro.htm",
    "window_end": "2026-08-28",
    "window_start": "2026-08-28"
+  },
+  "0ac24ff3fcfcd2b5cb723c19": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "financing",
+   "certainty": "conditional",
+   "cik": 2097163,
+   "company": null,
+   "context": "If we raise additional capital through the issuance of equity securities or securities convertible into equity, shareholders will experience dilution, and such securities may have rights or preferences senior to those of the holders of Xanadu Class A Multiple Voting Shares and Xanadu Class B Subordinate Voting Shares.",
+   "date_text": "the second quarter of 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "0ac24ff3fcfcd2b5cb723c19",
+   "precision": "quarter",
+   "quote": "In the second quarter of 2026, the Company anticipates establishing a $300 million synthetic ATM facility (the \"Program\"), which would give the Company the flexibility to issue Class B Subordinate Voting Shares over time in private placements at its discretion, subject to applicable stock exchange approval in connection with the launch of the Program.",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "Liquidity and Capital Resources",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2026-06-30",
+   "window_start": "2026-04-01"
   },
   "0ad9c409b5a155fb9b69430a": {
    "accepted_at": "2026-10-09T11:00:38.000Z",
@@ -1722,6 +1764,27 @@
    "window_end": "2027-05-24",
    "window_start": "2027-05-24"
   },
+  "0ebc819faf63468797ce603b": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2097163,
+   "company": null,
+   "context": "In addition, for the year ended December 31, 2025, Old Xanadu granted options to its executive officers with an aggregate value of $3,428,515 (converted to U.S. dollars using an exchange rate of CA$1:US$0.7296, being the daily rate of exchange published by the Bank of Canada for conversion of Canadian dollars into U.S. dollars on December 31, 2025).. . . .",
+   "date_text": "December 31, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "0ebc819faf63468797ce603b",
+   "precision": "day",
+   "quote": "The following table sets out information concerning the expected compensation to be earned by, paid to, or awarded to the NEOs in the fiscal year ending December 31, 2026, as applicable.. . . .",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "risk factors",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-31"
+  },
   "0f10b41dcbbc21dcf56826a8": {
    "accepted_at": "2026-07-29T12:05:39.000Z",
    "accession": "0001104659-26-087834",
@@ -1932,6 +1995,27 @@
    "window_end": "2027-03-31",
    "window_start": "2027-01-01"
   },
+  "1125255f8cc54966d29b7355": {
+   "accepted_at": "2026-05-15T21:10:51.000Z",
+   "accession": "0001193125-26-227206",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2007825,
+   "company": null,
+   "context": "As of March 31, 2026. $. . 4,979 . . . . $. . 89 . . . . $. . 8,942 . . . . . . . . . . . .",
+   "date_text": "December 31, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "1125255f8cc54966d29b7355",
+   "precision": "day",
+   "quote": "The Company expects to recognize revenue of $ 17.2 million, $ 2.2 million, and $ 0.1 million from remaining performance obligations that are unsatisfied (or partially unsatisfied) for non-cancelable. contracts in the years ending December 31, 2026, December 31, 2027, and thereafter, respectively.",
+   "retrieved_at": "2026-11-30T18:07:36+00:00",
+   "section": "Note 3 for further discussion of the Business Combination",
+   "symbol": "INFQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227206/d131935d10q.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-31"
+  },
   "1135ce84035c7ed82193dcc0": {
    "accepted_at": "2026-09-24T12:57:50.000Z",
    "accession": "0001104659-26-110231",
@@ -1994,6 +2078,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1853138/000162828026071729/kodiakai424b3296358.htm",
    "window_end": "2028-07-01",
    "window_start": "2028-07-01"
+  },
+  "127cf13e72076d89603079d0": {
+   "accepted_at": "2026-05-15T21:15:40.000Z",
+   "accession": "0001193125-26-227233",
+   "category": "financing",
+   "certainty": "inferred",
+   "cik": 2007825,
+   "company": null,
+   "context": "The warrants became exercisable beginning 30 days after the consummation of the Company's Business Combination.",
+   "date_text": "February 13, 2031",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B3",
+   "id": "127cf13e72076d89603079d0",
+   "precision": "day",
+   "quote": "The Public Warrants will expire February 13, 2031, or earlier upon redemption or liquidation, while the private placement warrants do not expire except upon liquidation. .",
+   "retrieved_at": "2026-11-30T18:07:36+00:00",
+   "section": "Note 6 to the Company",
+   "symbol": "INFQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227233/d117679d424b3.htm",
+   "window_end": "2031-02-13",
+   "window_start": "2031-02-13"
   },
   "12c65c6c297ed5309d9b4230": {
    "accepted_at": "2026-10-14T13:38:54.000Z",
@@ -4914,6 +5019,27 @@
    "window_end": "2026-09-30",
    "window_start": "2026-09-01"
   },
+  "31aa62149a70729c4e7e2391": {
+   "accepted_at": "2026-05-27T20:06:54.000Z",
+   "accession": "0001596993-26-000025",
+   "category": "deployment",
+   "certainty": "estimated",
+   "cik": 1596993,
+   "company": null,
+   "context": "For the Norwegian Sea ECA, the NOx Tier III engine certification requirement will apply to ships (i) with building contracts placed on or after March 1, 2026, (ii) in the absence of a building contract, constructed on or after September 1, 2026, or (iii) delivered on or after March 1, 2030.",
+   "date_text": "July 1, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-K",
+   "id": "31aa62149a70729c4e7e2391",
+   "precision": "day",
+   "quote": "For the North-East Atlantic ECA, the requirement is expected to apply to ships (i) contracted on or after January 1, 2027, (ii) in the absence of a building contract, constructed on or after July 1, 2027, or (iii) delivered on or after January 1, 2031.",
+   "retrieved_at": "2026-11-30T18:07:21+00:00",
+   "section": "Item 1A. Risk Factors\u2014We face substantial competition in trying to exp",
+   "symbol": "LPG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm",
+   "window_end": "2027-07-01",
+   "window_start": "2027-07-01"
+  },
   "31c2e24cbff02399ef7ec54b": {
    "accepted_at": "2026-11-03T13:14:29.000Z",
    "accession": "0001104659-26-121670",
@@ -5754,6 +5880,27 @@
    "window_end": "2027-01-20",
    "window_start": "2027-01-20"
   },
+  "3b8964c5c326c77d5cd269e8": {
+   "accepted_at": "2026-05-14T13:00:57.000Z",
+   "accession": "0001213900-26-056270",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1529113,
+   "company": null,
+   "context": "...and Anzu Robotics, LLC (collectively, the \"Borrowers\") entered into a Credit Agreement with JPMorgan Chase Bank, N.A. (the \"Lender\"), (the \"Credit Agreement\"), providing for a secured revolving credit facility with aggregate commitments of up to $ 20.0 million, subject to certain borrowing base limitations based on a percentage of eligible accounts receivable and inventory (the \"ABL Facility\").",
+   "date_text": "February 11, 2029",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "3b8964c5c326c77d5cd269e8",
+   "precision": "day",
+   "quote": "The ABL Facility matures on February 11, 2029.. .",
+   "retrieved_at": "2026-11-30T18:07:44+00:00",
+   "section": "Note 3 to the Company",
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026056270/ea0289941-10q_xtiaero.htm",
+   "window_end": "2029-02-11",
+   "window_start": "2029-02-11"
+  },
   "3bf38970c76b59dbb5c5697a": {
    "accepted_at": "2026-07-27T20:08:03.000Z",
    "accession": "0001104659-26-087088",
@@ -6069,6 +6216,27 @@
    "window_end": "2026-11-30",
    "window_start": "2026-11-01"
   },
+  "3e6fbff8fd70f225b20d87fa": {
+   "accepted_at": "2026-05-15T12:30:47.000Z",
+   "accession": "0001193125-26-225433",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1640384,
+   "company": null,
+   "context": "Secured loan with Brown Family Enterprises LLC.",
+   "date_text": "June 30, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "3e6fbff8fd70f225b20d87fa",
+   "precision": "day",
+   "quote": "The note matures on June 30, 2026 .",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "Note 6. Debt and Other Financing Arrangements",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526225433/lmfa-20260331.htm",
+   "window_end": "2026-06-30",
+   "window_start": "2026-06-30"
+  },
   "3eeb0afff7128cf294965b1e": {
    "accepted_at": "2026-10-29T10:11:45.000Z",
    "accession": "0000950103-26-016324",
@@ -6362,6 +6530,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926130613/tmb-20260930xs1.htm",
    "window_end": "2028-03-31",
    "window_start": "2028-01-01"
+  },
+  "425b3a2b42c3935c6d373a57": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "financing",
+   "certainty": "estimated",
+   "cik": 2097163,
+   "company": null,
+   "context": "We are an emerging growth company as defined in the JOBS Act.",
+   "date_text": "December 31, 2030",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "425b3a2b42c3935c6d373a57",
+   "precision": "day",
+   "quote": "We will remain an emerging growth company until the earliest to occur of: the last day of the fiscal year in which we have more than $1.235 billion in annual revenues; the date we qualify as a \"large accelerated filer,\" with at least $700 million of equity securities held by non-affiliates; the issuance, in any three-year period, by us of more than $1.0 billion in non-convertible debt securities; and the last day of the fiscal year ending after the fifth anniversary of the CHAC IPO (i.e., December 31, 2030).. . . . . . . 4 . . . . . . . .",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "Risk Factors",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2030-12-31",
+   "window_start": "2030-12-31"
   },
   "4299897da52832a7d772cd6e": {
    "accepted_at": "2026-07-31T20:06:25.000Z",
@@ -7560,6 +7749,27 @@
    "window_end": "2026-11-17",
    "window_start": "2026-11-17"
   },
+  "4c2148617ca097a4f940d09d": {
+   "accepted_at": "2026-05-27T20:06:54.000Z",
+   "accession": "0001596993-26-000025",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1596993,
+   "company": null,
+   "context": "...on, of which $ 215.0 million remained outstanding on the date of the agreement, (ii) a revolving credit facility in an aggregate principal amount of up to $ 50.0 million (previously $ 20.0 million) with quarterly decreases of availability of $ 2.1 million beginning in March 2026, and (iii) a new, uncommitted accordion term loan facility in an aggregate principal amount of up to $ 100.0 million.",
+   "date_text": "August 4, 2029",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-K",
+   "id": "4c2148617ca097a4f940d09d",
+   "precision": "day",
+   "quote": "The 2023 A&R Debt Facility matures on August 4, 2029, with drawn amounts thereunder accruing interest at a rate of SOFR plus a margin ranging between 2.05 % and 2.15 % depending on the ratio of outstanding debt under the facility to the value of the vessels secured under this facility, plus or minus a sustainability pricing adjustment of 0.05 % .",
+   "retrieved_at": "2026-11-30T18:07:21+00:00",
+   "section": "Note 10 below",
+   "symbol": "LPG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm",
+   "window_end": "2029-08-04",
+   "window_start": "2029-08-04"
+  },
   "4c469f8a3cd57c2ff6791f74": {
    "accepted_at": "2026-10-27T20:12:44.000Z",
    "accession": "0001137789-26-000300",
@@ -7959,6 +8169,27 @@
    "window_end": "2029-03-31",
    "window_start": "2029-03-01"
   },
+  "50d40a68d0586785f3cce7d9": {
+   "accepted_at": "2026-05-27T20:42:30.000Z",
+   "accession": "0001193125-26-242029",
+   "category": "debt_maturity",
+   "certainty": "estimated",
+   "cik": 1640384,
+   "company": null,
+   "context": "As also previously disclosed, on October 30, 2025, the Company made a draw under the Loan Facility and borrowed the principal sum of $11 million and granted to Lender a security interest in Bitcoin collateral owned by the Company.",
+   "date_text": "June 26, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "50d40a68d0586785f3cce7d9",
+   "precision": "day",
+   "quote": "Such $11 million Loan originally became due on January 30, 2026 but was subsequently extended through June 26, 2026 on April 6, 2026 by refinancing the Loan with Lender into one or more new Loans under the Loan Agreement. . .",
+   "retrieved_at": "2026-11-30T18:07:19+00:00",
+   "section": "Item 2.03 Creation of a Direct Financial Obligation",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526242029/lmfa-20260526.htm",
+   "window_end": "2026-06-26",
+   "window_start": "2026-06-26"
+  },
   "513272474b736221b9229be4": {
    "accepted_at": "2026-08-10T20:08:19.000Z",
    "accession": "0001628280-26-055218",
@@ -7979,6 +8210,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1758009/000162828026055218/qubt-20260630.htm",
    "window_end": "2027-12-31",
    "window_start": "2027-12-31"
+  },
+  "515355f39754244f7bd6d3eb": {
+   "accepted_at": "2026-05-15T12:30:47.000Z",
+   "accession": "0001193125-26-225433",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1640384,
+   "company": null,
+   "context": "Loan with SE & AJ Liebel Limited Partnership. $ 5.5 million of Bitcoin has been pledged as collateral.",
+   "date_text": "August 6, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "515355f39754244f7bd6d3eb",
+   "precision": "day",
+   "quote": "The note matures on August 6, 2026 .",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "Note 6. Debt and Other Financing Arrangements",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526225433/lmfa-20260331.htm",
+   "window_end": "2026-08-06",
+   "window_start": "2026-08-06"
   },
   "515d8c8f655f06eb2998980f": {
    "accepted_at": "2026-09-24T12:57:50.000Z",
@@ -8127,6 +8379,27 @@
    "window_end": "2030-01-31",
    "window_start": "2030-01-01"
   },
+  "52ce76d2ac97abab07fb0375": {
+   "accepted_at": "2026-05-27T20:06:54.000Z",
+   "accession": "0001596993-26-000025",
+   "category": "deployment",
+   "certainty": "estimated",
+   "cik": 1596993,
+   "company": null,
+   "context": "LPG carrier capacity is primarily a function of the size of the existing world fleet, the number of newbuildings being delivered and the scrapping of older vessels.",
+   "date_text": "end of 2029",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-K",
+   "id": "52ce76d2ac97abab07fb0375",
+   "precision": "year_end",
+   "quote": "According to industry sources, in the VLGC sector in which we operate as of May 22, 2026, there were 427 vessels with an aggregate carrying capacity of 35.8 million cbm in the world fleet and 124 vessels (including 78 ammonia carriers) with 11.1 million cbm of capacity on order for delivery by the end of 2029.. \u200b . . 3 . . . .",
+   "retrieved_at": "2026-11-30T18:07:21+00:00",
+   "section": "Item 1A. Risk Factors\u2014We, and the Helios Pool, operate exclusively in",
+   "symbol": "LPG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm",
+   "window_end": "2029-12-31",
+   "window_start": "2029-10-01"
+  },
   "5361d1bf0e5f1aabb95076b7": {
    "accepted_at": "2026-11-05T21:10:40.000Z",
    "accession": "0001193125-26-449824",
@@ -8273,6 +8546,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926106128/knop-20260630x6k.htm",
    "window_end": "2027-05-31",
    "window_start": "2027-05-01"
+  },
+  "55f77cb3834f7eb394b091cf": {
+   "accepted_at": "2026-05-15T12:30:47.000Z",
+   "accession": "0001193125-26-225433",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1640384,
+   "company": null,
+   "context": "Eleven installment payments of $ 16,743 are to be made over the loan term.",
+   "date_text": "June 1, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "55f77cb3834f7eb394b091cf",
+   "precision": "day",
+   "quote": "The note matures on June 1, 2026 .",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "Note 6. Debt and Other Financing Arrangements",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526225433/lmfa-20260331.htm",
+   "window_end": "2026-06-01",
+   "window_start": "2026-06-01"
   },
   "55ff0be9060ef9cd9a081622": {
    "accepted_at": "2026-11-12T21:15:20.000Z",
@@ -8588,6 +8882,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1577437/000110465926087834/asc-20260630x6k.htm",
    "window_end": "2026-07-29",
    "window_start": "2026-07-29"
+  },
+  "599e35b3d5cb888f184b1c53": {
+   "accepted_at": "2026-05-27T21:27:13.000Z",
+   "accession": "0001317861-26-000028",
+   "category": "listing_compliance",
+   "certainty": "estimated",
+   "cik": 1434754,
+   "company": null,
+   "context": "Relating to the Admission to Trading and Listing on Euronext Athens .",
+   "date_text": "May 27, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "599e35b3d5cb888f184b1c53",
+   "precision": "day",
+   "quote": "Monaco \u2013 May 27, 2026 \u2014 Safe Bulkers, Inc. (the \"Company\") (NYSE: SB), an international provider of marine drybulk transportation services, is pleased to announce that following ascertainment by Euronext Athens of the fulfilment of all listing requirements for a dual listing of Safe Bulkers' shares of common stock on the Main Market of Euronext Athens on May 26, 2026, the Board of Directors of the Hellenic Capital Market Commission has approved today the Company's prospectus for the admission to trading all of the Company's issued shares of common stock ( i.e. , all 101,826,580 dematerializ...",
+   "retrieved_at": "2026-11-30T18:07:18+00:00",
+   "section": null,
+   "symbol": "SB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000028/f052726sb6k.htm",
+   "window_end": "2026-05-27",
+   "window_start": "2026-05-27"
   },
   "59a35f738080e174a46a29e4": {
    "accepted_at": "2026-11-09T21:50:49.000Z",
@@ -8924,6 +9239,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000110465926114847/tm264288-6_def14a.htm",
    "window_end": "2027-10-31",
    "window_start": "2027-10-01"
+  },
+  "5d3c6ec3a0171611a0e796c6": {
+   "accepted_at": "2026-05-27T20:06:54.000Z",
+   "accession": "0001596993-26-000025",
+   "category": "deployment",
+   "certainty": "estimated",
+   "cik": 1596993,
+   "company": null,
+   "context": "For the Norwegian Sea ECA, the NOx Tier III engine certification requirement will apply to ships (i) with building contracts placed on or after March 1, 2026, (ii) in the absence of a building contract, constructed on or after September 1, 2026, or (iii) delivered on or after March 1, 2030.",
+   "date_text": "January 1, 2031",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-K",
+   "id": "5d3c6ec3a0171611a0e796c6",
+   "precision": "day",
+   "quote": "For the North-East Atlantic ECA, the requirement is expected to apply to ships (i) contracted on or after January 1, 2027, (ii) in the absence of a building contract, constructed on or after July 1, 2027, or (iii) delivered on or after January 1, 2031.",
+   "retrieved_at": "2026-11-30T18:07:21+00:00",
+   "section": "Item 1A. Risk Factors\u2014We face substantial competition in trying to exp",
+   "symbol": "LPG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm",
+   "window_end": "2031-01-01",
+   "window_start": "2031-01-01"
   },
   "5d436b7bf37eaa1eb6f7b091": {
    "accepted_at": "2026-08-05T20:07:29.000Z",
@@ -9723,6 +10059,27 @@
    "window_end": "2026-12-12",
    "window_start": "2026-12-12"
   },
+  "648f363ad6396b5ba123d90d": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 2097163,
+   "company": null,
+   "context": "The SIF Loan expires on the later of March 1, 2048 or the date of the final repayment, other than certain provisions which survive for a period of three years following expiration.",
+   "date_text": "April 30, 2028",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "648f363ad6396b5ba123d90d",
+   "precision": "day",
+   "quote": "Conditional repayments, which are based on our future revenues, are scheduled to be made annually over a 20-year period commencing on April 30, 2028.",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "Liquidity and Capital Resources",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2028-04-30",
+   "window_start": "2028-04-30"
+  },
   "64dfdf7e57f40e3ac835949c": {
    "accepted_at": "2026-10-22T21:25:55.000Z",
    "accession": "0001628280-26-066931",
@@ -10016,6 +10373,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926110231/tm264900-25_424b3.htm",
    "window_end": "2029-12-31",
    "window_start": "2029-12-31"
+  },
+  "68fa5fb758398db9384d309a": {
+   "accepted_at": "2026-05-27T20:06:54.000Z",
+   "accession": "0001596993-26-000025",
+   "category": "deployment",
+   "certainty": "inferred",
+   "cik": 1596993,
+   "company": null,
+   "context": "The Canadian-Arctic ECA for NOx is effective and commenced March 1, 2026 for ships built on or after January 1, 2025.",
+   "date_text": "September 1, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-K",
+   "id": "68fa5fb758398db9384d309a",
+   "precision": "day",
+   "quote": "For the Norwegian Sea ECA, the NOx Tier III engine certification requirement will apply to ships (i) with building contracts placed on or after March 1, 2026, (ii) in the absence of a building contract, constructed on or after September 1, 2026, or (iii) delivered on or after March 1, 2030.",
+   "retrieved_at": "2026-11-30T18:07:21+00:00",
+   "section": "Item 1A. Risk Factors\u2014We face substantial competition in trying to exp",
+   "symbol": "LPG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm",
+   "window_end": "2026-09-01",
+   "window_start": "2026-09-01"
   },
   "692f8437bb1f9dfefb7993ad": {
    "accepted_at": "2026-09-24T12:57:50.000Z",
@@ -10437,6 +10815,27 @@
    "window_end": "2028-02-24",
    "window_start": "2028-02-24"
   },
+  "6cef10dea4c5f018d2d90634": {
+   "accepted_at": "2026-05-15T12:30:47.000Z",
+   "accession": "0001193125-26-225433",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1640384,
+   "company": null,
+   "context": "Loan with SE & AJ Liebel Limited Partnership. $ 2.2 million of Bitcoin has been pledged as collateral.",
+   "date_text": "September 15, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "6cef10dea4c5f018d2d90634",
+   "precision": "day",
+   "quote": "The note matures on September 15, 2027 .",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "Note 6. Debt and Other Financing Arrangements",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526225433/lmfa-20260331.htm",
+   "window_end": "2027-09-15",
+   "window_start": "2027-09-15"
+  },
   "6d2b308e160f77d8dd19aa81": {
    "accepted_at": "2026-08-18T10:01:30.000Z",
    "accession": "0001213900-26-090951",
@@ -10604,6 +11003,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326004755/zk2636218.htm",
    "window_end": "2026-11-02",
    "window_start": "2026-11-02"
+  },
+  "6f6244cf752691a6d7d484b8": {
+   "accepted_at": "2026-05-15T21:15:40.000Z",
+   "accession": "0001193125-26-227233",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2007825,
+   "company": null,
+   "context": "As of March 31, 2026 . $ 4,979 $ 89 $ 8,942 . . . . . . . .",
+   "date_text": "December 31, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B3",
+   "id": "6f6244cf752691a6d7d484b8",
+   "precision": "day",
+   "quote": "The Company expects to recognize revenue of $17.2 million, $2.2 million, and $0.1 million from remaining performance obligations that are unsatisfied (or partially unsatisfied) for non-cancelable contracts in the years ending December 31, 2026, December 31, 2027, and thereafter, respectively.",
+   "retrieved_at": "2026-11-30T18:07:36+00:00",
+   "section": "Note 3 for further discussion of the Business Combination",
+   "symbol": "INFQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227233/d117679d424b3.htm",
+   "window_end": "2027-12-31",
+   "window_start": "2027-12-31"
   },
   "6f7a1c5dcfdfe92fa920ce10": {
    "accepted_at": "2026-10-30T20:01:37.000Z",
@@ -11466,6 +11886,27 @@
    "window_end": "2027-09-01",
    "window_start": "2027-09-01"
   },
+  "775db3f80324d66d2a4504e9": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2097163,
+   "company": null,
+   "context": "Incentive Plan Awards \u2014 Value Vested or Earned During the Year. . . .",
+   "date_text": "December 31, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "775db3f80324d66d2a4504e9",
+   "precision": "day",
+   "quote": "The following table sets out, for each of the NEOs, the value of the option-based awards, share-based awards and non-equity incentive plan compensation that vested in accordance with their terms during the fiscal year ending December 31, 2026, as applicable.",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "risk factors",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-31"
+  },
   "776651bc0651761c9aaad9ef": {
    "accepted_at": "2026-10-29T20:09:06.000Z",
    "accession": "0001681459-26-000053",
@@ -11486,6 +11927,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1681459/000168145926000053/fti-20260930.htm",
    "window_end": "2033-10-31",
    "window_start": "2033-10-01"
+  },
+  "7778cce5a8d15e64929b0177": {
+   "accepted_at": "2026-05-15T01:27:06.000Z",
+   "accession": "0001213900-26-057050",
+   "category": "financing",
+   "certainty": "conditional",
+   "cik": 2097163,
+   "company": null,
+   "context": "If we raise additional capital through the issuance of equity securities or securities convertible into equity, shareholders will experience dilution, and such securities may have rights or preferences senior to those of the holders of Xanadu Class A Multiple Voting Shares and Xanadu Class B Subordinate Voting Shares.",
+   "date_text": "the second quarter of 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B3",
+   "id": "7778cce5a8d15e64929b0177",
+   "precision": "quarter",
+   "quote": "In the second quarter of 2026, the Company anticipates establishing a $300 million synthetic ATM facility (the \"Program\"), which would give the Company the flexibility to issue Class B subordinate voting shares over time in private placements at its discretion, subject to applicable stock exchange approval in connection with the launch of the Program.",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "MANAGEMENT'S DISCUSSION",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026057050/ea0290725-424b3_xanadu.htm",
+   "window_end": "2026-06-30",
+   "window_start": "2026-04-01"
   },
   "77a76599ac14ee146f784b9d": {
    "accepted_at": "2026-09-24T12:57:50.000Z",
@@ -13335,6 +13797,27 @@
    "window_end": "2026-08-22",
    "window_start": "2026-08-22"
   },
+  "8a847872369dc6b138c042a0": {
+   "accepted_at": "2026-05-20T21:12:20.000Z",
+   "accession": "0001317861-26-000023",
+   "category": "deployment",
+   "certainty": "inferred",
+   "cik": 1731388,
+   "company": null,
+   "context": "We have therefore decided to expand our newbuilding program to include two Kamsarmax vessels to complement the two Ultramaxes we had ordered earlier.",
+   "date_text": "Q2 2028",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "8a847872369dc6b138c042a0",
+   "precision": "quarter",
+   "quote": "After the delivery of all four vessels between Q2 2027 and Q2 2028, our fleet will consist almost entirely of modern eco vessels.",
+   "retrieved_at": "2026-11-30T18:07:29+00:00",
+   "section": "Recent developments",
+   "symbol": "EDRY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1731388/000131786126000023/f052026edry6k.htm",
+   "window_end": "2028-06-30",
+   "window_start": "2028-04-01"
+  },
   "8aa8d222f04bc4cab2ea3cb0": {
    "accepted_at": "2026-11-24T21:22:44.000Z",
    "accession": "0000723125-26-000034",
@@ -13460,6 +13943,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926129700/vmar-20260831x10k.htm",
    "window_end": "2027-06-20",
    "window_start": "2027-06-20"
+  },
+  "8cc5a114fa9bb33fa2596562": {
+   "accepted_at": "2026-05-27T20:06:54.000Z",
+   "accession": "0001596993-26-000025",
+   "category": "deployment",
+   "certainty": "inferred",
+   "cik": 1596993,
+   "company": null,
+   "context": "The Canadian-Arctic ECA for NOx is effective and commenced March 1, 2026 for ships built on or after January 1, 2025.",
+   "date_text": "March 1, 2030",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-K",
+   "id": "8cc5a114fa9bb33fa2596562",
+   "precision": "day",
+   "quote": "For the Norwegian Sea ECA, the NOx Tier III engine certification requirement will apply to ships (i) with building contracts placed on or after March 1, 2026, (ii) in the absence of a building contract, constructed on or after September 1, 2026, or (iii) delivered on or after March 1, 2030.",
+   "retrieved_at": "2026-11-30T18:07:21+00:00",
+   "section": "Item 1A. Risk Factors\u2014We face substantial competition in trying to exp",
+   "symbol": "LPG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm",
+   "window_end": "2030-03-01",
+   "window_start": "2030-03-01"
   },
   "8d257db1a11d43a35963674c": {
    "accepted_at": "2026-10-14T13:00:32.000Z",
@@ -14364,6 +14868,27 @@
    "window_end": "2026-07-15",
    "window_start": "2026-07-15"
   },
+  "948b5d47ef64a0a58598ad73": {
+   "accepted_at": "2026-05-27T20:42:30.000Z",
+   "accession": "0001193125-26-242029",
+   "category": "debt_maturity",
+   "certainty": "estimated",
+   "cik": 1640384,
+   "company": null,
+   "context": "On May 26, 2026, the Company further extended then-existing Loan from June 26, 2026 through August 28, 2026, by borrowing a new $11 million Loan under the Loan Agreement (the \"April 2026 Loan\") and using the proceeds to pay the then-existing Loan.",
+   "date_text": "August 28, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "948b5d47ef64a0a58598ad73",
+   "precision": "day",
+   "quote": "The May 2026 Loan will become due on August 28, 2026, is secured by Bitcoin owned by the Company, and is otherwise made under the terms of the Loan Agreement. . .",
+   "retrieved_at": "2026-11-30T18:07:19+00:00",
+   "section": "Item 2.03 Creation of a Direct Financial Obligation",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526242029/lmfa-20260526.htm",
+   "window_end": "2026-08-28",
+   "window_start": "2026-08-28"
+  },
   "94a6468d2488290989adfb2b": {
    "accepted_at": "2026-09-24T12:57:50.000Z",
    "accession": "0001104659-26-110231",
@@ -14679,6 +15204,27 @@
    "window_end": "2028-09-03",
    "window_start": "2028-09-03"
   },
+  "96e2990ea04144ae3771ed39": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2097163,
+   "company": null,
+   "context": "Incentive Plan Awards \u2014 Value Vested or Earned During the Year. . . .",
+   "date_text": "December 31, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "96e2990ea04144ae3771ed39",
+   "precision": "day",
+   "quote": "The following table sets out, for each of the non-employee directors, the value of the option-based awards, share-based awards and non-equity incentive plan compensation expected to vest in accordance with their terms during the fiscal year ending December 31, 2026:. . . .",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "risk factors",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-31"
+  },
   "96eda7a17baa0b3b47dfbe3f": {
    "accepted_at": "2026-09-09T11:11:04.000Z",
    "accession": "0001104659-26-106128",
@@ -14930,6 +15476,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926110231/tm264900-25_424b3.htm",
    "window_end": "2026-11-12",
    "window_start": "2026-11-12"
+  },
+  "9980b579d9a9ac7b98c9e120": {
+   "accepted_at": "2026-05-14T13:00:57.000Z",
+   "accession": "0001213900-26-056270",
+   "category": "debt_maturity",
+   "certainty": "inferred",
+   "cik": 1529113,
+   "company": null,
+   "context": "On March 31, 2026, the Company made a required aggregate principal payment of $ 2.0 million and aggregate accrued interest payment of approximately $ 0.2 million.",
+   "date_text": "September 30, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "9980b579d9a9ac7b98c9e120",
+   "precision": "day",
+   "quote": "The Notes require remaining scheduled principal repayments as follows:. . \u25cf $ 1.5 million in the aggregate due no later than June 30, 2026; . . \u25cf $ 1.5 million in the aggregate due no later than September 30, 2026; and . . \u25cf The remaining outstanding principal and accrued interest due on or before the one-year anniversary of the Notes. . . . . . . . 14 . . . . . . . . .",
+   "retrieved_at": "2026-11-30T18:07:44+00:00",
+   "section": "Note 3 to the Company",
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026056270/ea0289941-10q_xtiaero.htm",
+   "window_end": "2026-09-30",
+   "window_start": "2026-09-30"
   },
   "99a8f976d75c1fa2debaa5c7": {
    "accepted_at": "2026-11-24T21:14:58.000Z",
@@ -15771,6 +16338,27 @@
    "window_end": "2036-03-16",
    "window_start": "2036-03-16"
   },
+  "a003f202e2f73110be13cf7e": {
+   "accepted_at": "2026-05-27T20:06:54.000Z",
+   "accession": "0001596993-26-000025",
+   "category": "deployment",
+   "certainty": "estimated",
+   "cik": 1596993,
+   "company": null,
+   "context": "For the Norwegian Sea ECA, the NOx Tier III engine certification requirement will apply to ships (i) with building contracts placed on or after March 1, 2026, (ii) in the absence of a building contract, constructed on or after September 1, 2026, or (iii) delivered on or after March 1, 2030.",
+   "date_text": "January 1, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-K",
+   "id": "a003f202e2f73110be13cf7e",
+   "precision": "day",
+   "quote": "For the North-East Atlantic ECA, the requirement is expected to apply to ships (i) contracted on or after January 1, 2027, (ii) in the absence of a building contract, constructed on or after July 1, 2027, or (iii) delivered on or after January 1, 2031.",
+   "retrieved_at": "2026-11-30T18:07:21+00:00",
+   "section": "Item 1A. Risk Factors\u2014We face substantial competition in trying to exp",
+   "symbol": "LPG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000025/lpg-20260331x10k.htm",
+   "window_end": "2027-01-01",
+   "window_start": "2027-01-01"
+  },
   "a04bd42f14cd3ca84ac92736": {
    "accepted_at": "2026-10-21T20:30:36.000Z",
    "accession": "0001140361-26-040401",
@@ -16296,6 +16884,27 @@
    "window_end": "2028-12-08",
    "window_start": "2028-12-08"
   },
+  "a564deb90512a25cb66bc919": {
+   "accepted_at": "2026-05-15T21:15:40.000Z",
+   "accession": "0001193125-26-227233",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2007825,
+   "company": null,
+   "context": "As of March 31, 2026 . $ 4,979 $ 89 $ 8,942 . . . . . . . .",
+   "date_text": "December 31, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B3",
+   "id": "a564deb90512a25cb66bc919",
+   "precision": "day",
+   "quote": "The Company expects to recognize revenue of $17.2 million, $2.2 million, and $0.1 million from remaining performance obligations that are unsatisfied (or partially unsatisfied) for non-cancelable contracts in the years ending December 31, 2026, December 31, 2027, and thereafter, respectively.",
+   "retrieved_at": "2026-11-30T18:07:36+00:00",
+   "section": "Note 3 for further discussion of the Business Combination",
+   "symbol": "INFQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227233/d117679d424b3.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-31"
+  },
   "a586fc30748d252526aaad60": {
    "accepted_at": "2026-10-13T10:01:55.000Z",
    "accession": "0001178913-26-004755",
@@ -16653,6 +17262,27 @@
    "window_end": "2028-03-31",
    "window_start": "2028-03-01"
   },
+  "a85fe33f03b8af6ced146fb3": {
+   "accepted_at": "2026-05-15T12:30:47.000Z",
+   "accession": "0001193125-26-225433",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1640384,
+   "company": null,
+   "context": "Loan with Galaxy Digital LLC. $ 11.9 million and $ 12.7 million worth of Bitcoin have been pledged as collateral as of March 31, 2026 and December 31, 2025, respectively.",
+   "date_text": "June 26, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "a85fe33f03b8af6ced146fb3",
+   "precision": "day",
+   "quote": "The note matures on June 26, 2026 .",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "Note 6. Debt and Other Financing Arrangements",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526225433/lmfa-20260331.htm",
+   "window_end": "2026-06-26",
+   "window_start": "2026-06-26"
+  },
   "a868720f7a74f0b14d316b31": {
    "accepted_at": "2026-08-10T12:16:23.000Z",
    "accession": "0001104659-26-093061",
@@ -16947,6 +17577,27 @@
    "window_end": "2026-09-22",
    "window_start": "2026-09-22"
   },
+  "ab64ae72bf7f2899b8f274d4": {
+   "accepted_at": "2026-05-27T20:42:30.000Z",
+   "accession": "0001193125-26-242029",
+   "category": "debt_maturity",
+   "certainty": "estimated",
+   "cik": 1640384,
+   "company": null,
+   "context": "On May 26, 2026, the Company further extended then-existing Loan from June 26, 2026 through August 28, 2026, by borrowing a new $11 million Loan under the Loan Agreement (the \"April 2026 Loan\") and using the proceeds to pay the then-existing Loan.",
+   "date_text": "May 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "ab64ae72bf7f2899b8f274d4",
+   "precision": "month",
+   "quote": "The May 2026 Loan will become due on August 28, 2026, is secured by Bitcoin owned by the Company, and is otherwise made under the terms of the Loan Agreement. . .",
+   "retrieved_at": "2026-11-30T18:07:19+00:00",
+   "section": "Item 2.03 Creation of a Direct Financial Obligation",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526242029/lmfa-20260526.htm",
+   "window_end": "2026-05-31",
+   "window_start": "2026-05-01"
+  },
   "abeebf31695c5b8a435483b9": {
    "accepted_at": "2026-11-09T21:22:19.000Z",
    "accession": "0001859392-26-000112",
@@ -17072,6 +17723,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2089271/000119312526302021/d132076d424b3.htm",
    "window_end": "2035-12-16",
    "window_start": "2035-12-16"
+  },
+  "ad73656709fae539f5d1b9e6": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2097163,
+   "company": null,
+   "context": "Consensus across major analyst houses, including IDC, S&P 451 Research and Capgemini Research Institute, is that broader market opportunity will begin with the arrival of utility-scale, fault-tolerant systems.",
+   "date_text": "end of 2028",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "ad73656709fae539f5d1b9e6",
+   "precision": "year_end",
+   "quote": "In the near term, IDC estimates that the aggregate customer spend portion will grow at a five-year CAGR (2023 \u2013 2028) of 41.0% and reach approximately $8.9 billion by the end of 2028.",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "Management's Discussion",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2028-12-31",
+   "window_start": "2028-10-01"
   },
   "ad7d89ef28b07468884885f1": {
    "accepted_at": "2026-11-24T21:22:44.000Z",
@@ -17430,6 +18102,27 @@
    "window_end": "2027-08-19",
    "window_start": "2027-08-19"
   },
+  "b00f78aa6d6643402e3bd419": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "guidance",
+   "certainty": "inferred",
+   "cik": 2097163,
+   "company": null,
+   "context": "The guidance is effective for annual periods beginning after December 15, 2026, and interim periods within fiscal years beginning after December 15, 2027, with early adoption permitted.",
+   "date_text": "December 31, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "b00f78aa6d6643402e3bd419",
+   "precision": "day",
+   "quote": "Old Xanadu will adopt this guidance in the year-ended December 31, 2027 and is in the process of evaluating the impact of this standard on its consolidated financial statements.. . . .",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "note 18 for additional information around Old Xanadu",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2027-12-31",
+   "window_start": "2027-12-31"
+  },
   "b0285a0ec3d326e27f27001f": {
    "accepted_at": "2026-11-12T21:00:28.000Z",
    "accession": "0001390478-26-000020",
@@ -17745,6 +18438,27 @@
    "window_end": "2056-03-16",
    "window_start": "2056-03-16"
   },
+  "b39d7bd16a4a8e220efc5122": {
+   "accepted_at": "2026-05-20T21:12:20.000Z",
+   "accession": "0001317861-26-000023",
+   "category": "deployment",
+   "certainty": "inferred",
+   "cik": 1731388,
+   "company": null,
+   "context": "We have therefore decided to expand our newbuilding program to include two Kamsarmax vessels to complement the two Ultramaxes we had ordered earlier.",
+   "date_text": "Q2 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "b39d7bd16a4a8e220efc5122",
+   "precision": "quarter",
+   "quote": "After the delivery of all four vessels between Q2 2027 and Q2 2028, our fleet will consist almost entirely of modern eco vessels.",
+   "retrieved_at": "2026-11-30T18:07:29+00:00",
+   "section": "Recent developments",
+   "symbol": "EDRY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1731388/000131786126000023/f052026edry6k.htm",
+   "window_end": "2027-06-30",
+   "window_start": "2027-04-01"
+  },
   "b3af202d76df2f94c92308db": {
    "accepted_at": "2026-06-27T01:58:32.000Z",
    "accession": "0001193125-26-286494",
@@ -17913,6 +18627,27 @@
    "window_end": "2026-09-30",
    "window_start": "2026-09-30"
   },
+  "b4ffed89a775b2e9f10fa717": {
+   "accepted_at": "2026-05-15T21:10:51.000Z",
+   "accession": "0001193125-26-227206",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2007825,
+   "company": null,
+   "context": "As of March 31, 2026. $. . 4,979 . . . . $. . 89 . . . . $. . 8,942 . . . . . . . . . . . .",
+   "date_text": "December 31, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "b4ffed89a775b2e9f10fa717",
+   "precision": "day",
+   "quote": "The Company expects to recognize revenue of $ 17.2 million, $ 2.2 million, and $ 0.1 million from remaining performance obligations that are unsatisfied (or partially unsatisfied) for non-cancelable. contracts in the years ending December 31, 2026, December 31, 2027, and thereafter, respectively.",
+   "retrieved_at": "2026-11-30T18:07:36+00:00",
+   "section": "Note 3 for further discussion of the Business Combination",
+   "symbol": "INFQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227206/d131935d10q.htm",
+   "window_end": "2027-12-31",
+   "window_start": "2027-12-31"
+  },
   "b5029423cb886a81e3d34c84": {
    "accepted_at": "2026-07-13T20:10:36.000Z",
    "accession": "0001193125-26-302021",
@@ -18059,6 +18794,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1853138/000162828026054861/kodiakaiinc424b3-333x29083.htm",
    "window_end": "2030-01-31",
    "window_start": "2030-01-01"
+  },
+  "b5ced6eec74d668c7361ec05": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "deployment",
+   "certainty": "inferred",
+   "cik": 2097163,
+   "company": null,
+   "context": "Principal and interest amounts to be repaid under the SIF Loan are determined using a revenue-based formula and are capped at 150% of the principal amount.",
+   "date_text": "April 30, 2028",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "b5ced6eec74d668c7361ec05",
+   "precision": "day",
+   "quote": "Repayments are due in up to 20 annual installments, commencing on April 30, 2028.",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "Liquidity and Capital Resources",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2028-04-30",
+   "window_start": "2028-04-30"
   },
   "b5e8da97c0397b98c202850e": {
    "accepted_at": "2026-10-21T20:30:36.000Z",
@@ -18774,6 +19530,27 @@
    "window_end": "2032-10-15",
    "window_start": "2032-10-15"
   },
+  "bb931ed1bdd222f65e830219": {
+   "accepted_at": "2026-05-14T13:00:57.000Z",
+   "accession": "0001213900-26-056270",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1529113,
+   "company": null,
+   "context": "In February 2026, the Company entered into a secured asset-based revolving credit facility providing for borrowings of up to $20.0 million, subject to a borrowing base of eligible accounts receivable and inventory.",
+   "date_text": "February 11, 2029",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "bb931ed1bdd222f65e830219",
+   "precision": "day",
+   "quote": "The facility matures on February 11, 2029 and is intended to support working capital and general corporate purposes. . . . .",
+   "retrieved_at": "2026-11-30T18:07:44+00:00",
+   "section": "Recent Developments",
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026056270/ea0289941-10q_xtiaero.htm",
+   "window_end": "2029-02-11",
+   "window_start": "2029-02-11"
+  },
   "bbb62146ad056220a4ab88d5": {
    "accepted_at": "2026-08-06T20:19:58.000Z",
    "accession": "0001907982-26-000129",
@@ -18816,6 +19593,27 @@
    "window_end": "2026-06-05",
    "window_start": "2026-06-05"
   },
+  "bbf23f253214a387453db58b": {
+   "accepted_at": "2026-05-14T13:00:57.000Z",
+   "accession": "0001213900-26-056270",
+   "category": "listing_compliance",
+   "certainty": "inferred",
+   "cik": 1529113,
+   "company": null,
+   "context": "The petition seeks injunctive relief, civil penalties, and attorneys' fees and costs.",
+   "date_text": "June 24, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "bbf23f253214a387453db58b",
+   "precision": "day",
+   "quote": "On April 24, 2026, the State of Texas filed a Motion for No-Answer Default Judgment, with a hearing scheduled for June 24, 2026 in the 429th District Court of Collin County, Texas.",
+   "retrieved_at": "2026-11-30T18:07:44+00:00",
+   "section": "Note 3 to the Company",
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026056270/ea0289941-10q_xtiaero.htm",
+   "window_end": "2026-06-24",
+   "window_start": "2026-06-24"
+  },
   "bca5c3facd9344165205e102": {
    "accepted_at": "2026-08-28T20:35:38.000Z",
    "accession": "0001213900-26-095100",
@@ -18836,6 +19634,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026095100/ea030379701-424b3_xanadu.htm",
    "window_end": "2052-12-31",
    "window_start": "2052-12-31"
+  },
+  "bcabf3912a81b52df096c470": {
+   "accepted_at": "2026-05-15T01:27:06.000Z",
+   "accession": "0001213900-26-057050",
+   "category": "deployment",
+   "certainty": "inferred",
+   "cik": 2097163,
+   "company": null,
+   "context": "Principal and interest amounts to be repaid under the SIF Loan are determined using a revenue-based formula and are capped at 150% of the principal amount.",
+   "date_text": "April 30, 2028",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B3",
+   "id": "bcabf3912a81b52df096c470",
+   "precision": "day",
+   "quote": "Repayments are due in up to 20 annual installments, commencing on April 30, 2028.",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "Note 18 for additional information",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026057050/ea0290725-424b3_xanadu.htm",
+   "window_end": "2028-04-30",
+   "window_start": "2028-04-30"
   },
   "bcb8422f03369eff66538caa": {
    "accepted_at": "2026-11-05T13:06:44.000Z",
@@ -20454,6 +21273,48 @@
    "window_end": "2028-02-29",
    "window_start": "2028-02-01"
   },
+  "cbfb94217772a7b69fa56cb0": {
+   "accepted_at": "2026-05-14T13:00:57.000Z",
+   "accession": "0001213900-26-056270",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1529113,
+   "company": null,
+   "context": "As of March 31, 2026, the Company had acquisition-related promissory note obligations of $5.9 million, representing scheduled principal payments due within one year.",
+   "date_text": "February 11, 2029",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "cbfb94217772a7b69fa56cb0",
+   "precision": "day",
+   "quote": "As of March 31, 2026, the Company had $4.6 million drawn on its credit facility, which matures on February 11, 2029. . . . .",
+   "retrieved_at": "2026-11-30T18:07:44+00:00",
+   "section": "Recent Developments",
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026056270/ea0289941-10q_xtiaero.htm",
+   "window_end": "2029-02-11",
+   "window_start": "2029-02-11"
+  },
+  "cc13de7630ac301a21e46931": {
+   "accepted_at": "2026-05-22T01:26:32.000Z",
+   "accession": "0001213900-26-060259",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 2097163,
+   "company": null,
+   "context": "Old Xanadu did not provide any compensation to its non-employee directors with respect to the fiscal year ended December 31, 2025, and did not grant equity awards to its non-employee directors.. . . .",
+   "date_text": "December 31, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "F-1",
+   "id": "cc13de7630ac301a21e46931",
+   "precision": "day",
+   "quote": "The following table sets out information concerning the expected compensation to be earned by, paid to, or awarded to the non-employee directors during the fiscal year ending December 31, 2026.. . . .",
+   "retrieved_at": "2026-11-30T18:07:26+00:00",
+   "section": "risk factors",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026060259/ea0290512-f1_xanadu.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-31"
+  },
   "cce85d3d72968a3fc604e78a": {
    "accepted_at": "2026-06-08T12:36:25.000Z",
    "accession": "0001193125-26-260771",
@@ -20811,6 +21672,27 @@
    "window_end": "2027-12-31",
    "window_start": "2027-12-31"
   },
+  "d08bb9489c43e5430b8a77fb": {
+   "accepted_at": "2026-05-14T13:00:57.000Z",
+   "accession": "0001213900-26-056270",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1529113,
+   "company": null,
+   "context": "The Company recorded the purchase price as a note receivable with fair value determined to be $ 4.2 million, as of the Closing Date, in the accompanying unaudited condensed consolidated balance sheets.",
+   "date_text": "February 3, 2030",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "d08bb9489c43e5430b8a77fb",
+   "precision": "day",
+   "quote": "As discussed above, the note receivable accrues interest at 5 % per annum and matures on February 3, 2030.",
+   "retrieved_at": "2026-11-30T18:07:44+00:00",
+   "section": "Note 3 to the Company",
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026056270/ea0289941-10q_xtiaero.htm",
+   "window_end": "2030-02-03",
+   "window_start": "2030-02-03"
+  },
   "d0b2df8344149ed23aaef8f1": {
    "accepted_at": "2026-08-10T21:08:08.000Z",
    "accession": "0001104659-26-093458",
@@ -20957,6 +21839,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000023/dar-20260704.htm",
    "window_end": "2027-04-15",
    "window_start": "2027-04-15"
+  },
+  "d1938901fa84f329266018be": {
+   "accepted_at": "2026-05-14T15:29:43.000Z",
+   "accession": "0001193125-26-223189",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 319655,
+   "company": null,
+   "context": "On May 21, 2025, the Trust entered into a promissory note (the \"Note\") to establish a line of credit (the \"Line of Credit\") in the amount of $2,000,000 with Texas Bank, together with a mortgage to secure that Note.",
+   "date_text": "May 21, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "d1938901fa84f329266018be",
+   "precision": "day",
+   "quote": "The Line of Credit bears interest at a rate of prime plus 1% per annum (8.5% at June 30, 2025) and matures on May 21, 2027.",
+   "retrieved_at": "2026-11-30T18:07:43+00:00",
+   "section": "Item 1. Fin ancial Statements",
+   "symbol": "SJT",
+   "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526223189/sjt_10q_3312026.htm",
+   "window_end": "2027-05-21",
+   "window_start": "2027-05-21"
   },
   "d2040618275ddd83b89d6073": {
    "accepted_at": "2026-10-21T20:30:36.000Z",
@@ -21714,6 +22617,27 @@
    "window_end": "2026-12-31",
    "window_start": "2026-12-31"
   },
+  "d9197dbdeb5870454b2b69bd": {
+   "accepted_at": "2026-05-15T21:10:51.000Z",
+   "accession": "0001193125-26-227206",
+   "category": "financing",
+   "certainty": "inferred",
+   "cik": 2007825,
+   "company": null,
+   "context": "The warrants became exercisable . . beginning 30 days after the consummation of the Company's Business Combination.",
+   "date_text": "February 13, 2031",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "d9197dbdeb5870454b2b69bd",
+   "precision": "day",
+   "quote": "The Public Warrants will expire February 13, 2031, or earlier upon redemption or liquidation, while the private placement warrants do not expire except upon liquidation. . . .",
+   "retrieved_at": "2026-11-30T18:07:36+00:00",
+   "section": "Note 6 to the Company",
+   "symbol": "INFQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526227206/d131935d10q.htm",
+   "window_end": "2031-02-13",
+   "window_start": "2031-02-13"
+  },
   "d968ba82014ac12581fe0a1f": {
    "accepted_at": "2026-08-21T20:45:27.000Z",
    "accession": "0001213900-26-092647",
@@ -22427,6 +23351,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
    "window_end": "2030-11-30",
    "window_start": "2030-11-01"
+  },
+  "e10b13150b1547fe32014e3a": {
+   "accepted_at": "2026-05-15T12:30:47.000Z",
+   "accession": "0001193125-26-225433",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1640384,
+   "company": null,
+   "context": "Ten installment payments of $ 47,553 are to be made over the loan term.",
+   "date_text": "August 1, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "e10b13150b1547fe32014e3a",
+   "precision": "day",
+   "quote": "The note matures on August 1, 2026 .",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "Note 6. Debt and Other Financing Arrangements",
+   "symbol": "PWCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526225433/lmfa-20260331.htm",
+   "window_end": "2026-08-01",
+   "window_start": "2026-08-01"
   },
   "e17b5e52953698983b6b57d5": {
    "accepted_at": "2026-07-13T20:10:36.000Z",
@@ -23876,6 +24821,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000033/f061826sb6k.htm",
    "window_end": "2029-06-30",
    "window_start": "2029-01-01"
+  },
+  "efb9ad38b8ba07c44fcddca5": {
+   "accepted_at": "2026-05-15T01:27:06.000Z",
+   "accession": "0001213900-26-057050",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 2097163,
+   "company": null,
+   "context": "The SIF Loan expires on the later of March 1, 2048 or the date of the final repayment, other than certain provisions which survive for a period of three years following expiration.",
+   "date_text": "April 30, 2028",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B3",
+   "id": "efb9ad38b8ba07c44fcddca5",
+   "precision": "day",
+   "quote": "Conditional repayments, which are based on our future revenues, are scheduled to be made annually over a 20-year period commencing on April 30, 2028.",
+   "retrieved_at": "2026-11-30T18:07:38+00:00",
+   "section": "MANAGEMENT'S DISCUSSION",
+   "symbol": "XNDU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026057050/ea0290725-424b3_xanadu.htm",
+   "window_end": "2028-04-30",
+   "window_start": "2028-04-30"
   },
   "efc939dcdc04330d7b2b0864": {
    "accepted_at": "2026-11-09T21:50:49.000Z",
@@ -25887,6 +26853,21 @@
    "events": 0,
    "symbol": "LLY"
   },
+  "0000700923-26-000030": {
+   "at": "2026-11-30T18:07:41+00:00",
+   "events": 0,
+   "symbol": "MYRG"
+  },
+  "0000700923-26-000033": {
+   "at": "2026-11-30T18:07:21+00:00",
+   "events": 0,
+   "symbol": "MYRG"
+  },
+  "0000700923-26-000035": {
+   "at": "2026-11-30T18:07:17+00:00",
+   "events": 0,
+   "symbol": "MYRG"
+  },
   "0000700923-26-000041": {
    "at": "2026-11-30T18:06:09+00:00",
    "events": 0,
@@ -26027,6 +27008,16 @@
    "events": 0,
    "symbol": "KNOP"
   },
+  "0000930413-26-001660": {
+   "at": "2026-11-30T18:07:33+00:00",
+   "events": 0,
+   "symbol": "SB"
+  },
+  "0000930413-26-001739": {
+   "at": "2026-11-30T18:07:17+00:00",
+   "events": 0,
+   "symbol": "SB"
+  },
   "0000930413-26-001753": {
    "at": "2026-11-30T18:07:15+00:00",
    "events": 0,
@@ -26162,6 +27153,11 @@
    "events": 0,
    "symbol": "DHT"
   },
+  "0001012975-26-000482": {
+   "at": "2026-11-30T18:07:22+00:00",
+   "events": 0,
+   "symbol": "INFQ"
+  },
   "0001017413-26-000043": {
    "at": "2026-11-30T18:05:37+00:00",
    "events": 0,
@@ -26286,6 +27282,71 @@
    "at": "2026-11-30T17:09:34+00:00",
    "events": 0,
    "symbol": "MXF"
+  },
+  "0001104659-26-060735": {
+   "at": "2026-11-30T18:07:45+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-061087": {
+   "at": "2026-11-30T18:07:42+00:00",
+   "events": 0,
+   "symbol": "SU"
+  },
+  "0001104659-26-063063": {
+   "at": "2026-11-30T18:07:35+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-063590": {
+   "at": "2026-11-30T18:07:32+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-064162": {
+   "at": "2026-11-30T18:07:29+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-064927": {
+   "at": "2026-11-30T18:07:27+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-065457": {
+   "at": "2026-11-30T18:07:25+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-066056": {
+   "at": "2026-11-30T18:07:23+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-066503": {
+   "at": "2026-11-30T18:07:21+00:00",
+   "events": 0,
+   "symbol": "ECO"
+  },
+  "0001104659-26-066915": {
+   "at": "2026-11-30T18:07:21+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-067466": {
+   "at": "2026-11-30T18:07:18+00:00",
+   "events": 0,
+   "symbol": "CSTM"
+  },
+  "0001104659-26-067473": {
+   "at": "2026-11-30T18:07:18+00:00",
+   "events": 0,
+   "symbol": "WRD"
+  },
+  "0001104659-26-067518": {
+   "at": "2026-11-30T18:07:17+00:00",
+   "events": 0,
+   "symbol": "KNOP"
   },
   "0001104659-26-067961": {
    "at": "2026-11-30T18:07:16+00:00",
@@ -27132,6 +28193,21 @@
    "events": 2,
    "symbol": "LAB"
   },
+  "0001171843-26-003552": {
+   "at": "2026-11-30T18:07:30+00:00",
+   "events": 0,
+   "symbol": "SHEL"
+  },
+  "0001171843-26-003604": {
+   "at": "2026-11-30T18:07:27+00:00",
+   "events": 0,
+   "symbol": "SHEL"
+  },
+  "0001171843-26-003635": {
+   "at": "2026-11-30T18:07:24+00:00",
+   "events": 0,
+   "symbol": "SHEL"
+  },
   "0001171843-26-003828": {
    "at": "2026-11-30T18:07:14+00:00",
    "events": 0,
@@ -27276,6 +28352,11 @@
    "at": "2026-11-30T17:09:28+00:00",
    "events": 0,
    "symbol": "TRX"
+  },
+  "0001178913-26-002776": {
+   "at": "2026-11-30T18:07:32+00:00",
+   "events": 0,
+   "symbol": "ENLT"
   },
   "0001178913-26-003033": {
    "at": "2026-11-30T18:07:11+00:00",
@@ -27461,6 +28542,106 @@
    "at": "2026-11-30T17:09:32+00:00",
    "events": 0,
    "symbol": "TSEM"
+  },
+  "0001193125-26-222903": {
+   "at": "2026-11-30T18:07:45+00:00",
+   "events": 0,
+   "symbol": "INFQ"
+  },
+  "0001193125-26-222913": {
+   "at": "2026-11-30T18:07:44+00:00",
+   "events": 0,
+   "symbol": "INFQ"
+  },
+  "0001193125-26-223189": {
+   "at": "2026-11-30T18:07:43+00:00",
+   "events": 1,
+   "symbol": "SJT"
+  },
+  "0001193125-26-224232": {
+   "at": "2026-11-30T18:07:39+00:00",
+   "events": 0,
+   "symbol": "PSX"
+  },
+  "0001193125-26-224350": {
+   "at": "2026-11-30T18:07:39+00:00",
+   "events": 0,
+   "symbol": "INFQ"
+  },
+  "0001193125-26-224529": {
+   "at": "2026-11-30T18:07:39+00:00",
+   "events": 0,
+   "symbol": "EVC"
+  },
+  "0001193125-26-225325": {
+   "at": "2026-11-30T18:07:38+00:00",
+   "events": 0,
+   "symbol": "PWCM"
+  },
+  "0001193125-26-225433": {
+   "at": "2026-11-30T18:07:38+00:00",
+   "events": 6,
+   "symbol": "PWCM"
+  },
+  "0001193125-26-226674": {
+   "at": "2026-11-30T18:07:37+00:00",
+   "events": 0,
+   "symbol": "SANA"
+  },
+  "0001193125-26-227206": {
+   "at": "2026-11-30T18:07:36+00:00",
+   "events": 3,
+   "symbol": "INFQ"
+  },
+  "0001193125-26-227233": {
+   "at": "2026-11-30T18:07:36+00:00",
+   "events": 3,
+   "symbol": "INFQ"
+  },
+  "0001193125-26-228208": {
+   "at": "2026-11-30T18:07:34+00:00",
+   "events": 0,
+   "symbol": "ADTN"
+  },
+  "0001193125-26-228303": {
+   "at": "2026-11-30T18:07:34+00:00",
+   "events": 0,
+   "symbol": "SJT"
+  },
+  "0001193125-26-231040": {
+   "at": "2026-11-30T18:07:31+00:00",
+   "events": 0,
+   "symbol": "CRDF"
+  },
+  "0001193125-26-231479": {
+   "at": "2026-11-30T18:07:30+00:00",
+   "events": 0,
+   "symbol": "EVC"
+  },
+  "0001193125-26-231482": {
+   "at": "2026-11-30T18:07:30+00:00",
+   "events": 0,
+   "symbol": "EVC"
+  },
+  "0001193125-26-234435": {
+   "at": "2026-11-30T18:07:26+00:00",
+   "events": 0,
+   "symbol": "BTSG"
+  },
+  "0001193125-26-236934": {
+   "at": "2026-11-30T18:07:24+00:00",
+   "events": 0,
+   "symbol": "TEN"
+  },
+  "0001193125-26-241922": {
+   "at": "2026-11-30T18:07:20+00:00",
+   "events": 0,
+   "symbol": "NUVB"
+  },
+  "0001193125-26-242029": {
+   "at": "2026-11-30T18:07:19+00:00",
+   "events": 3,
+   "symbol": "PWCM"
   },
   "0001193125-26-248445": {
    "at": "2026-11-30T18:07:15+00:00",
@@ -28267,6 +29448,61 @@
    "events": 0,
    "symbol": "PWCM"
   },
+  "0001213037-26-000011": {
+   "at": "2026-11-30T18:07:41+00:00",
+   "events": 0,
+   "symbol": "CRDF"
+  },
+  "0001213037-26-000013": {
+   "at": "2026-11-30T18:07:40+00:00",
+   "events": 0,
+   "symbol": "CRDF"
+  },
+  "0001213900-26-056245": {
+   "at": "2026-11-30T18:07:44+00:00",
+   "events": 0,
+   "symbol": "XTIA"
+  },
+  "0001213900-26-056270": {
+   "at": "2026-11-30T18:07:44+00:00",
+   "events": 7,
+   "symbol": "XTIA"
+  },
+  "0001213900-26-057050": {
+   "at": "2026-11-30T18:07:38+00:00",
+   "events": 3,
+   "symbol": "XNDU"
+  },
+  "0001213900-26-057989": {
+   "at": "2026-11-30T18:07:35+00:00",
+   "events": 0,
+   "symbol": "XTIA"
+  },
+  "0001213900-26-058515": {
+   "at": "2026-11-30T18:07:33+00:00",
+   "events": 0,
+   "symbol": "QUBT"
+  },
+  "0001213900-26-059832": {
+   "at": "2026-11-30T18:07:28+00:00",
+   "events": 0,
+   "symbol": "XNDU"
+  },
+  "0001213900-26-059835": {
+   "at": "2026-11-30T18:07:28+00:00",
+   "events": 0,
+   "symbol": "XNDU"
+  },
+  "0001213900-26-060259": {
+   "at": "2026-11-30T18:07:26+00:00",
+   "events": 10,
+   "symbol": "XNDU"
+  },
+  "0001213900-26-062378": {
+   "at": "2026-11-30T18:07:16+00:00",
+   "events": 0,
+   "symbol": "QUBT"
+  },
   "0001213900-26-063514": {
    "at": "2026-11-30T18:07:13+00:00",
    "events": 10,
@@ -28587,6 +29823,26 @@
    "events": 0,
    "symbol": "SNDK"
   },
+  "0001317861-26-000022": {
+   "at": "2026-11-30T18:07:32+00:00",
+   "events": 0,
+   "symbol": "SB"
+  },
+  "0001317861-26-000023": {
+   "at": "2026-11-30T18:07:29+00:00",
+   "events": 2,
+   "symbol": "EDRY"
+  },
+  "0001317861-26-000027": {
+   "at": "2026-11-30T18:07:19+00:00",
+   "events": 0,
+   "symbol": "SB"
+  },
+  "0001317861-26-000028": {
+   "at": "2026-11-30T18:07:18+00:00",
+   "events": 1,
+   "symbol": "SB"
+  },
   "0001317861-26-000030": {
    "at": "2026-11-30T18:07:15+00:00",
    "events": 0,
@@ -28686,6 +29942,11 @@
    "at": "2026-11-30T18:01:41+00:00",
    "events": 0,
    "symbol": "SLS"
+  },
+  "0001401257-26-000042": {
+   "at": "2026-11-30T18:07:35+00:00",
+   "events": 0,
+   "symbol": "FET"
   },
   "0001401257-26-000049": {
    "at": "2026-11-30T18:06:03+00:00",
@@ -28892,6 +30153,11 @@
    "events": 0,
    "symbol": "CVE"
   },
+  "0001493152-26-022961": {
+   "at": "2026-11-30T18:07:42+00:00",
+   "events": 0,
+   "symbol": "NESR"
+  },
   "0001493152-26-033365": {
    "at": "2026-11-30T18:06:26+00:00",
    "events": 2,
@@ -29072,6 +30338,11 @@
    "events": 11,
    "symbol": "PSX"
   },
+  "0001563411-26-000174": {
+   "at": "2026-11-30T18:07:27+00:00",
+   "events": 0,
+   "symbol": "CSTM"
+  },
   "0001563411-26-000190": {
    "at": "2026-11-30T18:06:15+00:00",
    "events": 0,
@@ -29097,6 +30368,11 @@
    "events": 0,
    "symbol": "DELL"
   },
+  "0001575872-26-000359": {
+   "at": "2026-11-30T18:07:23+00:00",
+   "events": 0,
+   "symbol": "DXYZ"
+  },
   "0001575872-26-000624": {
    "at": "2026-11-30T18:04:40+00:00",
    "events": 0,
@@ -29111,6 +30387,16 @@
    "at": "2026-11-30T18:01:27+00:00",
    "events": 0,
    "symbol": "DXYZ"
+  },
+  "0001596993-26-000022": {
+   "at": "2026-11-30T18:07:31+00:00",
+   "events": 0,
+   "symbol": "LPG"
+  },
+  "0001596993-26-000025": {
+   "at": "2026-11-30T18:07:21+00:00",
+   "events": 7,
+   "symbol": "LPG"
   },
   "0001596993-26-000028": {
    "at": "2026-11-30T18:06:52+00:00",
@@ -29156,6 +30442,11 @@
    "at": "2026-11-30T18:02:30+00:00",
    "events": 0,
    "symbol": "LPG"
+  },
+  "0001628280-26-038109": {
+   "at": "2026-11-30T18:07:22+00:00",
+   "events": 0,
+   "symbol": "MED"
   },
   "0001628280-26-039293": {
    "at": "2026-11-30T18:07:14+00:00",
@@ -29732,6 +31023,11 @@
    "events": 5,
    "symbol": "ETON"
   },
+  "0001816431-26-000037": {
+   "at": "2026-11-30T18:07:37+00:00",
+   "events": 0,
+   "symbol": "QSI"
+  },
   "0001816431-26-000046": {
    "at": "2026-11-30T18:06:49+00:00",
    "events": 0,
@@ -29981,6 +31277,16 @@
    "at": "2026-11-30T18:01:35+00:00",
    "events": 4,
    "symbol": "HONA"
+  },
+  "0002097163-26-000011": {
+   "at": "2026-11-30T18:07:41+00:00",
+   "events": 0,
+   "symbol": "XNDU"
+  },
+  "0002097163-26-000012": {
+   "at": "2026-11-30T18:07:40+00:00",
+   "events": 0,
+   "symbol": "XNDU"
   },
   "0002097163-26-000020": {
    "at": "2026-11-30T18:05:46+00:00",
