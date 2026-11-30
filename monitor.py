@@ -12,6 +12,7 @@ Config: watchlist.json   State: state.json   Report: reports/latest.md
 """
 import argparse, json, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
+import indicators
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -44,7 +45,7 @@ def get(url, as_json=True):
 
 def load_json(path, default):
     try:
-        return json.loads(path.read_text())
+        return json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return default
 
@@ -81,6 +82,11 @@ def vs_insider(ticker, paid):
     if ratio > 3 or ratio < 1 / 3:  # a reverse split (LAB 1:35) or ADS-vs-ordinary share class (WRD), not a real move
         return f" — now ${now:,.2f} (⚠ not comparable to insider ${paid:,.2f}: likely split or share-class difference)"
     return f" — now ${now:,.2f} ({(ratio - 1) * 100:+.1f}% vs insider)"
+
+
+def tech(ticker):
+    tag = indicators.short_tag(indicators.indicators_for(ticker))
+    return f" — {tag}" if tag else ""
 
 
 # ---------------- SEC Form 4 ----------------
@@ -381,7 +387,7 @@ def main():
             new_count += is_new
             lines.append(f"  - {'🆕 ' if is_new else ''}{r['date']} {r['owner']} ({r['role'] or 'insider'}) "
                          f"{CODES.get(r['code'], r['code'])} {r['shares']:,.0f} sh @ ${r['price']:,.2f} "
-                         f"— {'; '.join(flags)}{vs_insider(r['ticker'], r['price']) if r['code'] == 'P' else ''} — filed {r['filed']} [filing]({r['link']})")
+                         f"— {'; '.join(flags)}{vs_insider(r['ticker'], r['price']) if r['code'] == 'P' else ''}{tech(r['ticker']) if r['code'] == 'P' else ''} — filed {r['filed']} [filing]({r['link']})")
 
     min_usd = cfg.get("market_min_buy_usd", 250_000)
     lines += ["", f"## Market-wide insider buys ≥ ${min_usd:,.0f} (all new Form 4s since last run)"]
@@ -395,7 +401,7 @@ def main():
         star = "⭐ HELD/WATCHED " if h["ticker"] in tickers else ""
         lines.append(f"- {'🆕 ' if is_new else ''}{star}**{h['ticker']}** {h['owner']} ({h['role'] or 'insider'}) "
                      f"bought {h['shares']:,.0f} sh, ${h['total']:,.0f} on {', '.join(h['dates'])}"
-                     f"{' (10b5-1 plan)' if h['planned'] else ''}{vs_insider(h['ticker'], h['total'] / h['shares'] if h['shares'] else 0)} [filing]({h['link']})")
+                     f"{' (10b5-1 plan)' if h['planned'] else ''}{vs_insider(h['ticker'], h['total'] / h['shares'] if h['shares'] else 0)}{tech(h['ticker'])} [filing]({h['link']})")
     if not mhits:
         lines.append("- none")
 
@@ -483,12 +489,22 @@ def main():
                          f"{r['app']} — approved {r['type']}")
     lines.append("- (only tickers with approvals are listed)")
 
+    lines += ["", "## RSI(14) / MACD(12,26,9) — daily closes"]
+    rows, missing = indicators.table(tickers)
+    lines += rows
+    if missing:
+        lines.append(f"\nNo price history for: {', '.join(missing)}")
+
+    lines += ["", "## Jonathan's MarketPilot indicators — daily bars (bot number in brackets)"]
+    rows, _ = indicators.marketpilot_table(tickers)
+    lines += rows
+
     lines += ["", f"**New since last run: {new_count}**"]
     report = "\n".join(lines)
     (ROOT / "reports").mkdir(exist_ok=True)
-    (ROOT / "reports" / "latest.md").write_text(report + "\n")
+    (ROOT / "reports" / "latest.md").write_text(report + "\n", encoding="utf-8")
     state["seen"] = sorted(seen)
-    (ROOT / "state.json").write_text(json.dumps(state, indent=1))
+    (ROOT / "state.json").write_text(json.dumps(state, indent=1), encoding="utf-8")
     print(report)
 
 
