@@ -506,8 +506,14 @@ def main():
     lines += ["", "## Catalyst calendar (future dates found in SEC filing text; a date is not proof of a move)"]
     cal = catalysts.calendar(cdb, now_utc, horizon_days=30, symbols=set(tickers))
     new_ids = {e["id"] for e in res["new"]}
-    shown = 0
+    shown, shown_quotes = 0, set()
     for e in cal:
+        # S-1, S-1/A, FWP and 424B repeat the same sentence: show it once (the stored events keep every filing)
+        qkey = (e["symbol"], re.sub(r"[\W\d]+", "", e["quote"].lower())[:160], e["window_start"])
+        if qkey in shown_quotes:
+            seen.add(f"cat:{e['id']}")
+            continue
+        shown_quotes.add(qkey)
         w = e["watch"]
         if w["bucket"] == "passed":
             continue
