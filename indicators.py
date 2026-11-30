@@ -296,7 +296,13 @@ def marketpilot(bars):
 
 
 # ---------------- price history ----------------
+DEAD_HOSTS = set()  # hosts that refused a connection this run (e.g. blocked by a proxy): skip, don't retry per ticker
+
+
 def _get_json(url, headers):
+    host = urllib.parse.urlparse(url).netloc
+    if host in DEAD_HOSTS:
+        return None
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers=headers)
@@ -306,6 +312,11 @@ def _get_json(url, headers):
             if e.code in (400, 401, 403, 404, 422):
                 return None
             time.sleep(2 ** attempt)
+        except (urllib.error.URLError, ConnectionError) as e:
+            # Connection refused / tunnel blocked: the host is unreachable from here, so retrying 3x for each of
+            # ~90 tickers cost ~10 minutes per run (2026-11-30). Mark it dead for this run.
+            DEAD_HOSTS.add(host)
+            return None
         except Exception:
             time.sleep(2 ** attempt)
     return None

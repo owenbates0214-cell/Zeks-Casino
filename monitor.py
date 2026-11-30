@@ -12,8 +12,9 @@ Config: watchlist.json   State: state.json   Report: reports/latest.md
 """
 import argparse, json, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
+import catalysts
 import indicators
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -54,6 +55,9 @@ def load_json(path, default):
 PRICES = {}
 
 
+CHANGES = {}
+
+
 def price(ticker):
     """Latest price from Google Finance, or None."""
     if ticker in PRICES:
@@ -70,6 +74,7 @@ def price(ticker):
                       % (re.escape(ticker), ex), html)
         if m:
             PRICES[ticker] = float(m.group(1))
+            CHANGES[ticker] = float(m.group(3))  # today's % change vs previous close (Google's own figure)
             break
     return PRICES[ticker]
 
@@ -129,8 +134,35 @@ def parse_form4(xml_bytes):
     return owners, txs
 
 
+SUBS = {}
+RECENT_INSIDER = {}
+
+
+def submissions(cik):
+    if cik not in SUBS:
+        SUBS[cik] = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
+    return SUBS[cik]
+
+
+def filing_index(cik, limit=40):
+    """Recent filings (form, accession, SEC acceptance time, 8-K items, document URL), newest first."""
+    subs = submissions(cik)
+    if not subs:
+        return []
+    r = subs["filings"]["recent"]
+    out = []
+    for i, form in enumerate(r["form"][:limit]):
+        acc = r["accessionNumber"][i]
+        doc = r["primaryDocument"][i]
+        out.append({"form": form, "accession": acc, "filed": r["filingDate"][i],
+                    "accepted": (r.get("acceptanceDateTime") or [None] * (i + 1))[i],
+                    "items": (r.get("items") or [""] * (i + 1))[i] or "",
+                    "url": f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}"})
+    return out
+
+
 def insider_activity(ticker, cik, since):
-    subs = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
+    subs = submissions(cik)
     if not subs:
         return []
     SIC[ticker] = subs.get("sic", "")
@@ -361,6 +393,7 @@ def main():
             lines.append(f"- **{t}**: not found in SEC ticker list"); continue
         cik, name = tmap[t]
         alerts = score_insiders(insider_activity(t, cik, since), cfg)
+        RECENT_INSIDER[t] = alerts
         if not alerts:
             lines.append(f"- **{t}** ({name}): no open-market buys or large sells"); continue
         lines.append(f"- **{t}** ({name}):")
@@ -450,6 +483,104 @@ def main():
                 if args.new_only and not is_new: continue
                 new_count += is_new
                 lines.append(f"- {'🆕 ' if is_new else ''}📰 {n['title']} ({n['date']}) [link]({n['link']})")
+
+    # ---- Catalyst calendar: future dates read from SEC filing text (catalysts.py; handoff sections 4-5) ----
+    now_utc = datetime.now(timezone.utc)
+    cat_path = ROOT / "catalysts.json"
+    cdb = catalysts.load(cat_path)
+    recent_cut = (date.today() - timedelta(days=cfg.get("catalyst_filing_days", 200))).isoformat()
+    findex = {t: [f for f in filing_index(tmap[t][0]) if f["filed"] >= recent_cut] for t in tickers if t in tmap}
+    res = catalysts.refresh(cdb, lambda u: get(u, as_json=False), findex, {t: tmap[t][0] for t in findex},
+                            max_docs=cfg.get("catalyst_docs_per_run", 40))
+    catalysts.store(cat_path, cdb)
+    lines += ["", "## Catalyst calendar (future dates found in SEC filing text; a date is not proof of a move)"]
+    cal = catalysts.calendar(cdb, now_utc, horizon_days=30, symbols=set(tickers))
+    new_ids = {e["id"] for e in res["new"]}
+    shown = 0
+    for e in cal:
+        w = e["watch"]
+        if w["bucket"] == "passed":
+            continue
+        # "inferred" = a future date next to an event word with no commitment in the wording (e.g. a currency hedge
+        # "with maturity in November"): kept in catalysts.json, shown only for listing / split / FDA events
+        if e["certainty"] == "inferred" and e["category"] not in ("listing_compliance", "reverse_split", "regulatory_fda"):
+            continue
+        soon = w["bucket"] in ("event window open", "1 day", "3 days", "7 days", "14 days")
+        key = f"cat:{e['id']}"
+        is_new = key not in seen and e["id"] in new_ids
+        seen.add(key)
+        if args.new_only and not is_new:
+            continue
+        if not (soon or is_new) or shown >= 40:
+            continue
+        shown += 1
+        new_count += is_new
+        when = e["window_start"] if e["window_start"] == e["window_end"] else f"{e['window_start']}..{e['window_end']}"
+        lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{e['symbol']}** [{w['bucket']}] {when} "
+                     f"{e['category']} ({e['certainty']}, {e['precision']}) — \"{e['quote'][:220]}\" "
+                     f"— {e['form']} accepted {str(e.get('accepted_at'))[:16]} [filing]({e['url']})")
+    if not shown and not args.new_only:
+        lines.append("- none in the next 14 days")
+    lines.append(f"- (read {res['parsed']} filings this run, {res['pending']} waiting; "
+                 f"{len(cdb['events'])} dated events stored)")
+
+    # ---- Sudden-move investigation (handoff section 16): checks, not conclusions; unknown is a valid answer ----
+    thr = cfg.get("move_alert_pct", 15)
+    for t in tickers:
+        price(t)
+    movers = [t for t in tickers if abs(CHANGES.get(t, 0)) >= thr]
+    lines += ["", f"## Sudden moves ≥ {thr}% today (automatic investigation)"]
+    for t in sorted(movers, key=lambda x: -abs(CHANGES[x])):
+        chg = CHANGES[t]
+        key = f"move:{t}:{date.today()}:{'up' if chg > 0 else 'down'}"
+        is_new = key not in seen
+        seen.add(key)
+        if args.new_only and not is_new:
+            continue
+        new_count += is_new
+        lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{t}** {chg:+.1f}% today, now ${price(t):,.4g}")
+        fl = filing_index(tmap[t][0]) if t in tmap else []
+        explanations = []
+        fresh = [f for f in fl if (f["filed"] or "") >= (date.today() - timedelta(days=3)).isoformat()]
+        for f in fresh[:5]:
+            lines.append(f"  - filing {f['form']} {('items ' + f['items']) if f['items'] else ''} accepted "
+                         f"{str(f['accepted'])[:16]} [link]({f['url']})")
+        if fresh:
+            explanations.append("new SEC filing in the last 3 days (read it: it may be the cause)")
+        near = [e for e in catalysts.calendar(cdb, now_utc, horizon_days=3, symbols={t}, include_passed_days=3)]
+        for e in near[:3]:
+            lines.append(f"  - catalyst window {e['window_start']}..{e['window_end']} ({e['certainty']}): "
+                         f"\"{e['quote'][:160]}\" [filing]({e['url']})")
+        if near:
+            explanations.append("a filing-stated milestone falls within 3 days (timing match only, causation unproven)")
+        buys = [r for r, _ in RECENT_INSIDER.get(t, []) if r["code"] == "P"]
+        if buys:
+            lines.append(f"  - insider open-market buys in lookback: {len(buys)}, ${sum(r['value'] for r in buys):,.0f}, "
+                         f"latest {max(r['date'] for r in buys)}")
+            explanations.append("recent insider buying (public; does not prove advance knowledge)")
+        heads = [n for n in gov_news(f'"{t}" stock')
+                 if not re.search(r"interactive stock chart|\b(call|put) stock\b|\d{6}[CP]\d{8}", n["title"], re.I)][:3]  # Google News RSS, last day (headline only: a lead, not a verified cause)
+        for n in heads:
+            lines.append(f"  - news: {n['title'][:150]} ({n['date']}) [link]({n['link']})")
+        if heads:
+            explanations.append("news headlines in the last day (unverified; read before trusting)")
+        risk = []
+        for f in fl:
+            if (f["filed"] or "") < (date.today() - timedelta(days=90)).isoformat():
+                continue
+            items = set(x.strip() for x in f["items"].split(","))
+            if f["form"].startswith("8-K") and "3.01" in items: risk.append("delisting notice (8-K 3.01)")
+            if f["form"].startswith("8-K") and {"5.03", "3.03"} <= items: risk.append("reverse-split charter change")
+            if f["form"] in ("S-1", "S-3", "S-1/A", "S-3/A") or f["form"].startswith("424B"): risk.append("share offering / dilution")
+            if f["form"] in ("NT 10-K", "NT 10-Q"): risk.append("late filing")
+            if f["form"].startswith("8-K") and "1.03" in items: risk.append("bankruptcy")
+        if risk:
+            lines.append(f"  - risk flags (90 days): {', '.join(sorted(set(risk)))}")
+        lines.append("  - likely explanations, ranked: " + ("; ".join(explanations) if explanations else
+                     "**cause unknown** from filings, catalysts and insider data") +
+                     ". Not checked automatically: volume vs baseline (no volume feed), short interest, sector/BTC move.")
+    if not movers and not args.new_only:
+        lines.append("- none")
 
     lines += ["", "## FDA 510(k) clearances"]
     overrides = cfg.get("fda_applicants", {})

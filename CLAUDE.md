@@ -41,3 +41,11 @@ npm run build      # type-check + production build; run before pushing
 - The bot's paper vs live mode must be reported in `/status` → `mode`; the dashboard
   shows it as a badge so nobody mistakes live money for paper.
 - Timestamps are ISO-8601 UTC; snapshot `ts` is floored to the minute.
+
+## Market intelligence (monitor)
+
+Requirements for the market intelligence system (SEC filings, catalyst calendar, insiders, options, political and
+government data, alerts) are in **[docs/MARKET_INTELLIGENCE_UPGRADE.md](docs/MARKET_INTELLIGENCE_UPGRADE.md)**. Read
+it before changing `monitor.py`, `catalysts.py`, `indicators.py` or `research.py`. Progress and verified research are
+in `docs/INTELLIGENCE_STATUS.md`. Research only: nothing here places trades; live trading stays disabled unless the
+owner explicitly authorizes it.
