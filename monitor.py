@@ -618,7 +618,7 @@ def main():
         first = nm.split()[0].lower()
         for n in [n for n in gov_news(q) if first in n["title"].lower()
                   and not re.search(r"shareholder (investigation|alert)|class action|investors who (lost|suffered)|"
-                                    r"securities fraud|securities law|law firm|law group|lawsuit|\bsued\b|class action|your rights|deadline alert|reminds investors|\burges\b|investigation", n["title"], re.I)][:3]:
+                                    r"securities fraud|securities law|law firm|law group|lawsuit|\bsued\b|class action|your rights|deadline alert|reminds investors|investor counsel|encourages|\burges\b|investigation", n["title"], re.I)][:3]:
             key = "pr:" + n["title"][:120]
             if key in run_keys:
                 continue
