@@ -103,6 +103,8 @@ ESTIMATED = re.compile(r"\b(expect\w*|anticipat\w*|target\w*|plan(s|ned|ning)?|i
 FUTURE = re.compile(r"\b(will|shall|expect\w*|anticipat\w*|target\w*|plan(s|ned|ning)?|intend\w*|estimat\w*|"
                     r"scheduled|upcoming|future|projected|on or (about|before)|no later than|by|due|deadline|matur\w*)\b",
                     re.I)
+# Press-release datelines ("MIGDAL HAEMEK, Israel, December 1, 2026 – Tower ... announced") date the release, not an event
+DATELINE = re.compile(rf"^[A-Z][A-Za-z .,'-]{{2,60}},\s+{_MON}\s+\d{{1,2}},\s+20\d\d\s*[–—-]\s", re.I)
 SUPERSEDED = re.compile(r"\b(extended|postponed|deferred|amended|moved|rescheduled|delayed)\s+(to|until)\b", re.I)
 # Accounting-standard boilerplate and citation dates: future-dated, but never a company catalyst.
 BOILERPLATE = re.compile(r"\bASU\b|Accounting Standards Update|effective for (annual|interim|fiscal)|"
@@ -233,7 +235,7 @@ def extract(text: str, *, symbol: str, filed: str, accepted: str | None = None, 
     events, seen = [], set()
     sents = sentences(text)
     for i, (off, sent) in enumerate(sents):
-        if len(sent) < 30 or len(sent) > 1500 or BOILERPLATE.search(sent):
+        if len(sent) < 30 or len(sent) > 1500 or BOILERPLATE.search(sent) or DATELINE.search(sent):
             continue
         dates = find_dates(sent, filed_d)
         moved = SUPERSEDED.search(sent)

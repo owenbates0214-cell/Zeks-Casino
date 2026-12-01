@@ -651,6 +651,27 @@
    "window_end": "2026-06-30",
    "window_start": "2026-06-30"
   },
+  "063e243fb53686c34da28386": {
+   "accepted_at": "2026-12-01T11:01:09.000Z",
+   "accession": "0001178913-26-005440",
+   "category": "listing_compliance",
+   "certainty": "inferred",
+   "cik": 928876,
+   "company": null,
+   "context": "Investor Conferences . .",
+   "date_text": "January 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "063e243fb53686c34da28386",
+   "precision": "month",
+   "quote": "MIGDAL HAEMEK, Israel, December 1, 2026 \u2013 Tower Semiconductor (NASDAQ/TASE: TSEM), a leading foundry of high-value analog semiconductor solutions, today announced that company representatives will participate in several upcoming investor conferences in December 2026 and January 2027: . . \u00b7 The Barclays 24th Annual Global Technology Conference in San Fransico on Thursday, Dec 10, 2026 . . \u00b7 The Nomura@CES 2027 Conference in Las Vegas on Tuesday and Wednesday, January 5-6, 2027 . . \u00b7 The 29th Annual Needham Growth Conference in New York on Tuesday and Wednesday, January 12-13, 2027 . .",
+   "retrieved_at": "2026-12-01T12:20:26+00:00",
+   "section": null,
+   "symbol": "TSEM",
+   "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm",
+   "window_end": "2027-01-31",
+   "window_start": "2027-01-01"
+  },
   "0658c84a7d6c9a1f43c76a44": {
    "accepted_at": "2026-09-24T12:57:50.000Z",
    "accession": "0001104659-26-110231",
@@ -10458,6 +10479,27 @@
    "window_end": "2030-11-30",
    "window_start": "2030-11-01"
   },
+  "5b858510ed2de9d17aa0dfe1": {
+   "accepted_at": "2026-11-30T22:55:18.000Z",
+   "accession": "0001628280-26-076304",
+   "category": "contract",
+   "certainty": "inferred",
+   "cik": 1915657,
+   "company": null,
+   "context": "In connection with Mr.",
+   "date_text": "January 1, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "5b858510ed2de9d17aa0dfe1",
+   "precision": "day",
+   "quote": "Ashton's appointment to the Board, on January 1, 2027 and in accordance with the Corporation's non-management director compensation policy, he will receive the annual equity award grant of restricted stock units in an amount that is equal to $175,000, pro-rated on the grant date to reflect his service for the applicable year, and he will become eligible to receive a $125,000 annual cash retainer, which is payable on a quarterly basis to each director.",
+   "retrieved_at": "2026-12-01T12:20:26+00:00",
+   "section": null,
+   "symbol": "DINO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1915657/000162828026076304/dino-20261130.htm",
+   "window_end": "2027-01-01",
+   "window_start": "2027-01-01"
+  },
   "5b8c54a1938cc2b5c87a7fba": {
    "accepted_at": "2026-11-04T21:06:23.000Z",
    "accession": "0000820318-26-000023",
@@ -15666,6 +15708,27 @@
    "window_end": "2026-08-24",
    "window_start": "2026-08-24"
   },
+  "88e44cff397c3991b3604625": {
+   "accepted_at": "2026-12-01T11:01:09.000Z",
+   "accession": "0001178913-26-005440",
+   "category": "listing_compliance",
+   "certainty": "inferred",
+   "cik": 928876,
+   "company": null,
+   "context": "Investor Conferences . .",
+   "date_text": "December 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "88e44cff397c3991b3604625",
+   "precision": "month",
+   "quote": "MIGDAL HAEMEK, Israel, December 1, 2026 \u2013 Tower Semiconductor (NASDAQ/TASE: TSEM), a leading foundry of high-value analog semiconductor solutions, today announced that company representatives will participate in several upcoming investor conferences in December 2026 and January 2027: . . \u00b7 The Barclays 24th Annual Global Technology Conference in San Fransico on Thursday, Dec 10, 2026 . . \u00b7 The Nomura@CES 2027 Conference in Las Vegas on Tuesday and Wednesday, January 5-6, 2027 . . \u00b7 The 29th Annual Needham Growth Conference in New York on Tuesday and Wednesday, January 12-13, 2027 . .",
+   "retrieved_at": "2026-12-01T12:20:26+00:00",
+   "section": null,
+   "symbol": "TSEM",
+   "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-01"
+  },
   "88e6b8eb292d46e4bdb5474a": {
    "accepted_at": "2026-06-18T13:12:30.000Z",
    "accession": "0001317861-26-000033",
@@ -20705,6 +20768,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000162828026073407/xtia-20260930.htm",
    "window_end": "2029-02-11",
    "window_start": "2029-02-11"
+  },
+  "b0e362db4352bd00b8d414f3": {
+   "accepted_at": "2026-12-01T11:01:09.000Z",
+   "accession": "0001178913-26-005440",
+   "category": "listing_compliance",
+   "certainty": "inferred",
+   "cik": 928876,
+   "company": null,
+   "context": "Investor Conferences . .",
+   "date_text": "December 1, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "b0e362db4352bd00b8d414f3",
+   "precision": "day",
+   "quote": "MIGDAL HAEMEK, Israel, December 1, 2026 \u2013 Tower Semiconductor (NASDAQ/TASE: TSEM), a leading foundry of high-value analog semiconductor solutions, today announced that company representatives will participate in several upcoming investor conferences in December 2026 and January 2027: . . \u00b7 The Barclays 24th Annual Global Technology Conference in San Fransico on Thursday, Dec 10, 2026 . . \u00b7 The Nomura@CES 2027 Conference in Las Vegas on Tuesday and Wednesday, January 5-6, 2027 . . \u00b7 The 29th Annual Needham Growth Conference in New York on Tuesday and Wednesday, January 12-13, 2027 . .",
+   "retrieved_at": "2026-12-01T12:20:26+00:00",
+   "section": null,
+   "symbol": "TSEM",
+   "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm",
+   "window_end": "2026-12-01",
+   "window_start": "2026-12-01"
   },
   "b10250e4c3793d5985140534": {
    "accepted_at": "2026-10-09T11:00:38.000Z",
@@ -32107,6 +32191,11 @@
    "events": 0,
    "symbol": "TSEM"
   },
+  "0001178913-26-005440": {
+   "at": "2026-12-01T12:20:26+00:00",
+   "events": 3,
+   "symbol": "TSEM"
+  },
   "0001193125-26-222903": {
    "at": "2026-11-30T18:07:45+00:00",
    "events": 0,
@@ -34521,6 +34610,11 @@
    "at": "2026-11-30T18:21:02+00:00",
    "events": 0,
    "symbol": "ANT"
+  },
+  "0001628280-26-076304": {
+   "at": "2026-12-01T12:20:26+00:00",
+   "events": 1,
+   "symbol": "DINO"
   },
   "0001640384-26-000005": {
    "at": "2026-11-30T18:02:14+00:00",
