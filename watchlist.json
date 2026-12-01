@@ -284,6 +284,17 @@
       "form": "424B4",
       "accepted_at": "2026-11-19",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130357&type=424B4"
+    },
+    {
+      "symbol": "CAPR",
+      "category": "regulatory_fda",
+      "certainty": "confirmed",
+      "window_start": "2026-12-01",
+      "window_end": "2026-12-02",
+      "quote": "Conference call Dec 1, 2026 at 4:30 p.m. ET on Capricor's response to the FDA Complete Response Letter for deramiocel and next steps (press release Nov 30, GlobeNewswire). Reports say Capricor plans to challenge the rejection.",
+      "form": "press release",
+      "accepted_at": "2026-11-30",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412357/0/en/capricor-therapeutics-to-host-conference-call-to-provide-deramiocel-program-update.html"
     }
   ],
   "price_alerts": {
@@ -324,6 +335,11 @@
     "CTSO": {
       "below": 4.4,
       "note": "CTSO stop idea (7 insiders paid ~$5.18)"
+    },
+    "CAPR": {
+      "above": 2.5,
+      "below": 1.6,
+      "note": "CAPR after Dec 1 4:30pm ET call on FDA rejection response: >$2.50 market likes the plan, <$1.60 it doesn't"
     }
   },
   "chart_watch": [
