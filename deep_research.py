@@ -131,8 +131,8 @@ def price_stats(t):
 
 def close_on(t, day):
     """Daily close on (or just before) a date, from Yahoo's chart API (timestamps kept here)."""
-    d = indicators._get_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=6mo&interval=1d",
-                             {"User-Agent": "Mozilla/5.0"})
+    d = indicators._get_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=6mo&interval=1d"
+                             "&events=split", {"User-Agent": "Mozilla/5.0"})
     try:
         res = d["chart"]["result"][0]
         ts, cl = res["timestamp"], res["indicators"]["quote"][0]["close"]
@@ -142,6 +142,11 @@ def close_on(t, day):
     for x, c in zip(ts, cl):
         if c is not None and datetime.fromtimestamp(x, timezone.utc).date().isoformat() <= day:
             best = c
+    # Yahoo closes are adjusted for later splits; Form 4 prices are not. Undo splits that happened after `day`
+    # (LAB 1-for-35 on 2026-11-30 made a $0.64 buy look 30x off-market).
+    for sp in ((res.get("events") or {}).get("splits") or {}).values():
+        if best and datetime.fromtimestamp(sp["date"], timezone.utc).date().isoformat() > day:
+            best = best * sp["numerator"] / sp["denominator"]
     return best
 
 
