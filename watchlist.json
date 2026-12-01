@@ -285,5 +285,102 @@
       "accepted_at": "2026-11-19",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130357&type=424B4"
     }
+  ],
+  "price_alerts": {
+    "ANT": {
+      "below": 100,
+      "note": "ANT buy zone piece 1 ($95-100); piece 2 near $85-90"
+    },
+    "SPCX": {
+      "below": 125,
+      "note": "SpaceX buy zone after the Dec 8-9 lock-up ($120-125; then $105-110)"
+    },
+    "LAB": {
+      "above": 28,
+      "below": 19,
+      "note": "LAB plan: sell half above $28, reconsider below $19 (Casdin paid ~$21.35)"
+    },
+    "DINO": {
+      "below": 85,
+      "note": "DINO: CEO paid $110.80; under $85 = cheaper entry / check news"
+    },
+    "LPG": {
+      "below": 44,
+      "note": "LPG: CEO paid $48.07; under $44 = check news (stop idea ~$43)"
+    },
+    "BORR": {
+      "below": 4.2,
+      "note": "BORR add zone near founder's $4.18 buy"
+    },
+    "PWCM": {
+      "above": 0.55,
+      "below": 0.38,
+      "note": "PWCM: sell into strength; delisting risk"
+    },
+    "MSTR": {
+      "below": 72,
+      "note": "MSTR: bitcoin proxy; only interesting if BTC stabilizes"
+    },
+    "CTSO": {
+      "below": 4.4,
+      "note": "CTSO stop idea (7 insiders paid ~$5.18)"
+    }
+  },
+  "chart_watch": [
+    "ANT",
+    "ASC",
+    "ATRO",
+    "BE",
+    "BORR",
+    "BTSG",
+    "CAPR",
+    "CEF",
+    "CRDF",
+    "CRVO",
+    "CSTM",
+    "CTSO",
+    "DAR",
+    "DELL",
+    "DINO",
+    "ECO",
+    "ENLT",
+    "ET",
+    "EVC",
+    "FIVN",
+    "FORM",
+    "GLXY",
+    "GOOG",
+    "GOOGL",
+    "GTBIF",
+    "HAUZ",
+    "HONA",
+    "HPE",
+    "INSW",
+    "LAB",
+    "LPG",
+    "MSTR",
+    "MU",
+    "MYRG",
+    "NESR",
+    "NUVB",
+    "NVDA",
+    "PRME",
+    "PWCM",
+    "QSI",
+    "SANA",
+    "SB",
+    "SHEL",
+    "SIMO",
+    "SLS",
+    "SMR",
+    "SPCX",
+    "STX",
+    "SU",
+    "TEAM",
+    "TRX",
+    "TSEM",
+    "UPST",
+    "URG",
+    "WRD"
   ]
 }

@@ -601,6 +601,56 @@ def main():
     if not movers and not args.new_only:
         lines.append("- none")
 
+    # ---- Chart watch: live price levels (watchlist.json "price_alerts") + daily chart signals on chart_watch names ----
+    lines += ["", "## Chart watch (live Google Finance price; daily RSI / MACD / 20-day range)"]
+    ny_day = datetime.now(ZoneInfo("America/New_York")).date()
+    shown_cw = 0
+    for t, lv in cfg.get("price_alerts", {}).items():
+        p = price(t)
+        if p is None:
+            continue
+        for kind, level in (("below", lv.get("below")), ("above", lv.get("above"))):
+            if level is None or not ((kind == "below" and p <= level) or (kind == "above" and p >= level)):
+                continue
+            key = f"level:{t}:{kind}:{level}:{ny_day}"
+            is_new = key not in seen
+            seen.add(key)
+            if args.new_only and not is_new:
+                continue
+            new_count += is_new
+            shown_cw += 1
+            lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{t}** ${p:,.4g} is {kind} your ${level:,} level "
+                         f"({CHANGES.get(t, 0):+.1f}% today) — {lv.get('note', '')}")
+    for t in cfg.get("chart_watch", []):
+        tch = indicators.indicators_for(t)
+        mp = indicators.marketpilot_for(t)
+        p = price(t)
+        if not tch or not mp or p is None:
+            continue
+        sig = []
+        if tch.get("cross") and tch.get("cross_days_ago") == 0:
+            sig.append(f"MACD {tch['cross'].replace(' cross', '')} cross today")
+        r = tch.get("rsi")
+        if r is not None and r < 30:
+            sig.append(f"RSI {r:.0f} oversold")
+        elif r is not None and r > 70:
+            sig.append(f"RSI {r:.0f} overbought")
+        if mp.get("donchian_hi") and p > mp["donchian_hi"]:
+            sig.append(f"breaking above its 20-day high ${mp['donchian_hi']:,.4g}")
+        if mp.get("donchian_lo") and p < mp["donchian_lo"]:
+            sig.append(f"breaking below its 20-day low ${mp['donchian_lo']:,.4g}")
+        for s_ in sig:
+            key = f"chart:{t}:{s_.split(' ')[0]}:{s_.split(' ')[1]}:{ny_day}"
+            is_new = key not in seen
+            seen.add(key)
+            if args.new_only and not is_new:
+                continue
+            new_count += is_new
+            shown_cw += 1
+            lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{t}** ${p:,.4g} ({CHANGES.get(t, 0):+.1f}% today): {s_}")
+    if not shown_cw and not args.new_only:
+        lines.append("- nothing crossed")
+
     lines += ["", "## FDA 510(k) clearances"]
     overrides = cfg.get("fda_applicants", {})
     fda_tickers = [t for t in tickers if t in overrides or SIC.get(t) in HEALTH_SIC]
