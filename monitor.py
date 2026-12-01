@@ -577,7 +577,9 @@ def main():
             lines.append(f"  - insider open-market buys in lookback: {len(buys)}, ${sum(r['value'] for r in buys):,.0f}, "
                          f"latest {max(r['date'] for r in buys)}")
             explanations.append("recent insider buying (public; does not prove advance knowledge)")
-        heads = [n for n in gov_news(f'"{t}" stock')
+        # search by company name + ticker: a bare ticker matches unrelated outlets (SANA = Syrian news agency)
+        cname = " ".join(re.sub(SUFFIXES, "", tmap[t][1], flags=re.I).strip(" ,.").split()[:2]) if t in tmap else t
+        heads = [n for n in gov_news(f'"{cname}" {t}')
                  if not re.search(r"interactive stock chart|\b(call|put) stock\b|\d{6}[CP]\d{8}", n["title"], re.I)][:3]  # Google News RSS, last day (headline only: a lead, not a verified cause)
         for n in heads:
             lines.append(f"  - news: {n['title'][:150]} ({n['date']}) [link]({n['link']})")

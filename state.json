@@ -163,6 +163,7 @@
   "chart:BE:breaking:above:2026-12-01",
   "chart:CAPR:RSI:27:2026-12-01",
   "chart:CAPR:RSI:28:2026-12-01",
+  "chart:EVC:MACD:bullish:2026-12-01",
   "chart:PRME:MACD:bullish:2026-12-01",
   "chart:SHEL:MACD:bullish:2026-12-01",
   "chart:SMR:MACD:bullish:2026-12-01",
@@ -474,6 +475,7 @@
   "mkt:000121390026124971",
   "mkt:000128661326000102",
   "mkt:000139225926000009",
+  "mkt:000149315226054803",
   "mkt:000151028126000487",
   "mkt:000151028126000488",
   "mkt:000162828026076150",
@@ -495,6 +497,7 @@
   "move:PWCM:2026-11-30:up",
   "move:PWCM:2026-12-01:down",
   "move:PWCM:2026-12-01:up",
+  "move:SANA:2026-12-01:up",
   "news:Analyst Price Targets Favor Rigetti Computing (NASDAQ: RGTI) Over IonQ (NYSE: IONQ) Despite Massive Commercial Revenue G",
   "news:Anthropic Plans Post Quantum Encryption Security Announcement - Demokratis.co.id",
   "news:Anthropic Preparing Announcement About Its Encryption Discovery - Futurism",
@@ -533,6 +536,7 @@
   "news:IonQ's Federal Push Meets Its Toughest Audience: The Customer - ad-hoc-news.de",
   "news:Melania Trump unveils 'America in Bloom' White House Christmas decorations - Reuters",
   "news:NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing - The Quantum Insider",
+  "news:NVIDIA GTC DC: 5 Robotics Partners, 2028 Quantum Goal - shattered.io",
   "news:NiobiumX Mining Prepares To Fly an Airborne Survey at Shipshaw After Closing $3.25 Million in Flow-Through Financing, Am",
   "news:Nvidia expands platforms across energy, robotics, healthcare, and quantum - StreetInsider",
   "news:Nvidia says its inference chips speed quantum error correction nearly 14-fold - Superpower Daily",
@@ -540,6 +544,7 @@
   "news:Nvidia-Backed Riverlane Got More From Its Bank Than Its Customers - Business Model Analyst",
   "news:QTREX Chooses Not to Grant a Leading Quantum Computing Company Preferential Rights to Acquire QTREX - Yahoo Finance Sing",
   "news:Quandela Announces $140 Million Funding Round - The Quantum Insider",
+  "news:Quandela Raises \u20ac130M to Accelerate Its Roadmap to Fault-Tolerant Quantum Computing - HPCwire",
   "news:Quandela Raises \u20ac130m For Fault-tolerant Quantum Computer Core - Quantum Zeitgeist",
   "news:Quandela raises \u20ac130 million to build a fault-tolerant photonic quantum computer by 2029 - MLQ.ai",
   "news:Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference - The Malaysian Reserve",
@@ -587,6 +592,6 @@
   "pr:Verse Shows AI Factories Can Answer the Grid Using NVIDIA DSX - GlobeNewswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-01T11:18:45-05:00",
- "13d_last": "2026-12-01T09:26:18-05:00"
+ "market_last": "2026-12-01T12:18:45-05:00",
+ "13d_last": "2026-12-01T11:26:43-05:00"
 }
