@@ -601,6 +601,35 @@ def main():
     if not movers and not args.new_only:
         lines.append("- none")
 
+    # ---- Company press releases (wire services post before the SEC filing; Capricor's Dec 1 call was a press
+    # release only). Google News restricted to the three main wires, last day, company names of watched names. ----
+    lines += ["", "## Company press releases (GlobeNewswire / Business Wire / PR Newswire, last day)"]
+    shown_pr = 0
+    for t in cfg.get("chart_watch", []):
+        if t not in tmap:
+            continue
+        nm = cfg.get("pr_names", {}).get(t) or " ".join(re.sub(SUFFIXES, "", tmap[t][1], flags=re.I).strip(" ,.").split()[:3])
+        if not nm:
+            continue  # pr_names "" = skip (generic names such as Strategy/MSTR match unrelated headlines)
+        q = f'"{nm}" (site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com)'
+        first = nm.split()[0].lower()
+        for n in [n for n in gov_news(q) if first in n["title"].lower()
+                  and not re.search(r"shareholder (investigation|alert)|class action|investors who (lost|suffered)|"
+                                    r"securities fraud|law firm|lawsuit|deadline alert|reminds investors|\\burges\\b|investigation", n["title"], re.I)][:3]:
+            key = "pr:" + n["title"][:120]
+            if key in run_keys:
+                continue
+            run_keys.add(key)
+            is_new = key not in seen
+            seen.add(key)
+            if args.new_only and not is_new:
+                continue
+            new_count += is_new
+            shown_pr += 1
+            lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{t}** {n['title'][:170]} ({n['date']}) [link]({n['link']})")
+    if not shown_pr and not args.new_only:
+        lines.append("- none")
+
     # ---- Chart watch: live price levels (watchlist.json "price_alerts") + daily chart signals on chart_watch names ----
     lines += ["", "## Chart watch (live Google Finance price; daily RSI / MACD / 20-day range)"]
     ny_day = datetime.now(ZoneInfo("America/New_York")).date()

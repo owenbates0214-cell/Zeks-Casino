@@ -398,5 +398,10 @@
     "UPST",
     "URG",
     "WRD"
-  ]
+  ],
+  "pr_names": {
+    "MSTR": "",
+    "GOOG": "",
+    "GOOGL": "Alphabet"
+  }
 }
