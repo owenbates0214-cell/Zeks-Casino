@@ -16,6 +16,7 @@ import catalysts
 import indicators
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 UA = "ZeksCasino-watchlist-monitor admin@example.com"  # SEC requires a UA with contact info
@@ -548,7 +549,9 @@ def main():
     lines += ["", f"## Sudden moves ≥ {thr}% today (automatic investigation)"]
     for t in sorted(movers, key=lambda x: -abs(CHANGES[x])):
         chg = CHANGES[t]
-        key = f"move:{t}:{date.today()}:{'up' if chg > 0 else 'down'}"
+        # key by the New York trading day: after 7 PM ET the UTC date rolls over and the same session's move re-alerted
+        ny_day = datetime.now(ZoneInfo("America/New_York")).date()
+        key = f"move:{t}:{ny_day}:{'up' if chg > 0 else 'down'}"
         is_new = key not in seen
         seen.add(key)
         if args.new_only and not is_new:
