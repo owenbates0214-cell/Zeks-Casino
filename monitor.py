@@ -610,7 +610,8 @@ def main():
     for t in cfg.get("chart_watch", []):
         if t not in tmap:
             continue
-        nm = cfg.get("pr_names", {}).get(t) or " ".join(re.sub(SUFFIXES, "", tmap[t][1], flags=re.I).strip(" ,.").split()[:3])
+        pn = cfg.get("pr_names", {})
+        nm = pn[t] if t in pn else " ".join(re.sub(SUFFIXES, "", tmap[t][1], flags=re.I).strip(" ,.").split()[:3])
         if not nm:
             continue  # pr_names "" = skip (generic names such as Strategy/MSTR match unrelated headlines)
         q = f'"{nm}" (site:globenewswire.com OR site:businesswire.com OR site:prnewswire.com)'
