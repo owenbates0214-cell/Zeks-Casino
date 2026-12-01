@@ -163,6 +163,8 @@
   "chart:BE:breaking:above:2026-12-01",
   "chart:CAPR:RSI:27:2026-12-01",
   "chart:CAPR:RSI:28:2026-12-01",
+  "chart:CTSO:MACD:bullish:2026-12-01",
+  "chart:DAR:MACD:bullish:2026-12-01",
   "chart:EVC:MACD:bullish:2026-12-01",
   "chart:MYRG:breaking:above:2026-12-01",
   "chart:PRME:MACD:bullish:2026-12-01",
@@ -473,6 +475,7 @@
   "mkt:000119312526482201",
   "mkt:000119312526482256",
   "mkt:000119312526482447",
+  "mkt:000119312526483498",
   "mkt:000121390026124971",
   "mkt:000128661326000102",
   "mkt:000139225926000009",
@@ -531,6 +534,7 @@
   "news:Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say - WHBL News",
   "news:French quantum computing scaleup Quandela raises \u20ac130M - Tech.eu",
   "news:India Lags on Quantum-Safe Encryption as Q Day Draws Closer - Industry Odisha",
+  "news:Infleqtion plans to install the first neutral-atom quantum computer at Nvidia\u2019s research center - Crypto Briefing",
   "news:Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quant",
   "news:IonQ (NYSE: IONQ) Posts 336% Revenue Surge Yet Shares Have Nearly Halved - Here Is Why Investors Remain Divided - Foreig",
   "news:IonQ (NYSE: IONQ) Stock Trades Near A Five-Year Valuation Low As Sold-Out 2027 Quantum Capacity Signals Demand - Foreign",
@@ -599,6 +603,6 @@
   "pr:Verse Shows AI Factories Can Answer the Grid Using NVIDIA DSX - GlobeNewswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-01T13:18:15-05:00",
+ "market_last": "2026-12-01T14:17:56-05:00",
  "13d_last": "2026-12-01T11:26:43-05:00"
 }
