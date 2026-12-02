@@ -13,6 +13,7 @@ Config: watchlist.json   State: state.json   Report: reports/latest.md
 import argparse, json, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 import catalysts
+import policy_radar
 import indicators
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -497,6 +498,55 @@ def main():
                 if args.new_only and not is_new: continue
                 new_count += is_new
                 lines.append(f"- {'🆕 ' if is_new else ''}📰 {n['title']} ({n['date']}) [link]({n['link']})")
+
+    # ---- Policy radar: government actions and Congress trades mapped to exposed stocks (policy_radar.py) ----
+    lines += ["", "## Policy radar (Federal Register, White House, Congress trades, contract size vs market value)"]
+    held = set(tickers)
+
+    def theme_txt(themes):
+        if not themes:
+            return ""
+        parts = []
+        for name, tks in themes[:3]:
+            parts.append(f"{name}: " + ", ".join(f"**{x}**" if x in held else x for x in tks[:8]))
+        return " — exposed: " + "; ".join(parts)
+
+    pol_items = []
+    try:
+        for d in policy_radar.white_house(days=cfg.get("policy_days", 4)):
+            pol_items.append((d["key"], f"🏛️ White House ({d['date']}): {d['title']}{theme_txt(d['themes'])} [link]({d['link']})"))
+        for d in policy_radar.federal_register(days=cfg.get("policy_days", 4)):
+            pol_items.append((d["key"], f"📜 Federal Register {d['kind']} ({d['date']}, {d['agency']}): {d['title']}"
+                                         f"{theme_txt(d['themes'])} [link]({d['link']})"))
+        trades = policy_radar.house_trades(ROOT / "policy_cache.json", days=cfg.get("congress_days", 21))
+        for t in policy_radar.congress_signals(trades, held):
+            star = "⭐ " if t["ticker"] in held else ""
+            pol_items.append((f"pol:ptr:{t['doc']}:{t['ticker']}:{t['asset']}:{t['date']}",
+                              f"🗳️ {star}{t['member']} ({t['district']}) BOUGHT **{t['ticker']}** "
+                              f"{'options' if t['asset'] == 'OP' else 'stock'} {t['amount']} on {t['date']} "
+                              f"(filed {t['filed']}; {', '.join(t['why'])}) [report]({t['link']})"))
+        for a in policy_radar.big_awards(tmap, price, days=cfg.get("award_days", 7),
+                                         min_ratio=cfg.get("award_min_ratio", 0.03)):
+            star = "⭐ " if a["ticker"] in held else ""
+            pol_items.append((a["key"], f"💵 {star}**{a['ticker']}** won ${a['amount'] / 1e6:,.1f}M in federal obligations "
+                                        f"({a['n']} actions, top: {a['agency']}, {a['date']}) = **{a['ratio']:.1%} of its "
+                                        f"${a['mcap'] / 1e6:,.0f}M market value** — {a['desc']} [award]({a['link']})"))
+    except Exception as e:
+        lines.append(f"- policy radar error: {e}")
+    shown = 0
+    for key, line in pol_items:
+        if key in run_keys:
+            continue
+        run_keys.add(key)
+        is_new = key not in seen
+        seen.add(key)
+        if args.new_only and not is_new:
+            continue
+        new_count += is_new
+        shown += 1
+        lines.append(f"- {'🆕 ' if is_new else ''}{line}")
+    if not shown:
+        lines.append("- nothing new")
 
     # ---- Catalyst calendar: future dates read from SEC filing text (catalysts.py; handoff sections 4-5) ----
     now_utc = datetime.now(timezone.utc)

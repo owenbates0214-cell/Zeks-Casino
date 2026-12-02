@@ -82,3 +82,21 @@ press release that morning. Class: CORROBORATED SECONDARY (that the move happene
 2. Add news headlines to the move investigation (Google News RSS for the ticker, last 24 hours).
 3. Earnings and macro calendar entries alongside filing-derived dates.
 4. Score and rank: separate evidence quality, direction and risk; never let upside override weak evidence.
+
+## Policy radar (added 2026-12-02)
+
+`policy_radar.py`, run inside every `monitor.py` pass, looks for government actions before they show up in prices:
+
+- **White House presidential actions** and **Federal Register** presidential documents plus significant rules and proposed rules,
+  tagged with policy themes (quantum, nuclear, critical minerals, drones, space, crypto, semiconductors, AI/grid, drug pricing,
+  tariffs, oil/LNG, cannabis, housing finance, shipping) and the listed companies most exposed to each theme. The theme map in
+  `THEMES` is a starting list of obvious names, not research.
+- **Congress trades**: House Clerk periodic transaction reports (electronic filings, parsed with `pdftotext`; parsed reports cached in
+  `policy_cache.json`). Flags purchases from the last 45 days that are options, $50k+, on the watchlist, or a non-megacap bought by 2+
+  members. Senate eFD requires accepting terms in a browser session and is not parsed. Disclosures arrive up to 45 days after the trade.
+- **Contract size vs market value**: USAspending obligations over the last 7 days (largest 500 contract and 500 grant transactions),
+  matched to SEC company names, summed per company and flagged at 3%+ of market value (price × XBRL shares outstanding).
+  USAspending lags a few days behind the award itself.
+
+Blocked: defense.gov daily contract announcements return 403 to automated clients (Akamai). Network hosts added to the cloud
+environment: www.federalregister.gov, www.whitehouse.gov, disclosures-clerk.house.gov (plus www.defense.gov and efdsearch.senate.gov, unused).
