@@ -295,6 +295,17 @@
       "form": "press release",
       "accepted_at": "2026-11-30",
       "url": "https://www.globenewswire.com/news-release/2026/11/30/3412357/0/en/capricor-therapeutics-to-host-conference-call-to-provide-deramiocel-program-update.html"
+    },
+    {
+      "symbol": "KNOP",
+      "category": "shareholder_vote",
+      "certainty": "confirmed",
+      "window_start": "2026-12-22",
+      "window_end": "2026-12-22",
+      "quote": "Contested annual meeting: 683 Capital group (about 11.8% of units) nominated two directors and is soliciting BLUE proxies against the board.",
+      "form": "SCHEDULE 13D/A",
+      "accepted_at": "2026-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000108514626000962/0001085146-26-000962-index.htm"
     }
   ],
   "price_alerts": {
