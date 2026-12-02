@@ -5,6 +5,7 @@
   "13d:0000928785-26-000010",
   "13d:0000947871-26-001052",
   "13d:0000947871-26-001068",
+  "13d:0001013594-26-001244",
   "13d:0001062993-26-006364",
   "13d:0001062993-26-006365",
   "13d:0001072613-26-000934",
@@ -573,6 +574,7 @@
   "mkt:000121390026125461",
   "mkt:000128661326000102",
   "mkt:000133234926000078",
+  "mkt:000133939626000096",
   "mkt:000139225926000009",
   "mkt:000149315226054803",
   "mkt:000149315226054932",
@@ -676,6 +678,8 @@
   "news:IonQ: Quantum Leader At Its Lowest Valuation - Seeking Alpha",
   "news:Is the Defense Department really cutting 20% of its generals? - Defense One",
   "news:Melania Trump unveils 'America in Bloom' White House Christmas decorations - Reuters",
+  "news:NSA Tells National Security Systems to Speed Post-Quantum Encryption Shift - BigGo Finance",
+  "news:NSA urges faster move to quantum-resistant encryption - CyberScoop",
   "news:NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research - The Block",
   "news:NVIDIA Backs ARPA-H Medical Robotics, DOE Fusion & Quantum Goals - ExecutiveBiz",
   "news:NVIDIA Demonstrates Groq 3 LPX Quantum Error Correction Decoding and Expands Ecosystem Partnerships at GTC D.C. - Quantu",
@@ -689,6 +693,7 @@
   "news:Nvidia, AMD and Broadcom Surge as Chip Stocks Rebound; Trump Weighs Stake in Nvidia - BigGo Finance",
   "news:Nvidia-Backed Riverlane Got More From Its Bank Than Its Customers - Business Model Analyst",
   "news:QTREX Chooses Not to Grant a Leading Quantum Computing Company Preferential Rights to Acquire QTREX - Yahoo Finance Sing",
+  "news:Qtonic Quantum Corp: NSA Advises National Security Systems to \"Immediately Accelerate\" the Post-Quantum Transition -- Ti",
   "news:Quandela Announces $140 Million Funding Round - The Quantum Insider",
   "news:Quandela Raises \u20ac130 Million ($141.1 Million USD) to Scale Modular Spin-Photon Architecture Toward Fault-Tolerant Quantu",
   "news:Quandela Raises \u20ac130 Million for Light-Based Quantum Computers Built Beyond 12-Qubit Machines - Tech Times",
@@ -739,6 +744,7 @@
   "news:Trump administration pushes federal shift to post-quantum cryptography over future AI cyber risks - Crypto Briefing",
   "news:U.S. Space Force Awards CSCO Contract to Eutelsat Network Solutions to Support Warrior Plans Initiative - GPS World",
   "news:UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
+  "news:US transport chief requests probe of contractor over air shutdown - Yahoo Finance UK",
   "news:Unusual Options Activity: IONQ, GOOGL and Others Attract Market Bets, IONQ V/OI Ratio Reaches 95.6 - Moomoo",
   "news:Victor Foulk CGI Federal Interview on Quantum, Cyber, R&D - ExecutiveBiz",
   "news:WISeQey, Wecan and SEALSQ Bring Post-Quantum Readiness Solutions to the Financial Sector - Yahoo Finance",
@@ -780,6 +786,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-02T16:19:46-05:00",
- "13d_last": "2026-12-02T16:19:58-05:00"
+ "market_last": "2026-12-02T17:19:14-05:00",
+ "13d_last": "2026-12-02T16:51:36-05:00"
 }
