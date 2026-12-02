@@ -28,6 +28,18 @@ HEALTH_SIC = {"2833", "2834", "2835", "2836", "3826", "3841", "3842", "3843", "3
 SUFFIXES = r"\b(inc|corp|corporation|co|company|ltd|plc|holdings|group|n\.?v|s\.?a|lp|llc)\b\.?"
 
 
+
+def session_day():
+    """NY date of the latest regular session whose prices quotes show (before 9:30 ET or on weekends, the prior weekday)."""
+    from datetime import timedelta
+    now = datetime.now(ZoneInfo("America/New_York"))
+    d = now.date()
+    if now.weekday() >= 5 or (now.hour, now.minute) < (9, 30):
+        d -= timedelta(days=1)
+        while d.weekday() >= 5:
+            d -= timedelta(days=1)
+    return d
+
 def get(url, as_json=True):
     for attempt in range(4):
         try:
@@ -550,7 +562,7 @@ def main():
     for t in sorted(movers, key=lambda x: -abs(CHANGES[x])):
         chg = CHANGES[t]
         # key by the New York trading day: after 7 PM ET the UTC date rolls over and the same session's move re-alerted
-        ny_day = datetime.now(ZoneInfo("America/New_York")).date()
+        ny_day = session_day()
         key = f"move:{t}:{ny_day}:{'up' if chg > 0 else 'down'}"
         is_new = key not in seen
         seen.add(key)
@@ -635,7 +647,7 @@ def main():
 
     # ---- Chart watch: live price levels (watchlist.json "price_alerts") + daily chart signals on chart_watch names ----
     lines += ["", "## Chart watch (live Google Finance price; daily RSI / MACD / 20-day range)"]
-    ny_day = datetime.now(ZoneInfo("America/New_York")).date()
+    ny_day = session_day()
     shown_cw = 0
     for t, lv in cfg.get("price_alerts", {}).items():
         p = price(t)
