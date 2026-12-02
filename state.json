@@ -235,6 +235,7 @@
   "chart:MU:MACD:bullish:2026-12-01",
   "chart:MYRG:breaking:above:2026-12-01",
   "chart:MYRG:breaking:above:2026-12-02",
+  "chart:NUVB:breaking:above:2026-12-02",
   "chart:NVDA:MACD:bullish:2026-12-01",
   "chart:PRME:MACD:bullish:2026-12-01",
   "chart:PWCM:breaking:below:2026-12-01",
@@ -561,6 +562,7 @@
   "mkt:000119312526482256",
   "mkt:000119312526482447",
   "mkt:000119312526483498",
+  "mkt:000119312526485002",
   "mkt:000121390026124971",
   "mkt:000121390026125461",
   "mkt:000128661326000102",
@@ -607,6 +609,7 @@
   "move:SLS:2026-12-01:up",
   "move:XNDU:2026-12-01:up",
   "news:10 Companies Hiring Quantum Computing Specialists - Built In",
+  "news:AI Cryptography Threat Not Immediate or Widespread, U.S. Says - Bitcoin Foundation",
   "news:Analyst Price Targets Favor Rigetti Computing (NASDAQ: RGTI) Over IonQ (NYSE: IONQ) Despite Massive Commercial Revenue G",
   "news:Anthropic Plans Post Quantum Encryption Security Announcement - Demokratis.co.id",
   "news:Anthropic Preparing Announcement About Its Encryption Discovery - Futurism",
@@ -640,6 +643,7 @@
   "news:Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say - WHBL News",
   "news:Federal Quantum Executive Orders and What the 2030 Cryptography Deadline Means for Agencies and Contractors - Homeland S",
   "news:French quantum computing scaleup Quandela raises \u20ac130M - Tech.eu",
+  "news:From Cambridge to College Park: Why British quantum companies are choosing the DMV, and what it means for local business",
   "news:India Lags on Quantum-Safe Encryption as Q Day Draws Closer - Industry Odisha",
   "news:Infleqtion (INFQ) Could Be 68% Undervalued After Nvidia Quantum Center Win - Simply Wall St",
   "news:Infleqtion (INFQ) Could Be 68% Undervalued On Nvidia Quantum Center News - Yahoo Finance",
@@ -663,6 +667,7 @@
   "news:IonQ: Quantum Leader At Its Lowest Valuation - Seeking Alpha",
   "news:Is the Defense Department really cutting 20% of its generals? - Defense One",
   "news:Melania Trump unveils 'America in Bloom' White House Christmas decorations - Reuters",
+  "news:NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research - The Block",
   "news:NVIDIA Backs ARPA-H Medical Robotics, DOE Fusion & Quantum Goals - ExecutiveBiz",
   "news:NVIDIA Demonstrates Groq 3 LPX Quantum Error Correction Decoding and Expands Ecosystem Partnerships at GTC D.C. - Quantu",
   "news:NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing - The Quantum Insider",
@@ -758,6 +763,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-02T14:19:43-05:00",
- "13d_last": "2026-12-02T13:51:08-05:00"
+ "market_last": "2026-12-02T15:20:23-05:00",
+ "13d_last": "2026-12-02T15:19:58-05:00"
 }
