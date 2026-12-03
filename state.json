@@ -246,8 +246,10 @@
   "chart:GLXY:MACD:bullish:2026-12-01",
   "chart:HPE:MACD:bullish:2026-12-01",
   "chart:LAB:MACD:bearish:2026-12-03",
+  "chart:MSTR:RSI:27:2026-12-03",
   "chart:MSTR:RSI:28:2026-12-01",
   "chart:MSTR:RSI:28:2026-12-03",
+  "chart:MSTR:breaking:below:2026-12-03",
   "chart:MU:MACD:bullish:2026-12-01",
   "chart:MYRG:breaking:above:2026-12-01",
   "chart:MYRG:breaking:above:2026-12-02",
@@ -581,6 +583,7 @@
   "f4:0002158002-26-000003:Rao Krishna:2026-11-27:266000.0:91.8702",
   "f4:0002158002-26-000003:Rao Krishna:2026-11-27:564000.0:90.0016",
   "f4:0002158120-26-000003:Amodei Daniela:2026-11-20:3378378.0:83.0",
+  "level:MSTR:below:72:2026-12-03",
   "level:PWCM:below:0.38:2026-12-01",
   "level:PWCM:below:0.38:2026-12-02",
   "level:PWCM:below:0.38:2026-12-03",
@@ -642,6 +645,7 @@
   "mkt:000190044526000008",
   "mkt:000199443626000005",
   "mkt:000212577326000021",
+  "move:ADTN:2026-12-03:up",
   "move:ANT:2026-11-30:up",
   "move:ANT:2026-12-01:up",
   "move:ARQQ:2026-11-30:up",
@@ -820,6 +824,7 @@
   "news:Stock Up 12% Pre-Market as Infleqtion (NYSE:INFQ) Heads Into Nvidia's Quantum Research Lab - Kalkine",
   "news:The \"De-Bubbling\" Moment of Quantum Computing: Unveiling Real-World Value Beyond Hype - 36\u6c2a",
   "news:The Conundrum of Repurposed Quantum Algorithms - Communications of the ACM",
+  "news:The NSA Directs America's Most Sensitive Networks to Upgrade Their Encryption Now - Howl.Link",
   "news:The Wrap: Keep Calm and Quantum On, Cyber\u2019s Wild West, Pentagon\u2019s IT Cleanup - LinkedIn",
   "news:Top Performing Leveraged/Inverse ETFs: 11/29/2026 - ETF Database",
   "news:Trump Weighs Nvidia Stock (NVDA) Stake After Taking Equity in Intel, GlobalFoundries Alongside Rigetti and D-Wave - TipR",
@@ -878,6 +883,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-03T12:20:34-05:00",
+ "market_last": "2026-12-03T13:19:55-05:00",
  "13d_last": "2026-12-03T12:16:50-05:00"
 }
