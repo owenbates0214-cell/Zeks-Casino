@@ -351,6 +351,18 @@
       "above": 2.5,
       "below": 1.6,
       "note": "CAPR after Dec 1 4:30pm ET call on FDA rejection response: >$2.50 market likes the plan, <$1.60 it doesn't"
+    },
+    "IONQ": {
+      "below": 30,
+      "note": "IONQ buy zone under $30 (core quantum pick, buy in halves)"
+    },
+    "ARQQ": {
+      "below": 20,
+      "note": "ARQQ pullback buy zone under $20 after NSA spike to ~$27; small size only"
+    },
+    "LAES": {
+      "below": 3,
+      "note": "LAES pullback buy zone under $3 after NSA spike; small size, dilution risk"
     }
   },
   "chart_watch": [
