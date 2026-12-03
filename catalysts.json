@@ -2898,6 +2898,27 @@
    "window_end": "2027-12-31",
    "window_start": "2027-12-31"
   },
+  "16d8e6cef1cd4fea2c4d7a52": {
+   "accepted_at": "2026-12-03T22:18:42.000Z",
+   "accession": "0001317861-26-000061",
+   "category": "deployment",
+   "certainty": "estimated",
+   "cik": 1434754,
+   "company": null,
+   "context": "Loukas Barmparis, President of the Company, commented: \"This is the fourth sale this year of a relatively older vessel in our fleet at improved asset valuations, further advancing our fleet renewal strategy.",
+   "date_text": "January 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "16d8e6cef1cd4fea2c4d7a52",
+   "precision": "month",
+   "quote": "Our well-timed newbuild program enables us to take delivery of new vessels\u2014the next two expected in January 2027\u2014while capitalizing on favorable market conditions to sell older tonnage.\". . .",
+   "retrieved_at": "2026-12-03T23:22:36+00:00",
+   "section": null,
+   "symbol": "SB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000061/f120326sb6k.htm",
+   "window_end": "2027-01-31",
+   "window_start": "2027-01-01"
+  },
   "16e03c6a2ce42ed69156913a": {
    "accepted_at": "2026-11-16T21:16:26.000Z",
    "accession": "0001907982-26-000186",
@@ -33661,6 +33682,11 @@
   "0001317861-26-000056": {
    "at": "2026-11-30T18:01:35+00:00",
    "events": 6,
+   "symbol": "SB"
+  },
+  "0001317861-26-000061": {
+   "at": "2026-12-03T23:22:36+00:00",
+   "events": 1,
    "symbol": "SB"
   },
   "0001321655-26-000045": {

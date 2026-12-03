@@ -57,6 +57,7 @@
   "cat:14591f4cba0fbc45ad7085f1",
   "cat:15458b5e1eced57e601d83eb",
   "cat:159f73bb55c6a0c5394bc2ba",
+  "cat:16d8e6cef1cd4fea2c4d7a52",
   "cat:18617ca9475d6ad76cecb7fd",
   "cat:1abbb2730cb85c85478b651b",
   "cat:1cda78f039a49b7972c2de9f",
@@ -433,6 +434,8 @@
   "f4:0001510281-26-000498:Saba Capital Management, L.P.:2026-12-01:71638.0:25.98",
   "f4:0001510281-26-000498:Saba Capital Management, L.P.:2026-12-01:97822.0:25.84",
   "f4:0001510281-26-000500:Saba Capital Management, L.P.:2026-12-01:30624.0:20.53",
+  "f4:0001510281-26-000503:Saba Capital Management, L.P.:2026-12-02:3768.0:20.58",
+  "f4:0001510281-26-000505:Saba Capital Management, L.P.:2026-12-02:112286.0:25.91",
   "f4:0001563411-26-000202:Deslarzes Jean-Christophe:2026-11-02:1800.0:23.41",
   "f4:0001628280-26-075382:Troim Tor Olav:2026-11-20:9000000.0:3.3835",
   "f4:0001628280-26-075614:Rosin Brian J:2026-11-20:30000.0:10.14",
@@ -638,6 +641,7 @@
   "mkt:000151028126000495",
   "mkt:000151028126000498",
   "mkt:000151028126000500",
+  "mkt:000151028126000505",
   "mkt:000162828026076150",
   "mkt:000162828026076221",
   "mkt:000162828026076517",
@@ -781,6 +785,7 @@
   "news:NSA Tells National Security Systems to Speed Post-Quantum Encryption Shift - BigGo Finance",
   "news:NSA urges faster move to quantum-resistant encryption - CyberScoop",
   "news:NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research - The Block",
+  "news:NSA\u2019s cryptography warning a \u2018strategic call to arms\u2019 - Federal News Network",
   "news:NVIDIA Backs ARPA-H Medical Robotics, DOE Fusion & Quantum Goals - ExecutiveBiz",
   "news:NVIDIA Demonstrates Groq 3 LPX Quantum Error Correction Decoding and Expands Ecosystem Partnerships at GTC D.C. - Quantu",
   "news:NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing - The Quantum Insider",
@@ -793,6 +798,7 @@
   "news:Nvidia, AMD and Broadcom Surge as Chip Stocks Rebound; Trump Weighs Stake in Nvidia - BigGo Finance",
   "news:Nvidia-Backed Riverlane Got More From Its Bank Than Its Customers - Business Model Analyst",
   "news:Opinion | The NSA\u2019s quantum warning is a reason to innovate faster, not panic - The Washington Post",
+  "news:Post-quantum cryptography gains momentum following an NSA warning - Inspenet",
   "news:QTREX Chooses Not to Grant a Leading Quantum Computing Company Preferential Rights to Acquire QTREX - Yahoo Finance Sing",
   "news:Qtonic Quantum Corp Adds Retired General Who Helped Run the Pentagon's Networks, One Day After NSA Says Accelerate - PR ",
   "news:Qtonic Quantum Corp Adds Retired General Who Helped Run the Pentagon's Networks, One Day After NSA Says Accelerate - Str",
@@ -914,6 +920,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-03T17:19:45-05:00",
- "13d_last": "2026-12-03T17:18:17-05:00"
+ "market_last": "2026-12-03T18:18:55-05:00",
+ "13d_last": "2026-12-03T18:14:43-05:00"
 }
