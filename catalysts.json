@@ -30429,6 +30429,27 @@
    "window_end": "2026-12-10",
    "window_start": "2026-12-07"
   },
+  "manual-c5ea90583eccc163": {
+   "accepted_at": "2026-12-02",
+   "accession": null,
+   "category": "shareholder_vote",
+   "certainty": "confirmed",
+   "cik": null,
+   "company": null,
+   "context": "",
+   "date_text": "2026-12-22",
+   "evidence_class": "MANUAL_FROM_PRIMARY_SOURCE",
+   "form": "SCHEDULE 13D/A",
+   "id": "manual-c5ea90583eccc163",
+   "precision": "day",
+   "quote": "Contested annual meeting: 683 Capital group (about 11.8% of units) nominated two directors and is soliciting BLUE proxies against the board.",
+   "retrieved_at": "2026-12-03T00:22:05+00:00",
+   "section": null,
+   "symbol": "KNOP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000108514626000962/0001085146-26-000962-index.htm",
+   "window_end": "2026-12-22",
+   "window_start": "2026-12-22"
+  },
   "manual-da84affd1790fd77": {
    "accepted_at": "2026-11-19",
    "accession": null,
