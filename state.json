@@ -354,6 +354,8 @@
   "f4:0001104659-26-132349:Han Tony Xu:2026-11-24:597918.0:0.9933",
   "f4:0001137789-26-000317:MOSLEY WILLIAM D:2026-11-02:2372.0:607.2785",
   "f4:0001137789-26-000326:Morris John Christopher:2026-11-20:2820.0:506.09",
+  "f4:0001137789-26-000335:MOSLEY WILLIAM D:2026-12-01:1888.0:592.616",
+  "f4:0001137789-26-000335:MOSLEY WILLIAM D:2026-12-01:2481.0:593.4809",
   "f4:0001193125-26-438100:MYERS FRANKLIN:2026-10-29:10000.0:110.8",
   "f4:0001193125-26-445581:CHAMBERS JOHN T:2026-11-02:8828.0:203.43",
   "f4:0001193125-26-450238:Carey Thomas D.:2026-11-05:75000.0:0.6253",
@@ -630,6 +632,7 @@
   "mkt:000149315226054932",
   "mkt:000149315226055246",
   "mkt:000149469526000022",
+  "mkt:000150497026000006",
   "mkt:000151028126000487",
   "mkt:000151028126000488",
   "mkt:000151028126000495",
@@ -656,6 +659,7 @@
   "mkt:000183747826000020",
   "mkt:000190044526000008",
   "mkt:000199443626000005",
+  "mkt:000199900126000127",
   "mkt:000212577326000021",
   "move:ADTN:2026-12-03:up",
   "move:ANT:2026-11-30:up",
@@ -734,6 +738,8 @@
   "news:French quantum computing scaleup Quandela raises \u20ac130M - Tech.eu",
   "news:From Cambridge to College Park: Why British quantum companies are choosing the DMV, and what it means for local business",
   "news:Gix Internet: Quantum X Labs Aligns with U.S. Government's - GlobeNewswire",
+  "news:Here's How QBTS' Revenue Volatility and Enterprise Pipeline Influence Growth - TradingView",
+  "news:IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today - Yahoo Fina",
   "news:IBM tests detected no information leak below the predicted limit for quantum encryption. - Stock Titan",
   "news:IBM's quantum computer detected no leak signal below a predicted number of encrypted copies - Stock Titan",
   "news:India Lags on Quantum-Safe Encryption as Q Day Draws Closer - Industry Odisha",
@@ -837,6 +843,7 @@
   "news:Rigetti invests $15 million in Riverlane to help correct errors in quantum computers. - Stock Titan",
   "news:Rigetti vs D-Wave: Quantum Stocks Under $10, Each Counting on One Big Delivery - 24/7 Wall St.",
   "news:Rigetti vs D-Wave: Quantum Stocks Under $10, Each Counting on One Big Delivery - Yahoo Finance",
+  "news:Rumors China Tested A New Space Weapon Confirmed By The Pentagon \u2013 What To Know - IFLScience",
   "news:SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against D-Wave Quantum Inc. (NASDAQ: QBTS) \u2014",
   "news:Sen. Blackburn urges Pentagon to expedite cybersecurity protections against threats - WZTV",
   "news:Shining quantum light on the molecule\u2019s hidden world - Texas A&M Stories",
@@ -907,6 +914,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-03T16:20:00-05:00",
- "13d_last": "2026-12-03T16:23:00-05:00"
+ "market_last": "2026-12-03T17:19:45-05:00",
+ "13d_last": "2026-12-03T17:18:17-05:00"
 }
