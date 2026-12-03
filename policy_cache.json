@@ -2055,5 +2055,21 @@
     "name": ": David Taylor Trust > Sardinia Ready Mix 401(k) - Dave Procter & Gamble Company"
    }
   ]
+ },
+ "20035601": {
+  "member": "Hon. Debbie Dingell",
+  "district": "MI06",
+  "filed": "2026-12-02",
+  "trades": [
+   {
+    "ticker": "KO",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/23/2026",
+    "notified": "11/30/2026",
+    "amount": "$15,001 - $50,000",
+    "name": "nsaction Date Notification Amount Cap. Type Date Gains > $200? Coca-Cola Company"
+   }
+  ]
  }
 }
