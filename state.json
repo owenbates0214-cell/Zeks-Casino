@@ -262,6 +262,7 @@
   "chart:HAUZ:MACD:bullish:2026-12-04",
   "chart:HPE:MACD:bullish:2026-12-01",
   "chart:LAB:MACD:bearish:2026-12-03",
+  "chart:MSTR:RSI:25:2026-12-04",
   "chart:MSTR:RSI:26:2026-12-04",
   "chart:MSTR:RSI:27:2026-12-03",
   "chart:MSTR:RSI:28:2026-12-01",
@@ -273,6 +274,7 @@
   "chart:MYRG:breaking:above:2026-12-02",
   "chart:MYRG:breaking:above:2026-12-03",
   "chart:NUVB:RSI:72:2026-12-04",
+  "chart:NUVB:RSI:73:2026-12-04",
   "chart:NUVB:breaking:above:2026-12-02",
   "chart:NUVB:breaking:above:2026-12-03",
   "chart:NUVB:breaking:above:2026-12-04",
@@ -775,6 +777,7 @@
   "news:Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say - SRN News",
   "news:Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say - WHBL News",
   "news:Federal Home Loan Mortgage Corporation (FMCC) stock price, news, quote and history - Yahoo Finance UK",
+  "news:Federal Home Loan Mortgage Corporation (FMCKO) Seasonal returns chart - Yahoo Finance UK",
   "news:Federal National Mortgage Association (FNMAS) stock price, news, quote and history - Yahoo Finance UK",
   "news:Federal Quantum Executive Orders and What the 2030 Cryptography Deadline Means for Agencies and Contractors - Homeland S",
   "news:French quantum computing scaleup Quandela raises \u20ac130M - Tech.eu",
@@ -846,6 +849,7 @@
   "news:Post-quantum cryptography gains momentum following an NSA warning - Inspenet",
   "news:Q-Day Cometh: Time Running Out to Protect Classified Info from Quantum Decryption - National Defense Magazine",
   "news:QTREX Chooses Not to Grant a Leading Quantum Computing Company Preferential Rights to Acquire QTREX - Yahoo Finance Sing",
+  "news:Qtonic Quantum Adds Pentagon Networks Expert As NSA Urges Speed - Quantum Zeitgeist",
   "news:Qtonic Quantum Corp Adds Retired General Who Helped Run the Pentagon's Networks, One Day After NSA Says Accelerate - Inv",
   "news:Qtonic Quantum Corp Adds Retired General Who Helped Run the Pentagon's Networks, One Day After NSA Says Accelerate - PR ",
   "news:Qtonic Quantum Corp Adds Retired General Who Helped Run the Pentagon's Networks, One Day After NSA Says Accelerate - Str",
@@ -898,6 +902,7 @@
   "news:Rigetti invests $15 million in Riverlane to help correct errors in quantum computers. - Stock Titan",
   "news:Rigetti vs D-Wave: Quantum Stocks Under $10, Each Counting on One Big Delivery - 24/7 Wall St.",
   "news:Rigetti vs D-Wave: Quantum Stocks Under $10, Each Counting on One Big Delivery - Yahoo Finance",
+  "news:Rigetti, IonQ, D-Wave Break Out as Encryption Doomsday Fears Grip Wall Street - Benzinga",
   "news:Rumors China Tested A New Space Weapon Confirmed By The Pentagon \u2013 What To Know - IFLScience",
   "news:SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against D-Wave Quantum Inc. (NASDAQ: QBTS) \u2014",
   "news:SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors' Radar Today - TradingV",
@@ -979,6 +984,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-04T11:18:43-05:00",
- "13d_last": "2026-12-04T06:10:44-05:00"
+ "market_last": "2026-12-04T12:19:34-05:00",
+ "13d_last": "2026-12-04T11:51:21-05:00"
 }
