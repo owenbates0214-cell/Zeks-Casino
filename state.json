@@ -260,6 +260,7 @@
   "chart:FIVN:RSI:29:2026-12-01",
   "chart:FORM:MACD:bullish:2026-12-01",
   "chart:GLXY:MACD:bullish:2026-12-01",
+  "chart:GLXY:breaking:below:2026-12-04",
   "chart:HAUZ:MACD:bullish:2026-12-04",
   "chart:HPE:MACD:bullish:2026-12-01",
   "chart:LAB:MACD:bearish:2026-12-03",
@@ -393,6 +394,7 @@
   "f4:0001193125-26-472316:STANTON THOMAS R:2026-11-09:40000.0:4.298",
   "f4:0001193125-26-475722:TSAKOS NIKOLAOS:2026-11-20:20000.0:42.6983",
   "f4:0001193125-26-482056:TSAKOS NIKOLAOS:2026-11-25:42.0:44.75",
+  "f4:0001193125-26-488372:STUEWE RANDALL C:2026-12-03:20000.0:50.58",
   "f4:0001211060-26-000012:THIEL PETER:2026-11-20:213437.0:142.9122",
   "f4:0001211060-26-000012:THIEL PETER:2026-11-20:295240.0:144.6068",
   "f4:0001211060-26-000012:THIEL PETER:2026-11-20:341423.0:143.6841",
@@ -654,6 +656,7 @@
   "mkt:000119312526486989",
   "mkt:000119312526487358",
   "mkt:000119312526487387",
+  "mkt:000119312526488362",
   "mkt:000121390026124971",
   "mkt:000121390026125461",
   "mkt:000121390026126134",
@@ -731,10 +734,12 @@
   "move:SLS:2026-12-01:up",
   "move:XNDU:2026-12-01:up",
   "news:'Do not ignore this': AI giants urge organizations to urgently adopt post-quantum cryptography | CBC News - CBC",
+  "news:1 Reason D-Wave Could Be the Best Quantum Computing Stock to Buy Before 2027 - The Globe and Mail",
   "news:10 Companies Hiring Quantum Computing Specialists - Built In",
   "news:3 Quantum Computing Stocks That Could Help Make You a Millionaire - The Globe and Mail",
   "news:AI Cryptography Threat Not Immediate or Widespread, U.S. Says - Bitcoin Foundation",
   "news:AI's Sword of Damocles Hangs High: Is Post-Quantum Cryptography Transition for Cryptosystems Extremely Urgent? - eu.36kr",
+  "news:Agencies Seek Silent Swarm Technologies, Chip-Scale Atom Cooling, and Health AI - OODA Loop",
   "news:Agentic AI & Accelerating Quantum Capabilities Make Post-Quantum Readiness an Immediate Imperative - GovCon Wire",
   "news:Analyst Price Targets Favor Rigetti Computing (NASDAQ: RGTI) Over IonQ (NYSE: IONQ) Despite Massive Commercial Revenue G",
   "news:Anthropic Plans Post Quantum Encryption Security Announcement - Demokratis.co.id",
@@ -973,6 +978,7 @@
   "pr:Kaplan Fox Urges Alphabet Inc. (NASDAQ: GOOGL, GOOG) - GlobeNewswire",
   "pr:Kayne Anderson Energy Infrastructure Fund Provides - GlobeNewswire",
   "pr:LGMG Launches Dual-Brand Forklift Strategy to Expand Global Material Handling Business - PR Newswire",
+  "pr:MYR Group Inc. to Attend Goldman Sachs Energy, CleanTech & Utilities Conference in January - GlobeNewswire",
   "pr:Magic Empire Global to Evaluate NVIDIA Nemotron AI for - GlobeNewswire",
   "pr:Mentra, Qualcomm and NVIDIA Take the Keynote Stage in Windsor With AI Smart Glasses That Keep Expert Knowledge From Walk",
   "pr:Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training - Busi",
@@ -994,6 +1000,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-04T15:20:17-05:00",
- "13d_last": "2026-12-04T15:03:39-05:00"
+ "market_last": "2026-12-04T16:20:05-05:00",
+ "13d_last": "2026-12-04T16:14:22-05:00"
 }
