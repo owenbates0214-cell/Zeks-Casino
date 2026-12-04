@@ -11760,6 +11760,27 @@
    "window_end": "2028-04-30",
    "window_start": "2028-04-30"
   },
+  "65d1261a3c820733dba3199f": {
+   "accepted_at": "2026-12-04T22:28:42.000Z",
+   "accession": "0001628280-26-077513",
+   "category": "contract",
+   "certainty": "inferred",
+   "cik": 2110105,
+   "company": null,
+   "context": "During the three months ended September 30, 2026, the restricted shares and RSUs subject to the annual performance-based vesting condition for the 2026 performance period were legally amended to remove the performance-based vesting condition.",
+   "date_text": "December 31, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "S-1",
+   "id": "65d1261a3c820733dba3199f",
+   "precision": "day",
+   "quote": "These awards will vest, upon completion of the remaining requisite service period, on December 31, 2026.",
+   "retrieved_at": "2026-12-04T23:20:56+00:00",
+   "section": "SUBSEQUENT EVENTS",
+   "symbol": "QNT",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm",
+   "window_end": "2026-12-31",
+   "window_start": "2026-12-31"
+  },
   "6601a2cd4e6fb5be57af4686": {
    "accepted_at": "2026-07-06T21:15:46.000Z",
    "accession": "0001193125-26-296398",
@@ -12494,6 +12515,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1162194/000114036126040401/ny20077604x9_424b3.htm",
    "window_end": "2027-06-30",
    "window_start": "2027-06-30"
+  },
+  "6cb224e8e00f6f484920c365": {
+   "accepted_at": "2026-12-04T22:28:42.000Z",
+   "accession": "0001628280-26-077513",
+   "category": "financing",
+   "certainty": "conditional",
+   "cik": 2110105,
+   "company": null,
+   "context": "As a result, our financial statements may not be comparable to companies that comply with new or revised accounting pronouncements as of public company effective dates. .",
+   "date_text": "December 31, 2031",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "S-1",
+   "id": "6cb224e8e00f6f484920c365",
+   "precision": "day",
+   "quote": "We will remain an emerging growth company until the earliest of (i) December 31, 2031, (ii) the last day of the first fiscal year in which our annual gross revenue exceeds $1.235 billion, (iii) the date that we become a \"large accelerated filer\" as defined in Rule 12b-2 under the Securities Exchange Act of 1934, as amended (the \"Exchange Act\"), which would occur if the market value of our common stock that is held by non-affiliates exceeds $700 million as of the last business day of our most recently completed second fiscal quarter, or (iv) the date on which we have issued more than $1 bill...",
+   "retrieved_at": "2026-12-04T23:20:56+00:00",
+   "section": "Management's discussion",
+   "symbol": "QNT",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm",
+   "window_end": "2031-12-31",
+   "window_start": "2031-12-31"
   },
   "6cb51e06a232506d665109a9": {
    "accepted_at": "2026-06-08T12:36:25.000Z",
@@ -34767,6 +34809,11 @@
   "0001628280-26-077449": {
    "at": "2026-12-04T21:22:45+00:00",
    "events": 0,
+   "symbol": "QNT"
+  },
+  "0001628280-26-077513": {
+   "at": "2026-12-04T23:20:56+00:00",
+   "events": 2,
    "symbol": "QNT"
   },
   "0001640384-26-000005": {

@@ -106,6 +106,7 @@
   "cat:630d8f523abd3eca5124e6b5",
   "cat:648492c2c7e51195f1d7c14c",
   "cat:64e0e3582a1d727194ce809d",
+  "cat:65d1261a3c820733dba3199f",
   "cat:68a49e16699f4b6654698bb2",
   "cat:68f5d09136887a145311ad91",
   "cat:6a6ceb9974413fb67e9774cf",
@@ -650,6 +651,7 @@
   "mkt:000110465926132872",
   "mkt:000110465926134821",
   "mkt:000110465926134824",
+  "mkt:000110465926134888",
   "mkt:000119312526480448",
   "mkt:000119312526482201",
   "mkt:000119312526482256",
@@ -722,6 +724,7 @@
   "mkt:000199443626000005",
   "mkt:000199900126000127",
   "mkt:000199900126000129",
+  "mkt:000202293626000021",
   "mkt:000212577326000021",
   "move:ADTN:2026-12-03:up",
   "move:ANT:2026-11-30:up",
@@ -775,6 +778,7 @@
   "news:Auburn physics students take on new questions in quantum materials and fusion - Auburn University",
   "news:Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations - TradingVie",
   "news:Bitcoin crashes below $48,000 for the first time since February 2024 - TradingView",
+  "news:Bitcoin falls below $50,000 amid AI and quantum computing concerns - Chosunbiz",
   "news:Bitcoin plunges below $52,000 as quantum fears hit crypto - MLQ.ai",
   "news:Building Trust Infrastructure in the AI and Quantum Era - Summit Partners",
   "news:CPI | EU Eyes Quantum Takeover Curbs to Protect Strategic Assets - PYMNTS.com",
@@ -1019,6 +1023,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-04T17:19:20-05:00",
- "13d_last": "2026-12-04T17:09:37-05:00"
+ "market_last": "2026-12-04T18:19:13-05:00",
+ "13d_last": "2026-12-04T18:15:51-05:00"
 }
