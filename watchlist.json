@@ -1,0 +1,430 @@
+{
+  "tickers": [
+    "GOOGL",
+    "GOOG",
+    "ASC",
+    "ATRO",
+    "BE",
+    "BORR",
+    "BTSG",
+    "CAPR",
+    "CRDF",
+    "CRVO",
+    "CSTM",
+    "DAR",
+    "DELL",
+    "ENLT",
+    "EVC",
+    "FORM",
+    "GTBIF",
+    "HPE",
+    "DINO",
+    "HONA",
+    "INSW",
+    "MU",
+    "MYRG",
+    "NESR",
+    "SMR",
+    "NUVB",
+    "NVDA",
+    "ECO",
+    "PWCM",
+    "PRME",
+    "QSI",
+    "SB",
+    "SANA",
+    "STX",
+    "SLS",
+    "SHEL",
+    "SIMO",
+    "LAB",
+    "SU",
+    "TSEM",
+    "TRX",
+    "URG",
+    "WRD",
+    "CEF",
+    "HAUZ",
+    "LPG",
+    "ASX",
+    "CNQ",
+    "CVE",
+    "DHT",
+    "EDRY",
+    "ETON",
+    "FET",
+    "FTI",
+    "LLY",
+    "MPC",
+    "PBF",
+    "PSX",
+    "SNDK",
+    "TEN",
+    "GLXY",
+    "UPST",
+    "KNOP",
+    "TEAM",
+    "SJT",
+    "MED",
+    "ADTN",
+    "PRE",
+    "MXF",
+    "XTIA",
+    "ANAB",
+    "CAMT",
+    "COHR",
+    "ASTS",
+    "KDK",
+    "NANO",
+    "VMAR",
+    "DXYZ",
+    "PLTR",
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "QUBT",
+    "QNT",
+    "INFQ",
+    "XNDU",
+    "HQ",
+    "ARQQ",
+    "LAES",
+    "IBM",
+    "ANT",
+    "SPCX"
+  ],
+  "lookback_days": 30,
+  "big_buy_usd": 100000,
+  "big_sell_usd": 1000000,
+  "fda_applicants": {
+    "LAB": [
+      "Standard BioTools",
+      "Fluidigm",
+      "SomaLogic"
+    ],
+    "QSI": [
+      "Quantum-Si"
+    ],
+    "BTSG": [
+      "BrightSpring"
+    ]
+  },
+  "market_min_buy_usd": 250000,
+  "groups": {
+    "prime_portfolio": [
+      "ASX",
+      "BTSG",
+      "CNQ",
+      "CVE",
+      "DELL",
+      "DHT",
+      "DINO",
+      "ECO",
+      "EDRY",
+      "ETON",
+      "FET",
+      "FTI",
+      "HPE",
+      "INSW",
+      "LLY",
+      "LPG",
+      "MPC",
+      "MU",
+      "PBF",
+      "PSX",
+      "SB",
+      "SHEL",
+      "SNDK",
+      "SU",
+      "TEN"
+    ],
+    "chatgpt_alerts": [
+      "GLXY",
+      "UPST",
+      "KNOP",
+      "TEAM",
+      "SJT",
+      "MED",
+      "ADTN",
+      "PRE",
+      "MXF",
+      "XTIA",
+      "ANAB",
+      "CAMT",
+      "COHR",
+      "ASTS",
+      "KDK",
+      "NANO",
+      "VMAR",
+      "DXYZ",
+      "PLTR"
+    ],
+    "quantum": [
+      "IONQ",
+      "RGTI",
+      "QBTS",
+      "QUBT",
+      "QNT",
+      "INFQ",
+      "XNDU",
+      "HQ",
+      "ARQQ",
+      "LAES",
+      "IBM"
+    ],
+    "ipo_watch": [
+      "ANT",
+      "SPCX"
+    ],
+    "holdings": [
+      "GOOGL",
+      "GOOG",
+      "ASC",
+      "ATRO",
+      "BE",
+      "BORR",
+      "BTSG",
+      "CAPR",
+      "CRDF",
+      "CRVO",
+      "CSTM",
+      "DAR",
+      "DELL",
+      "LPG",
+      "ENLT",
+      "EVC",
+      "FORM",
+      "GTBIF",
+      "HPE",
+      "DINO",
+      "HONA",
+      "INSW",
+      "MU",
+      "MYRG",
+      "NESR",
+      "SMR",
+      "NUVB",
+      "NVDA",
+      "ECO",
+      "PWCM",
+      "PRME",
+      "QSI",
+      "SB",
+      "SANA",
+      "STX",
+      "SLS",
+      "SHEL",
+      "SIMO",
+      "LAB",
+      "SU",
+      "TSEM",
+      "TRX",
+      "URG",
+      "WRD",
+      "CEF",
+      "HAUZ"
+    ]
+  },
+  "gov_watch": {
+    "IONQ": [
+      "IonQ"
+    ],
+    "RGTI": [
+      "Rigetti"
+    ],
+    "QBTS": [
+      "D-Wave"
+    ],
+    "QUBT": [
+      "Quantum Computing Inc"
+    ],
+    "QNT": [
+      "Quantinuum"
+    ],
+    "INFQ": [
+      "Infleqtion",
+      "ColdQuanta"
+    ],
+    "XNDU": [
+      "Xanadu"
+    ],
+    "HQ": [
+      "Horizon Quantum"
+    ],
+    "ARQQ": [
+      "Arqit"
+    ],
+    "LAES": [
+      "SEALSQ"
+    ]
+  },
+  "gov_news_queries": [
+    "quantum (DARPA OR Pentagon OR \"Department of Energy\" OR \"Commerce Department\" OR \"executive order\" OR \"White House\")",
+    "(IonQ OR Rigetti OR \"D-Wave\" OR Quantinuum OR Infleqtion OR Xanadu) (contract OR award OR government OR federal)"
+  ],
+  "manual_catalysts": [
+    {
+      "symbol": "SPCX",
+      "category": "lockup_expiry",
+      "certainty": "estimated",
+      "window_start": "2026-12-07",
+      "window_end": "2026-12-10",
+      "quote": "IPO lock-up: 180 days after the June 2026 prospectus (424B4 filed 2026-06-12). Insiders and early holders may sell from about Dec 8-9, 2026; early-release terms can change the date.",
+      "form": "424B4",
+      "accepted_at": "2026-06-12",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1181412&type=424B4"
+    },
+    {
+      "symbol": "ANT",
+      "category": "lockup_expiry",
+      "certainty": "estimated",
+      "window_start": "2027-05-14",
+      "window_end": "2027-05-21",
+      "quote": "IPO lock-up: up to 180 days after the Nov 18, 2026 prospectus (424B4 filed 2026-11-19); co-founders and certain large holders are locked up longer.",
+      "form": "424B4",
+      "accepted_at": "2026-11-19",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130357&type=424B4"
+    },
+    {
+      "symbol": "CAPR",
+      "category": "regulatory_fda",
+      "certainty": "confirmed",
+      "window_start": "2026-12-01",
+      "window_end": "2026-12-02",
+      "quote": "Conference call Dec 1, 2026 at 4:30 p.m. ET on Capricor's response to the FDA Complete Response Letter for deramiocel and next steps (press release Nov 30, GlobeNewswire). Reports say Capricor plans to challenge the rejection.",
+      "form": "press release",
+      "accepted_at": "2026-11-30",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412357/0/en/capricor-therapeutics-to-host-conference-call-to-provide-deramiocel-program-update.html"
+    },
+    {
+      "symbol": "KNOP",
+      "category": "shareholder_vote",
+      "certainty": "confirmed",
+      "window_start": "2026-12-22",
+      "window_end": "2026-12-22",
+      "quote": "Contested annual meeting: 683 Capital group (about 11.8% of units) nominated two directors and is soliciting BLUE proxies against the board.",
+      "form": "SCHEDULE 13D/A",
+      "accepted_at": "2026-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564180/000108514626000962/0001085146-26-000962-index.htm"
+    }
+  ],
+  "price_alerts": {
+    "ANT": {
+      "below": 100,
+      "note": "ANT buy zone piece 1 ($95-100); piece 2 near $85-90"
+    },
+    "SPCX": {
+      "below": 125,
+      "note": "SpaceX buy zone after the Dec 8-9 lock-up ($120-125; then $105-110)"
+    },
+    "LAB": {
+      "above": 28,
+      "below": 19,
+      "note": "LAB plan: sell half above $28, reconsider below $19 (Casdin paid ~$21.35)"
+    },
+    "DINO": {
+      "below": 85,
+      "note": "DINO: CEO paid $110.80; under $85 = cheaper entry / check news"
+    },
+    "LPG": {
+      "below": 44,
+      "note": "LPG: CEO paid $48.07; under $44 = check news (stop idea ~$43)"
+    },
+    "BORR": {
+      "below": 4.2,
+      "note": "BORR add zone near founder's $4.18 buy"
+    },
+    "PWCM": {
+      "above": 0.55,
+      "below": 0.38,
+      "note": "PWCM: sell into strength; delisting risk"
+    },
+    "MSTR": {
+      "below": 72,
+      "note": "MSTR: bitcoin proxy; only interesting if BTC stabilizes"
+    },
+    "CTSO": {
+      "below": 4.4,
+      "note": "CTSO stop idea (7 insiders paid ~$5.18)"
+    },
+    "CAPR": {
+      "above": 2.5,
+      "below": 1.6,
+      "note": "CAPR after Dec 1 4:30pm ET call on FDA rejection response: >$2.50 market likes the plan, <$1.60 it doesn't"
+    },
+    "IONQ": {
+      "below": 30,
+      "note": "IONQ buy zone under $30 (core quantum pick, buy in halves)"
+    },
+    "ARQQ": {
+      "below": 20,
+      "note": "ARQQ pullback buy zone under $20 after NSA spike to ~$27; small size only"
+    },
+    "LAES": {
+      "below": 3,
+      "note": "LAES pullback buy zone under $3 after NSA spike; small size, dilution risk"
+    }
+  },
+  "chart_watch": [
+    "ANT",
+    "ASC",
+    "ATRO",
+    "BE",
+    "BORR",
+    "BTSG",
+    "CAPR",
+    "CEF",
+    "CRDF",
+    "CRVO",
+    "CSTM",
+    "CTSO",
+    "DAR",
+    "DELL",
+    "DINO",
+    "ECO",
+    "ENLT",
+    "ET",
+    "EVC",
+    "FIVN",
+    "FORM",
+    "GLXY",
+    "GOOG",
+    "GOOGL",
+    "GTBIF",
+    "HAUZ",
+    "HONA",
+    "HPE",
+    "INSW",
+    "LAB",
+    "LPG",
+    "MSTR",
+    "MU",
+    "MYRG",
+    "NESR",
+    "NUVB",
+    "NVDA",
+    "PRME",
+    "PWCM",
+    "QSI",
+    "SANA",
+    "SB",
+    "SHEL",
+    "SIMO",
+    "SLS",
+    "SMR",
+    "SPCX",
+    "STX",
+    "SU",
+    "TEAM",
+    "TRX",
+    "TSEM",
+    "UPST",
+    "URG",
+    "WRD"
+  ],
+  "pr_names": {
+    "MSTR": "",
+    "GOOG": "",
+    "GOOGL": "Alphabet"
+  }
+}
