@@ -130,6 +130,9 @@ def parse_form4(xml_bytes):
             if text(rel, "isOfficer") in ("1", "true"): roles.append(text(rel, "officerTitle") or "Officer")
             if text(rel, "isTenPercentOwner") in ("1", "true"): roles.append("10% owner")
         owners.append((text(ro, "reportingOwnerId/rptOwnerName"), ", ".join(roles)))
+    # aff10b5One sits at the document root in current Form 4 XML; footnotes also name plans
+    doc_planned = text(root, "aff10b5One") in ("1", "true") or any(
+        "10b5-1" in "".join(f.itertext()) for f in root.findall("footnotes/footnote"))
     txs = []
     for t in root.findall("nonDerivativeTable/nonDerivativeTransaction"):
         try:
@@ -143,7 +146,7 @@ def parse_form4(xml_bytes):
             "ad": text(t, "transactionAmounts/transactionAcquiredDisposedCode/value"),
             "shares": shares, "price": price, "value": shares * price,
             "after": text(t, "postTransactionAmounts/sharesOwnedFollowingTransaction/value"),
-            "planned": text(t, "aff10b5One") in ("1", "true"),
+            "planned": doc_planned or text(t, "aff10b5One") in ("1", "true"),
         })
     return owners, txs
 
