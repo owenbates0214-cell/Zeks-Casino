@@ -26,6 +26,8 @@
   "13d:0001493152-26-054771",
   "13d:0001493152-26-054951",
   "13d:0001493152-26-055182",
+  "13d:0001493152-26-055310",
+  "13d:0001493152-26-055311",
   "13d:0001571469-26-000008",
   "13d:0001683168-26-009228",
   "13d:0001683168-26-009229",
@@ -641,6 +643,7 @@
   "mkt:000121390026126407",
   "mkt:000121390026126457",
   "mkt:000121390026126592",
+  "mkt:000121390026126612",
   "mkt:000128661326000102",
   "mkt:000133234926000078",
   "mkt:000133939626000096",
@@ -795,6 +798,7 @@
   "news:IonQ's Federal Push Meets Its Toughest Audience: The Customer - ad-hoc-news.de",
   "news:IonQ: Quantum Leader At Its Lowest Valuation - Seeking Alpha",
   "news:Is IonQ (NYSE:IONQ) Rally Reviving NYSE Quantum Stock Momentum? - Kalkine Media",
+  "news:Is post-quantum cryptography still 'unhackable'? - Live Science",
   "news:Is the Defense Department really cutting 20% of its generals? - Defense One",
   "news:Melania Trump unveils 'America in Bloom' White House Christmas decorations - Reuters",
   "news:Microscopy in Extreme Conditions Unveils Hidden Quantum Behaviors - Newswise",
@@ -876,6 +880,7 @@
   "news:The \"De-Bubbling\" Moment of Quantum Computing: Unveiling Real-World Value Beyond Hype - 36\u6c2a",
   "news:The Conundrum of Repurposed Quantum Algorithms - Communications of the ACM",
   "news:The NSA Directs America's Most Sensitive Networks to Upgrade Their Encryption Now - Howl.Link",
+  "news:The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't - Bitsight",
   "news:The Wrap: Keep Calm and Quantum On, Cyber\u2019s Wild West, Pentagon\u2019s IT Cleanup - LinkedIn",
   "news:Top Performing Leveraged/Inverse ETFs: 11/29/2026 - ETF Database",
   "news:Trump Weighs Nvidia Stock (NVDA) Stake After Taking Equity in Intel, GlobalFoundries Alongside Rigetti and D-Wave - TipR",
@@ -940,6 +945,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-03T20:19:46-05:00",
- "13d_last": "2026-12-03T20:07:03-05:00"
+ "market_last": "2026-12-03T21:19:51-05:00",
+ "13d_last": "2026-12-03T21:18:34-05:00"
 }
