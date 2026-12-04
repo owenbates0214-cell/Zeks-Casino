@@ -2071,5 +2071,117 @@
     "name": "nsaction Date Notification Amount Cap. Type Date Gains > $200? Coca-Cola Company"
    }
   ]
+ },
+ "20036879": {
+  "member": "Hon. Sheri Biggs",
+  "district": "SC03",
+  "filed": "2026-12-03",
+  "trades": []
+ },
+ "20037952": {
+  "member": "Hon. Harriet Hageman",
+  "district": "WY00",
+  "filed": "2026-12-03",
+  "trades": [
+   {
+    "ticker": "CSCO",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/24/2026",
+    "notified": "11/24/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Systems, Inc. - Common Stock S (partial) 11/24/2026 11/24/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "CVS",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/09/2026",
+    "notified": "11/09/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "CVS Health Corporation Common S 11/09/2026 11/09/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "LLY",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/17/2026",
+    "notified": "11/17/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Eli Lilly and Company Common Stock P 11/17/2026 11/17/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "LYB",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/24/2026",
+    "notified": "11/24/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "es NV S (partial) 11/24/2026 11/24/2026 $1,001 - $15,000 Ordinary Shares Class A"
+   },
+   {
+    "ticker": "MRVL",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/17/2026",
+    "notified": "11/17/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Marvell Technology, Inc. - Common S 11/17/2026 11/17/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "PEP",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/09/2026",
+    "notified": "11/09/2026",
+    "amount": "$15,001 - $50,000",
+    "name": "Pepsico, Inc."
+   },
+   {
+    "ticker": "PEP",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/09/2026",
+    "notified": "11/09/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Pepsico, Inc."
+   },
+   {
+    "ticker": "TGT",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/24/2026",
+    "notified": "11/24/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "rget Corporation Common Stock S (partial) 11/24/2026 11/24/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "UNP",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/24/2026",
+    "notified": "11/24/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ific Corporation Common S (partial) 11/24/2026 11/24/2026 $1,001 - $15,000 Stock"
+   }
+  ]
+ },
+ "20037958": {
+  "member": "Hon. Sam T. Liccardo",
+  "district": "CA16",
+  "filed": "2026-12-03",
+  "trades": []
+ },
+ "20037954": {
+  "member": "Hon. Max Miller",
+  "district": "OH07",
+  "filed": "2026-12-03",
+  "trades": []
+ },
+ "20037956": {
+  "member": "Hon. Thomas Suozzi",
+  "district": "NY03",
+  "filed": "2026-12-03",
+  "trades": []
  }
 }
