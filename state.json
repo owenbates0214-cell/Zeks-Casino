@@ -28,6 +28,7 @@
   "13d:0001493152-26-055182",
   "13d:0001493152-26-055310",
   "13d:0001493152-26-055311",
+  "13d:0001493152-26-055367",
   "13d:0001571469-26-000008",
   "13d:0001683168-26-009228",
   "13d:0001683168-26-009229",
@@ -732,6 +733,7 @@
   "news:10 Companies Hiring Quantum Computing Specialists - Built In",
   "news:3 Quantum Computing Stocks That Could Help Make You a Millionaire - The Globe and Mail",
   "news:AI Cryptography Threat Not Immediate or Widespread, U.S. Says - Bitcoin Foundation",
+  "news:Agentic AI & Accelerating Quantum Capabilities Make Post-Quantum Readiness an Immediate Imperative - GovCon Wire",
   "news:Analyst Price Targets Favor Rigetti Computing (NASDAQ: RGTI) Over IonQ (NYSE: IONQ) Despite Massive Commercial Revenue G",
   "news:Anthropic Plans Post Quantum Encryption Security Announcement - Demokratis.co.id",
   "news:Anthropic Preparing Announcement About Its Encryption Discovery - Futurism",
@@ -824,6 +826,7 @@
   "news:Is IonQ (NYSE:IONQ) Rally Reviving NYSE Quantum Stock Momentum? - Kalkine Media",
   "news:Is post-quantum cryptography still 'unhackable'? - Live Science",
   "news:Is the Defense Department really cutting 20% of its generals? - Defense One",
+  "news:Kevin Hassett Says November Jobs Report Doesn\u2019t Signal Weakness: It\u2019s 'What Full Employment Looks Like' - TradingView",
   "news:Melania Trump unveils 'America in Bloom' White House Christmas decorations - Reuters",
   "news:Microscopy in Extreme Conditions Unveils Hidden Quantum Behaviors - Newswise",
   "news:Microscopy in extreme conditions unveils hidden quantum behaviors | Newswise - Newswise",
@@ -921,6 +924,7 @@
   "news:Trump administration pushes federal shift to post-quantum cryptography over future AI cyber risks - Crypto Briefing",
   "news:U.S. Space Force Awards CSCO Contract to Eutelsat Network Solutions to Support Warrior Plans Initiative - GPS World",
   "news:UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
+  "news:US cyber officials urge faster upgrades to post-quantum security - Crypto Briefing",
   "news:US transport chief requests probe of contractor over air shutdown - Yahoo Finance UK",
   "news:Unusual Options Activity: IONQ, GOOGL and Others Attract Market Bets, IONQ V/OI Ratio Reaches 95.6 - Moomoo",
   "news:Victor Foulk CGI Federal Interview on Quantum, Cyber, R&D - ExecutiveBiz",
@@ -930,6 +934,7 @@
   "news:White House and NSA Say AI Isn\u2019t an Immediate Threat to Cryptography - Bitcoin Magazine",
   "news:White House and NSA Say AI Isn\u2019t an Immediate Threat to Cryptography - Cryptonews.net",
   "news:White House, NSA Say AI Poses No Immediate Threat to Encryption - BigGo Finance",
+  "news:Why Quantinuum Stock Surged 65% This Week - The Globe and Mail",
   "news:Why Rigetti (RGTI) Stock Is Surging Toward New Highs\u2014And Is It Buyable at $26? - TradingKey",
   "news:Why is the US government calling for a mandatory transition to Post-Quantum Cryptography for companies and organizations",
   "news:Will IONQ Stock Reach $100 Before 2030? What It Would Take and the Long-Term Case - MEXC",
@@ -984,6 +989,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-04T12:19:34-05:00",
- "13d_last": "2026-12-04T11:51:21-05:00"
+ "market_last": "2026-12-04T13:18:49-05:00",
+ "13d_last": "2026-12-04T13:11:20-05:00"
 }
