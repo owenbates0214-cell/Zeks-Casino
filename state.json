@@ -223,6 +223,7 @@
   "chart:BE:breaking:above:2026-12-01",
   "chart:BE:breaking:above:2026-12-02",
   "chart:BORR:RSI:70:2026-12-04",
+  "chart:BORR:RSI:71:2026-12-04",
   "chart:BORR:breaking:above:2026-12-01",
   "chart:BORR:breaking:above:2026-12-02",
   "chart:BORR:breaking:above:2026-12-03",
@@ -236,6 +237,7 @@
   "chart:CEF:MACD:bullish:2026-12-02",
   "chart:CSTM:MACD:bullish:2026-12-01",
   "chart:CTSO:MACD:bearish:2026-12-03",
+  "chart:CTSO:MACD:bearish:2026-12-04",
   "chart:CTSO:MACD:bullish:2026-12-01",
   "chart:CTSO:MACD:bullish:2026-12-02",
   "chart:CTSO:MACD:bullish:2026-12-03",
@@ -249,6 +251,7 @@
   "chart:ENLT:MACD:bullish:2026-12-01",
   "chart:ENLT:breaking:above:2026-12-02",
   "chart:ENLT:breaking:above:2026-12-03",
+  "chart:EVC:MACD:bearish:2026-12-04",
   "chart:EVC:MACD:bullish:2026-12-01",
   "chart:EVC:MACD:bullish:2026-12-02",
   "chart:FIVN:MACD:bullish:2026-12-02",
@@ -935,6 +938,7 @@
   "pol:fr:2026-24615",
   "pol:ptr:20035831:GOOGL:ST:11/03/2026",
   "pol:ptr:20037952:LLY:ST:11/17/2026",
+  "pr:A richer alphabet for the brain: Cogitat lays the foundation for scaling brain AI as it outperforms larger models at Neu",
   "pr:Advia Credit Union Cuts Call Abandonment by 74% and Frees Up Agents for High-Value Member Interactions with Five9 - Busi",
   "pr:Anglian Home Improvements Generates \u00a3610,000 in Additional Revenue with Five9 - Business Wire",
   "pr:Anthropic, PBC to Join the Nasdaq-100 Index\u00ae; Inclusion to Coincide with Annual December Reconstitution - GlobeNewswire",
@@ -975,6 +979,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-04T10:19:20-05:00",
+ "market_last": "2026-12-04T11:18:43-05:00",
  "13d_last": "2026-12-04T06:10:44-05:00"
 }
