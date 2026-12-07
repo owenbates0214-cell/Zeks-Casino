@@ -286,6 +286,7 @@
   "chart:MSTR:RSI:25:2026-12-04",
   "chart:MSTR:RSI:25:2026-12-07",
   "chart:MSTR:RSI:26:2026-12-04",
+  "chart:MSTR:RSI:26:2026-12-07",
   "chart:MSTR:RSI:27:2026-12-03",
   "chart:MSTR:RSI:27:2026-12-04",
   "chart:MSTR:RSI:28:2026-12-01",
@@ -318,6 +319,7 @@
   "chart:SU:MACD:bullish:2026-12-01",
   "chart:SU:MACD:bullish:2026-12-02",
   "chart:TEAM:RSI:30:2026-12-04",
+  "chart:TEAM:RSI:30:2026-12-07",
   "chart:TRX:MACD:bullish:2026-12-01",
   "chart:UPST:MACD:bullish:2026-12-01",
   "chart:UPST:MACD:bullish:2026-12-02",
@@ -768,6 +770,7 @@
   "move:ARQQ:2026-12-01:up",
   "move:ARQQ:2026-12-02:up",
   "move:ARQQ:2026-12-03:up",
+  "move:ARQQ:2026-12-07:down",
   "move:BE:2026-11-30:up",
   "move:BE:2026-12-01:up",
   "move:CAPR:2026-12-03:up",
@@ -947,6 +950,7 @@
   "news:Opinion | The NSA\u2019s quantum warning is a reason to innovate faster, not panic - The Washington Post",
   "news:Phasecraft Selected as Algorithms Partner for Six ProQure Companies - The Quantum Insider",
   "news:Planning for Quantum Insecurity - WSJ",
+  "news:Post-quantum cryptography and theoretical apocalypses - Inquirer Technology",
   "news:Post-quantum cryptography gains momentum following an NSA warning - Inspenet",
   "news:Project Eleven CEO Says the NSA Should Have Moved Its 2035 Quantum Deadline to 2028 - unchainedcrypto.com",
   "news:Q-Day Cometh: Time Running Out to Protect Classified Info from Quantum Decryption - National Defense Magazine",
@@ -1109,6 +1113,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-07T10:20:20-05:00",
+ "market_last": "2026-12-07T11:19:36-05:00",
  "13d_last": "2026-12-07T08:49:44-05:00"
 }

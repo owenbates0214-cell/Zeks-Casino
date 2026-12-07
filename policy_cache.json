@@ -2183,5 +2183,43 @@
   "district": "NY03",
   "filed": "2026-12-03",
   "trades": []
+ },
+ "20037960": {
+  "member": "Hon. Lloyd Doggett",
+  "district": "TX37",
+  "filed": "2026-12-04",
+  "trades": [
+   {
+    "ticker": "PG",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/16/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "n Date Notification Amount Cap. Type Date Gains > $200? Procter & Gamble Company"
+   }
+  ]
+ },
+ "20037961": {
+  "member": "Hon. Mike Kelly",
+  "district": "PA16",
+  "filed": "2026-12-04",
+  "trades": [
+   {
+    "ticker": "MCD",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/12/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "McDonald's Corporation Common S 11/12/2026 12/04/2026 $1,001 - $15,000 Stock"
+   }
+  ]
+ },
+ "20035057": {
+  "member": "Hon. Greg Steube",
+  "district": "FL17",
+  "filed": "2026-12-04",
+  "trades": []
  }
 }
