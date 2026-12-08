@@ -298,6 +298,7 @@
   "chart:HAUZ:MACD:bearish:2026-12-07",
   "chart:HAUZ:MACD:bullish:2026-12-04",
   "chart:HAUZ:MACD:bullish:2026-12-07",
+  "chart:HAUZ:MACD:bullish:2026-12-08",
   "chart:HPE:MACD:bullish:2026-12-01",
   "chart:INSW:breaking:above:2026-12-07",
   "chart:LAB:MACD:bearish:2026-12-03",
@@ -339,6 +340,7 @@
   "chart:SANA:breaking:above:2026-12-02",
   "chart:SANA:breaking:above:2026-12-03",
   "chart:SB:breaking:above:2026-12-07",
+  "chart:SB:breaking:above:2026-12-08",
   "chart:SHEL:MACD:bullish:2026-12-01",
   "chart:SHEL:MACD:bullish:2026-12-02",
   "chart:SMR:MACD:bullish:2026-12-01",
@@ -911,6 +913,7 @@
   "news:Broadband Breakfast on December 9, 2026 \u2013 Quantum Computing and AI - Broadband Breakfast",
   "news:Building Trust Infrastructure in the AI and Quantum Era - Summit Partners",
   "news:CPI | EU Eyes Quantum Takeover Curbs to Protect Strategic Assets - PYMNTS.com",
+  "news:California Quantum Computing Firm to Acquire Davidson - 256 Today",
   "news:Can IonQ Stock Double From Here? - Trefis",
   "news:Can Quantum Computing Steal Some of AI's Shine? - ARC Advisory Group",
   "news:Coinbase CEO Brian Armstrong Declares \u2018Code Red\u2019 on Post-Quantum Protections - Bitcoin Magazine",
@@ -1139,7 +1142,9 @@
   "news:UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
   "news:UK Government Backs Quantinuum\u2019s Trapped-ion Quantum Platform - Quantum Zeitgeist",
   "news:UK government awards $182m for quantum computing development - Yahoo Finance",
+  "news:UK quantum computing contracts to benefit Quantinuum, IQM and Infleqtion, says BTIG - TradingView",
   "news:US cyber officials urge faster upgrades to post-quantum security - Crypto Briefing",
+  "news:US in talks with Glencore, First Quantum to build copper smelter, FT reports - Kansas City Star",
   "news:US in talks with Glencore, First Quantum to build copper smelter, FT reports - Reuters",
   "news:US transport chief requests probe of contractor over air shutdown - Yahoo Finance UK",
   "news:Unusual Options Activity: IONQ, GOOGL and Others Attract Market Bets, IONQ V/OI Ratio Reaches 95.6 - Moomoo",
@@ -1237,6 +1242,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-08T12:19:18-05:00",
+ "market_last": "2026-12-08T13:20:22-05:00",
  "13d_last": "2026-12-08T12:14:41-05:00"
 }
