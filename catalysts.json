@@ -27342,6 +27342,27 @@
    "window_end": "2032-04-01",
    "window_start": "2032-04-01"
   },
+  "e8bba1f601d13e5a9cc192fa": {
+   "accepted_at": "2026-12-08T12:56:24.000Z",
+   "accession": "0000950157-26-001330",
+   "category": "merger_acquisition",
+   "certainty": "estimated",
+   "cik": 1331284,
+   "company": null,
+   "context": "Transaction with Eastern Pacific Shipping . .",
+   "date_text": "December 8, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "e8bba1f601d13e5a9cc192fa",
+   "precision": "day",
+   "quote": "On December 8, 2026, DHT Holdings, Inc. (the \"Company\") announced that it had completed the acquisition of all of the outstanding shares of ten wholly-owned subsidiaries of TankerInvest Ltd (\"TankerInvest\"), each of which has entered into a newbuild contract for the purchase of a very large crude carrier, in exchange for aggregate consideration consisting of 16,925,281 shares of the Company's common stock (the \"Common Stock\"), issued to Quantum Crude Tankers Ltd. (\"QCT\") (the \"Transaction\"), pursuant to a Share Purchase Agreement, dated as of December 7, 2026 (the \"Share Purchase Agreement\"...",
+   "retrieved_at": "2026-12-08T13:20:30+00:00",
+   "section": null,
+   "symbol": "DHT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm",
+   "window_end": "2026-12-08",
+   "window_start": "2026-12-08"
+  },
   "e8ebcbbf817e2b92294222bd": {
    "accepted_at": "2026-10-06T20:15:34.000Z",
    "accession": "0001308179-26-000423",
@@ -30899,6 +30920,11 @@
   "0000950157-26-001092": {
    "at": "2026-11-30T18:03:45+00:00",
    "events": 0,
+   "symbol": "DHT"
+  },
+  "0000950157-26-001330": {
+   "at": "2026-12-08T13:20:30+00:00",
+   "events": 1,
    "symbol": "DHT"
   },
   "0001012975-26-000482": {
