@@ -827,6 +827,7 @@
   "mkt:000176549626000023",
   "mkt:000176551826000008",
   "mkt:000177068626000012",
+  "mkt:000178320126000008",
   "mkt:000179403426000009",
   "mkt:000183368326000022",
   "mkt:000183368326000023",
@@ -1026,6 +1027,7 @@
   "news:NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research - The Block",
   "news:NSA\u2019s Post-Quantum Advisory Explained: Six Actions and a Practical Plan for 2027 - Technology Org",
   "news:NSA\u2019s cryptography warning a \u2018strategic call to arms\u2019 - Federal News Network",
+  "news:NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work - U.S. Nat",
   "news:NVIDIA Backs ARPA-H Medical Robotics, DOE Fusion & Quantum Goals - ExecutiveBiz",
   "news:NVIDIA Demonstrates Groq 3 LPX Quantum Error Correction Decoding and Expands Ecosystem Partnerships at GTC D.C. - Quantu",
   "news:NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing - The Quantum Insider",
@@ -1132,6 +1134,7 @@
   "news:Trump Weighs Nvidia Stock (NVDA) Stake After Taking Equity in Intel, GlobalFoundries Alongside Rigetti and D-Wave - TipR",
   "news:Trump administration pushes federal shift to post-quantum cryptography over future AI cyber risks - Crypto Briefing",
   "news:U.S. Space Force Awards CSCO Contract to Eutelsat Network Solutions to Support Warrior Plans Initiative - GPS World",
+  "news:U.S. is said to be in talks with Glencore, First Quantum on Alabama copper smelter - Quartz",
   "news:U.S. reportedly in talks with Glencore, First Quantum to build copper smelter - The Globe and Mail",
   "news:UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
   "news:UK Government Backs Quantinuum\u2019s Trapped-ion Quantum Platform - Quantum Zeitgeist",
@@ -1234,6 +1237,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-08T11:19:51-05:00",
- "13d_last": "2026-12-08T10:36:36-05:00"
+ "market_last": "2026-12-08T12:19:18-05:00",
+ "13d_last": "2026-12-08T12:14:41-05:00"
 }
