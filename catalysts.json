@@ -9072,6 +9072,27 @@
    "window_end": "2028-06-30",
    "window_start": "2028-06-01"
   },
+  "4e77c1126cac8b81b5f34ae6": {
+   "accepted_at": "2026-12-08T21:35:43.000Z",
+   "accession": "0001213900-26-127701",
+   "category": "shareholder_meeting",
+   "certainty": "inferred",
+   "cik": 1529113,
+   "company": null,
+   "context": "Mr.",
+   "date_text": "December 18, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "4e77c1126cac8b81b5f34ae6",
+   "precision": "day",
+   "quote": "Schneiderman will serve until the Company's 2026 annual meeting of stockholders, scheduled to be held on December 18, 2026, and until his successor has been duly elected and qualified, or until his earlier death, resignation, retirement, disqualification or removal.",
+   "retrieved_at": "2026-12-08T22:22:20+00:00",
+   "section": null,
+   "symbol": "XTIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026127701/ea0314775-8k_xtiaero.htm",
+   "window_end": "2026-12-18",
+   "window_start": "2026-12-18"
+  },
   "4e7906f4139d20ce08025644": {
    "accepted_at": "2026-08-04T20:05:48.000Z",
    "accession": "0001628280-26-052535",
@@ -33963,6 +33984,11 @@
    "at": "2026-12-08T14:20:53+00:00",
    "events": 0,
    "symbol": "QUBT"
+  },
+  "0001213900-26-127701": {
+   "at": "2026-12-08T22:22:20+00:00",
+   "events": 1,
+   "symbol": "XTIA"
   },
   "0001308179-26-000423": {
    "at": "2026-11-30T18:03:55+00:00",
