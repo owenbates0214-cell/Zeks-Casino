@@ -746,6 +746,7 @@
   "level:PWCM:below:0.38:2026-12-08",
   "mkt:000035464726000126",
   "mkt:000089914026001416",
+  "mkt:000090266426004782",
   "mkt:000090613126000006",
   "mkt:000091957426008286",
   "mkt:000091957426008314",
@@ -757,6 +758,7 @@
   "mkt:000094154226000007",
   "mkt:000101297526001130",
   "mkt:000101297526001142",
+  "mkt:000101359426001252",
   "mkt:000104543426000011",
   "mkt:000104826826000202",
   "mkt:000110465926132815",
@@ -765,6 +767,7 @@
   "mkt:000110465926134824",
   "mkt:000110465926134888",
   "mkt:000110465926135620",
+  "mkt:000110465926135655",
   "mkt:000118268426000027",
   "mkt:000119312526480448",
   "mkt:000119312526482201",
@@ -895,6 +898,7 @@
   "move:SANA:2026-12-01:up",
   "move:SLS:2026-12-01:up",
   "move:XNDU:2026-12-01:up",
+  "news:$100M-revenue Alabama contractor set for California acquisition - The Business Journals",
   "news:$64M For Nord Quantique As Canada Backs Quantum Ambition - Quantum Zeitgeist",
   "news:'A Quarter Late Is Catastrophic and Existential,' Says IonQ CEO Niccolo de Masi. The Stock Is Up 27% in a Week. Here's W",
   "news:'Do not ignore this': AI giants urge organizations to urgently adopt post-quantum cryptography | CBC News - CBC",
@@ -1111,6 +1115,7 @@
   "news:Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027? - TradingView",
   "news:Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027? - Yahoo Finance",
   "news:Quantum Computing Inc. launches Dirac-3S quantum optimization machine - scanx.trade",
+  "news:Quantum Computing Pioneer D-Wave Buying Defense Contractor Davidson - Forbes",
   "news:Quantum Computing Stocks 2026: IonQ, D-Wave, Rigetti Guide - Intellectia AI",
   "news:Quantum Computing Stocks Are Wildly Volatile, and 2 Companies Deserve Close Attention - NAI500",
   "news:Quantum Computing's Quarter: Fast Growth From a Small Base, While Classical Accelerators Take the Money - Live Trading N",
@@ -1271,6 +1276,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-08T17:19:20-05:00",
+ "market_last": "2026-12-08T18:16:36-05:00",
  "13d_last": "2026-12-08T17:14:42-05:00"
 }
