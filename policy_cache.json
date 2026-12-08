@@ -2221,5 +2221,37 @@
   "district": "FL17",
   "filed": "2026-12-04",
   "trades": []
+ },
+ "20037942": {
+  "member": "Hon. Daniel Goldman",
+  "district": "NY10",
+  "filed": "2026-12-07",
+  "trades": [
+   {
+    "ticker": "TBLA",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/16/2026",
+    "notified": "12/02/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "200? Taboola.com Ltd. - Ordinary Shares S 11/16/2026 12/02/2026 $1,001 - $15,000"
+   }
+  ]
+ },
+ "20037987": {
+  "member": "Hon. Carol Devine Miller",
+  "district": "WV01",
+  "filed": "2026-12-07",
+  "trades": [
+   {
+    "ticker": "EOG",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/02/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Resources, Inc. Common Stock S (partial) 11/02/2026 12/01/2026 $1,001 - $15,000"
+   }
+  ]
  }
 }
