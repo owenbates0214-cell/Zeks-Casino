@@ -260,7 +260,7 @@ def score_insiders(rows, cfg):
     for b in buys:
         flags = ["open-market BUY"]
         if b["value"] >= cfg.get("big_buy_usd", 100_000): flags.append(f"large (${b['value']:,.0f})")
-        if len(by_ticker[b["ticker"]]) >= 2: flags.append(f"CLUSTER: {len(by_ticker[b['ticker']])} insiders buying")
+        if len(by_ticker[b["ticker"]]) >= 2: flags.append(f"CLUSTER: {len(by_ticker[b['ticker']])} different insiders bought in the lookback window")
         if any(k in b["role"].upper() for k in ("CEO", "CFO", "CHIEF", "PRESIDENT")): flags.append("C-suite")
         if b["planned"]: flags.append("10b5-1 planned (less signal)")
         alerts.append((b, flags))
