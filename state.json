@@ -789,6 +789,7 @@
   "mkt:000119312526488362",
   "mkt:000119312526489991",
   "mkt:000119312526490050",
+  "mkt:000119312526491201",
   "mkt:000121390026124971",
   "mkt:000121390026125461",
   "mkt:000121390026126134",
@@ -930,6 +931,7 @@
   "news:Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum Hardware Development - The Quantum Insider",
   "news:Atom Computing Expands Boulder Facilities with $200 Million Investment - The Quantum Insider",
   "news:Atom Computing Expands Boulder Operations with $200 Million Facility and Workforce Investment - Quantum Computing Report",
+  "news:Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation - The Quantum Insider",
   "news:Auburn physics students take on new questions in quantum materials and fusion - Auburn University",
   "news:Aviatrix Hires Lobbyists as Federal Cloud Security Rules Evolve - Legis1",
   "news:Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon - The Quantum Insider",
@@ -958,6 +960,7 @@
   "news:D-Wave Quantum Stock Forecast: Can the AT&T Deal Justify QBTS' $7 Billion Valuation? - TradingKey",
   "news:D-Wave Quantum Stock Is Surging Thursday: What's Going On? - TradingView",
   "news:D-Wave Quantum stock jumps 13% after NSA flags AI threat to encryption - Crypto Briefing",
+  "news:D-Wave To Acquire Davidson Technologies - Quantum Zeitgeist",
   "news:D-Wave moves deeper into defense with acquisition of $100M contractor - The Business Journals",
   "news:D-Wave to Acquire Davidson Technologies to Expand Government and Defense Business - citybiz",
   "news:D-Wave to buy defense contractor Davidson to push quantum into government - MLQ.ai",
@@ -1200,6 +1203,7 @@
   "news:Will IONQ Stock Reach $100 Before 2030? What It Would Take and the Long-Term Case - MEXC",
   "news:Xanadu (NASDAQ:XNDU) and Infleqtion (NYSE:INFQ) Join a Rally in Quantum and Next-Generation Technology Stocks - Kalkine",
   "news:[PRNewswire] Quantinuum Joins UBS Tech and AI Conference - Yonhap News Agency",
+  "news:\u2018The World\u2019s Most Capable Quantum Systems,\u2019 Says IonQ CEO Niccolo de Masi. The Stock Has Jumped 17% in a Week. Here\u2019s Wh",
   "pol:award:AMRC:CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900:2026-11-30",
   "pol:fr:2026-24421",
   "pol:fr:2026-24498",
@@ -1276,6 +1280,6 @@
   "pr:WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - PR Newswire",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-08T18:16:36-05:00",
- "13d_last": "2026-12-08T17:14:42-05:00"
+ "market_last": "2026-12-08T19:19:35-05:00",
+ "13d_last": "2026-12-08T17:53:35-05:00"
 }
