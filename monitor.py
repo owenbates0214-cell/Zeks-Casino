@@ -103,6 +103,50 @@ def vs_insider(ticker, paid):
     return f" — now ${now:,.2f} ({(ratio - 1) * 100:+.1f}% vs insider)"
 
 
+MOVE_STEPS = (8, 15, 25, 40)  # % thresholds; a bigger step re-alerts the same day
+
+
+def live_move(ticker):
+    """Latest trade incl. pre-market / after-hours vs the right reference close (Yahoo chart, 5-min bars).
+
+    Regular hours: vs previous close.  After hours: vs today's close.  Pre-market: vs the last close.
+    Returns dict(session, last, ref, pct, hi, lo, ts) or None.
+    """
+    q = urllib.parse.quote(ticker)
+    d = None
+    for attempt in range(3):  # Yahoo rate-limits bursts; back off and retry
+        d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{q}?range=1d&interval=5m&includePrePost=true")
+        if d and d.get("chart", {}).get("result"):
+            break
+        time.sleep(1.5 * (attempt + 1))
+    try:
+        r = d["chart"]["result"][0]
+        m = r["meta"]
+        bars = [(t, c) for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c]
+    except Exception:
+        return None
+    if not bars:
+        return None
+    ts, last = bars[-1]
+    reg = (m.get("currentTradingPeriod") or {}).get("regular") or {}
+    start, end = reg.get("start", 0), reg.get("end", 0)
+    close_today = m.get("regularMarketPrice")
+    prev = m.get("chartPreviousClose") or m.get("previousClose")
+    if m.get("instrumentType") == "CRYPTOCURRENCY":
+        session, ref = "24h", prev
+    elif ts >= end and end:
+        session, ref = "after-hours", close_today
+    elif ts < start:
+        session, ref = "pre-market", close_today
+    else:
+        session, ref = "regular", prev
+    if not ref:
+        return None
+    sess = [c for t, c in bars if (t >= end if session == "after-hours" else t < start if session == "pre-market" else True)]
+    return {"session": session, "last": last, "ref": ref, "pct": (last / ref - 1) * 100,
+            "hi": max(sess or [last]), "lo": min(sess or [last]), "ts": ts}
+
+
 def tech(ticker):
     tag = indicators.short_tag(indicators.indicators_for(ticker))
     return f" — {tag}" if tag else ""
@@ -696,6 +740,38 @@ def main():
             shown_pr += 1
             lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{t}** {n['title'][:170]} ({n['date']}) [link]({n['link']})")
     if not shown_pr and not args.new_only:
+        lines.append("- none")
+
+    # ---- Big moves incl. pre-market / after-hours on every watched name (news often lands after the 4 PM close) ----
+    lines += ["", f"## Big moves on watched names incl. pre-market / after-hours (≥{MOVE_STEPS[0]}%)"]
+    from concurrent.futures import ThreadPoolExecutor
+    watched_all = sorted(set(tickers) | set(cfg.get("chart_watch", [])) | set(cfg.get("price_alerts", {}))
+                         | set(cfg.get("move_watch_extra", [])))
+    with ThreadPoolExecutor(3) as ex:
+        moves = dict(zip(watched_all, ex.map(live_move, watched_all)))
+    shown_mv = 0
+    for t, mv in sorted(moves.items(), key=lambda kv: -abs(kv[1]["pct"]) if kv[1] else 0):
+        if not mv or abs(mv["pct"]) < MOVE_STEPS[0]:
+            continue
+        step = max(s for s in MOVE_STEPS if abs(mv["pct"]) >= s)
+        day = datetime.fromtimestamp(mv["ts"], ZoneInfo("America/New_York")).date()
+        key = f"move:{t}:{day}:{mv['session']}:{'up' if mv['pct'] > 0 else 'down'}:{step}"
+        is_new = key not in seen
+        seen.add(key)
+        if args.new_only and not is_new:
+            continue
+        new_count += is_new
+        shown_mv += 1
+        lv = cfg.get("price_alerts", {}).get(t, {})
+        hits = [f"{k} your ${lv[k]:,} level" for k in ("above", "below")
+                if lv.get(k) is not None and ((k == "above" and mv["last"] >= lv[k]) or (k == "below" and mv["last"] <= lv[k]))]
+        ref_name = {"after-hours": "today's close", "pre-market": "last close", "regular": "previous close",
+                    "24h": "UTC-day open"}[mv["session"]]
+        lines.append(f"- {'🆕 ' if is_new else ''}⭐ **{t}** {mv['session']} ${mv['last']:,.4g} "
+                     f"({mv['pct']:+.1f}% vs {ref_name} ${mv['ref']:,.4g}; session range ${mv['lo']:,.4g}-${mv['hi']:,.4g})"
+                     + (f" — {', '.join(hits)}" if hits else "")
+                     + (" — thin extended-hours trading, can reverse at the open" if mv["session"] in ("after-hours", "pre-market") else ""))
+    if not shown_mv and not args.new_only:
         lines.append("- none")
 
     # ---- Chart watch: live price levels (watchlist.json "price_alerts") + daily chart signals on chart_watch names ----

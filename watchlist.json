@@ -426,5 +426,11 @@
     "MSTR": "",
     "GOOG": "",
     "GOOGL": "Alphabet"
-  }
+  },
+  "move_watch_extra": [
+    "BTC-USD",
+    "IBIT",
+    "TRLN",
+    "AMZN"
+  ]
 }
