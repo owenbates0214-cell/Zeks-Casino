@@ -2253,5 +2253,214 @@
     "name": " Resources, Inc. Common Stock S (partial) 11/02/2026 12/01/2026 $1,001 - $15,000"
    }
   ]
+ },
+ "20037975": {
+  "member": "Hon. Steve Cohen",
+  "district": "TN09",
+  "filed": "2026-12-08",
+  "trades": []
+ },
+ "20037974": {
+  "member": "Hon. John J Mr McGuire",
+  "district": "VA05",
+  "filed": "2026-12-08",
+  "trades": [
+   {
+    "ticker": "AMZN",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "200? SP Amazon.com, Inc. - Common Stock P 11/20/2026 12/04/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "AVGO",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/12/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Broadcom Inc. - Common Stock P 11/12/2026 12/04/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "MU",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/12/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Micron Technology, Inc. - Common P 11/12/2026 12/04/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "MSFT",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Microsoft Corporation - Common P 11/20/2026 12/04/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "NVDA",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/12/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "IA Corporation - Common Stock S (partial) 11/12/2026 12/04/2026 $1,001 - $15,000"
+   }
+  ]
+ },
+ "20037940": {
+  "member": "Hon. Maria Elvira Salazar",
+  "district": "FL27",
+  "filed": "2026-12-08",
+  "trades": [
+   {
+    "ticker": "AMZN",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Account Amazon.com, Inc. - Common Stock P 11/05/2026 12/01/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "AMZN",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Account Amazon.com, Inc. - Common Stock P 11/05/2026 12/01/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "BEP",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/30/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Partners L.P. P 11/30/2026 12/01/2026 $1,001 - $15,000 Limited Partnership Units"
+   },
+   {
+    "ticker": "GLW",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/30/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ing Incorporated Common Stock S (partial) 11/30/2026 12/01/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "GEHC",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "thCare Technologies Inc. - P 11/05/2026 12/01/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "GEHC",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "thCare Technologies Inc. - P 11/05/2026 12/01/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "MRVL",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/11/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Marvell Technology, Inc. - Common P 11/11/2026 12/01/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "META",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Platforms, Inc. - Class A P 11/05/2026 12/01/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "META",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/30/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Platforms, Inc. - Class A P 11/30/2026 12/01/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "MSFT",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "nt Microsoft Corporation - Common P 11/05/2026 12/01/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "NVDA",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/10/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "count NVIDIA Corporation - Common Stock P 11/10/2026 12/01/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "NVDA",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/10/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "$200? NVIDIA Corporation - Common Stock P 11/10/2026 12/01/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "NVDA",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/30/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "count NVIDIA Corporation - Common Stock P 11/30/2026 12/01/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "PFE",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "New S O : UBS Brokerage Account Pfizer, Inc. Common Stock"
+   },
+   {
+    "ticker": "PFE",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "New S O : UBS IRA Account Pfizer, Inc. Common Stock"
+   },
+   {
+    "ticker": "GWW",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/05/2026",
+    "notified": "12/01/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ccount W.W. Grainger, Inc. Common Stock P 11/05/2026 12/01/2026 $1,001 - $15,000"
+   }
+  ]
  }
 }
