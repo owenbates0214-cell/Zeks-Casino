@@ -56,6 +56,7 @@
   "13d:0001829126-26-012888",
   "13d:0001829126-26-012896",
   "13d:0001856879-26-000004",
+  "13d:0002005138-26-000015",
   "13d:0002163488-26-000002",
   "award:CONT_AWD_FA875123F0083_9700_FA875123D0001_9700:432400.0",
   "award:CONT_AWD_FA875124F0022_9700_FA875123D0001_9700:438980.0",
@@ -375,6 +376,7 @@
   "chart:UPST:MACD:bullish:2026-12-01",
   "chart:UPST:MACD:bullish:2026-12-02",
   "chart:URG:MACD:bullish:2026-12-01",
+  "chart:URG:RSI:25:2026-12-09",
   "chart:URG:RSI:26:2026-12-08",
   "chart:URG:RSI:26:2026-12-09",
   "chart:URG:RSI:27:2026-12-08",
@@ -384,6 +386,7 @@
   "chart:URG:RSI:30:2026-12-07",
   "chart:URG:breaking:below:2026-12-07",
   "chart:URG:breaking:below:2026-12-08",
+  "chart:URG:breaking:below:2026-12-09",
   "chart:WRD:MACD:bullish:2026-12-03",
   "chart:WRD:MACD:bullish:2026-12-04",
   "drug:NDA204684:9:20261102",
@@ -983,6 +986,7 @@
   "news:CrowdStrike, Rigetti, IonQ and D-Wave Stocks Soar as Tech Companies Back New Cybersecurity Standards - TradingView",
   "news:Crypto market crashes below $2 trillion as Anthropic research fuels quantum fears - TradingView",
   "news:Cryptographers form review group in the midst of rumors over encryption discoveries - CyberScoop",
+  "news:Cyber auditor sues Pentagon over pause on CMMC audit requirements - Nextgov/FCW",
   "news:Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades - TradingView",
   "news:D-Wave (QBTS) agrees to buy Davidson Technologies - Mugglehead Investment Magazine",
   "news:D-Wave Quantum (NYSE: QBTS) Stock Trades At 270 Times Sales With A Single University Contract As Its Clearest Near-Term ",
@@ -1025,6 +1029,7 @@
   "news:Here's How D-Wave Deepens Its Presence in the US Defense Ecosystem - The Globe and Mail",
   "news:Here's How D-Wave Deepens Its Presence in the US Defense Ecosystem - TradingView",
   "news:Here's How QBTS' Revenue Volatility and Enterprise Pipeline Influence Growth - TradingView",
+  "news:IBM (IBM) Joined A $40 Million Quantum Drug Design Program - Yahoo Finance",
   "news:IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today - Yahoo Fina",
   "news:IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A \u2018Real Moment For IBM\u2019 - Tradin",
   "news:IBM advances to Stage C of DARPA\u2019s quantum benchmarking program - Crypto Briefing",
@@ -1262,6 +1267,7 @@
   "news:Why is the US government calling for a mandatory transition to Post-Quantum Cryptography for companies and organizations",
   "news:Will IONQ Stock Reach $100 Before 2030? What It Would Take and the Long-Term Case - MEXC",
   "news:Xanadu (NASDAQ:XNDU) and Infleqtion (NYSE:INFQ) Join a Rally in Quantum and Next-Generation Technology Stocks - Kalkine",
+  "news:Zapata Survey Puts Enterprise Quantum Computing Adoption at 54%, Up From 32% in 2022 - HPCwire",
   "news:[PRNewswire] Quantinuum Joins UBS Tech and AI Conference - Yonhap News Agency",
   "news:\u00a314M ProQure Project Gains Neutral Atom Quantum Boost - Quantum Zeitgeist",
   "news:\u2018The World\u2019s Most Capable Quantum Systems,\u2019 Says IonQ CEO Niccolo de Masi. The Stock Has Jumped 17% in a Week. Here\u2019s Wh",
@@ -1351,6 +1357,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-09T13:17:38-05:00",
- "13d_last": "2026-12-09T09:03:02-05:00"
+ "market_last": "2026-12-09T14:15:38-05:00",
+ "13d_last": "2026-12-09T13:43:46-05:00"
 }
