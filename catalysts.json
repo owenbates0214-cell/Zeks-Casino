@@ -15897,6 +15897,27 @@
    "window_end": "2034-11-30",
    "window_start": "2034-11-01"
   },
+  "8873b100a9dea996dfafbe98": {
+   "accepted_at": "2026-12-09T21:39:34.000Z",
+   "accession": "0001045810-26-000100",
+   "category": "contract",
+   "certainty": "estimated",
+   "cik": 1045810,
+   "company": null,
+   "context": "Huang's reinstatement as the Company's President and Chief Executive Officer, the Committee determined, and Mr.",
+   "date_text": "March 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "8873b100a9dea996dfafbe98",
+   "precision": "month",
+   "quote": "Huang agreed, to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions), and that he will not participate in any cash incentive plan, through the end of the Company's fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027. . . .",
+   "retrieved_at": "2026-12-09T22:23:27+00:00",
+   "section": "Item 5.02",
+   "symbol": "NVDA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "window_end": "2027-03-31",
+   "window_start": "2027-03-01"
+  },
   "88b47419367b22e8b63f2431": {
    "accepted_at": "2026-08-24T13:25:30.000Z",
    "accession": "0001104659-26-100071",
@@ -22029,6 +22050,27 @@
    "window_end": "2026-09-10",
    "window_start": "2026-09-10"
   },
+  "b849ba0f6a8fbf5ed554ecf3": {
+   "accepted_at": "2026-12-09T21:41:29.000Z",
+   "accession": "0001045810-26-000101",
+   "category": "listing_compliance",
+   "certainty": "estimated",
+   "cik": 1045810,
+   "company": null,
+   "context": "On December 3, 2026, Mr.",
+   "date_text": "December 10, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "b849ba0f6a8fbf5ed554ecf3",
+   "precision": "day",
+   "quote": "Huang testified at a public hearing conducted by the U.S. Senate Committee on Banking, Housing, and Urban Affairs on these matters and on December 10, 2026, Mr.",
+   "retrieved_at": "2026-12-09T22:23:27+00:00",
+   "section": "Risk Factors",
+   "symbol": "NVDA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "window_end": "2026-12-10",
+   "window_start": "2026-12-10"
+  },
   "b88ff43a98e0f37bd24e53d8": {
    "accepted_at": "2026-11-13T21:10:48.000Z",
    "accession": "0002089271-26-000035",
@@ -26186,6 +26228,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2089271/000119312526302021/d132076d424b3.htm",
    "window_end": "2045-09-16",
    "window_start": "2045-09-16"
+  },
+  "daded7d119a08ff9d2ece66d": {
+   "accepted_at": "2026-12-09T21:41:29.000Z",
+   "accession": "0001045810-26-000101",
+   "category": "production",
+   "certainty": "estimated",
+   "cik": 1045810,
+   "company": null,
+   "context": "We sell our products internationally, and we also have operations and conduct business internationally.",
+   "date_text": "the third quarter of fiscal year 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "10-Q",
+   "id": "daded7d119a08ff9d2ece66d",
+   "precision": "quarter",
+   "quote": "Our semiconductor wafers are manufactured, assembled, tested and packaged by third parties located outside of the United States, and we generated 37% of our revenue in the third quarter of fiscal year 2027 from sales outside the United States.",
+   "retrieved_at": "2026-12-09T22:23:27+00:00",
+   "section": "risk factors",
+   "symbol": "NVDA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "window_end": "2027-09-30",
+   "window_start": "2027-07-01"
   },
   "db06eb114d4fd9f2fcd17cb3": {
    "accepted_at": "2026-11-09T22:05:44.000Z",
@@ -31310,6 +31373,16 @@
    "events": 0,
    "symbol": "NVDA"
   },
+  "0001045810-26-000100": {
+   "at": "2026-12-09T22:23:27+00:00",
+   "events": 1,
+   "symbol": "NVDA"
+  },
+  "0001045810-26-000101": {
+   "at": "2026-12-09T22:23:27+00:00",
+   "events": 2,
+   "symbol": "NVDA"
+  },
   "0001062993-26-005216": {
    "at": "2026-11-30T18:03:53+00:00",
    "events": 0,
@@ -34009,6 +34082,11 @@
    "at": "2026-12-08T22:22:20+00:00",
    "events": 1,
    "symbol": "XTIA"
+  },
+  "0001213900-26-128070": {
+   "at": "2026-12-09T22:23:25+00:00",
+   "events": 0,
+   "symbol": "LAES"
   },
   "0001308179-26-000423": {
    "at": "2026-11-30T18:03:55+00:00",
