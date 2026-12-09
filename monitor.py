@@ -755,8 +755,10 @@ def main():
             continue
         step = max(s for s in MOVE_STEPS if abs(mv["pct"]) >= s)
         day = datetime.fromtimestamp(mv["ts"], ZoneInfo("America/New_York")).date()
-        key = f"move:{t}:{day}:{mv['session']}:{'up' if mv['pct'] > 0 else 'down'}:{step}"
-        is_new = key not in seen
+        base = f"move:{t}:{day}:{mv['session']}:{'up' if mv['pct'] > 0 else 'down'}"
+        key = f"{base}:{step}"
+        # new only if this step is higher than any step already alerted (a fade from 25% to 24% is not news)
+        is_new = not any(f"{base}:{s}" in seen for s in MOVE_STEPS if s >= step)
         seen.add(key)
         if args.new_only and not is_new:
             continue

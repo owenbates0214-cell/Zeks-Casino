@@ -512,6 +512,7 @@
   "f4:0001213900-26-124035:Kiai Parsa:2026-11-23:20674.0:11.9897",
   "f4:0001213900-26-124035:Kiai Parsa:2026-11-23:613.0:11.9897",
   "f4:0001213900-26-125075:ORNSTEIN JONATHAN G:2026-11-25:5000.0:0.72",
+  "f4:0001213900-26-128096:ORNSTEIN JONATHAN G:2026-12-07:5000.0:0.68",
   "f4:0001221820-26-000005:LIDDELL CHRISTOPHER P:2026-11-20:18072.0:83.0",
   "f4:0001221820-26-000005:LIDDELL CHRISTOPHER P:2026-11-20:24096.0:83.0",
   "f4:0001242648-26-000059:Pokorny Michael:2026-11-23:26016.0:90.9904",
@@ -943,6 +944,7 @@
   "move:LAES:2026-12-03:up",
   "move:LAES:2026-12-07:up",
   "move:LAES:2026-12-08:down",
+  "move:LAES:2026-12-09:after-hours:up:15",
   "move:LAES:2026-12-09:after-hours:up:25",
   "move:NANO:2026-12-03:up",
   "move:PWCM:2026-11-30:up",
@@ -1390,6 +1392,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-09T17:58:04-05:00",
+ "market_last": "2026-12-09T18:18:24-05:00",
  "13d_last": "2026-12-09T17:46:22-05:00"
 }
