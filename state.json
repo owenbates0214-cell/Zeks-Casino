@@ -601,6 +601,7 @@
   "f4:0001510281-26-000515:Saba Capital Management, L.P.:2026-12-04:12295.0:20.57",
   "f4:0001510281-26-000520:Saba Capital Management, L.P.:2026-12-07:7185.0:20.31",
   "f4:0001510281-26-000524:Saba Capital Management, L.P.:2026-12-08:15386.0:20.17",
+  "f4:0001510281-26-000528:Saba Capital Management, L.P.:2026-12-09:13659.0:20.12",
   "f4:0001563411-26-000202:Deslarzes Jean-Christophe:2026-11-02:1800.0:23.41",
   "f4:0001628280-26-075382:Troim Tor Olav:2026-11-20:9000000.0:3.3835",
   "f4:0001628280-26-075614:Rosin Brian J:2026-11-20:30000.0:10.14",
@@ -885,6 +886,7 @@
   "mkt:000119312526492035",
   "mkt:000119312526492627",
   "mkt:000119312526493222",
+  "mkt:000119312526493482",
   "mkt:000121390026124971",
   "mkt:000121390026125461",
   "mkt:000121390026126134",
@@ -930,7 +932,9 @@
   "mkt:000151028126000515",
   "mkt:000151028126000524",
   "mkt:000151028126000525",
+  "mkt:000151028126000528",
   "mkt:000155359926000004",
+  "mkt:000157596526000077",
   "mkt:000161071726000485",
   "mkt:000162828026076150",
   "mkt:000162828026076221",
@@ -1183,6 +1187,7 @@
   "news:Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quant",
   "news:Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center - HPCwire",
   "news:Infleqtion wins $18M U.K. contract to develop quantum compute (INFQ:NYSE) - Seeking Alpha",
+  "news:Infleqtion, Inc. (INFQ) stock price, news, quote and history - Yahoo Finance Singapore",
   "news:Infleqtion, Inc. (INFQ) stock price, news, quote and history - Yahoo Finance UK",
   "news:IonQ & C-DAC Sign MoU to Expand Quantum Access via Qniverse - IonQ",
   "news:IonQ & Oxford Firms To Build UK\u2019s First Fault-tolerant Quantum Computer - Quantum Zeitgeist",
@@ -1530,6 +1535,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-10T17:18:07-05:00",
+ "market_last": "2026-12-10T18:21:09-05:00",
  "13d_last": "2026-12-10T16:35:03-05:00"
 }
