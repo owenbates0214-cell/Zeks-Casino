@@ -1,5 +1,6 @@
 {
  "seen": [
+  "13d:0000895345-26-000519",
   "13d:0000905148-26-005276",
   "13d:0000919574-26-008372",
   "13d:0000919574-26-008374",
@@ -1102,6 +1103,7 @@
   "news:Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon - The Quantum Insider",
   "news:Beacon Photonics Raises $20M to Deliver Chip-Scale Laser Systems on Silicon - HPCwire",
   "news:Beacon Photonics emerges from stealth with foundry-made chipscale lasers - Laser Focus World",
+  "news:Big step forward for quantum sensing: A surface qubit - EurekAlert!",
   "news:Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations - TradingVie",
   "news:Bitcoin crashes below $48,000 for the first time since February 2024 - TradingView",
   "news:Bitcoin falls below $50,000 amid AI and quantum computing concerns - Chosunbiz",
@@ -1181,7 +1183,9 @@
   "news:IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today - Yahoo Fina",
   "news:IBM Projects Annual Revenue Potential of $30 Billion Within a Decade - The Quantum Insider",
   "news:IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A \u2018Real Moment For IBM\u2019 - Tradin",
+  "news:IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade - Investin",
   "news:IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade - TMCnet",
+  "news:IBM Targets $30bn Quantum Revenue Within a Decade - Technology Magazine",
   "news:IBM advances to Stage C of DARPA\u2019s quantum benchmarking program - Crypto Briefing",
   "news:IBM is projecting $30 billion in annual quantum revenue potential within a decade - Quartz",
   "news:IBM projects $30 billion in annual quantum revenue potential within a decade - CASRAI",
@@ -1569,6 +1573,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-11T07:04:27-05:00",
- "13d_last": "2026-12-11T06:39:59-05:00"
+ "market_last": "2026-12-11T08:18:00-05:00",
+ "13d_last": "2026-12-11T08:00:38-05:00"
 }
