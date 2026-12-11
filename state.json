@@ -395,6 +395,7 @@
   "chart:SMR:RSI:29:2026-12-09",
   "chart:SMR:RSI:30:2026-12-08",
   "chart:SMR:RSI:30:2026-12-09",
+  "chart:SMR:RSI:30:2026-12-10",
   "chart:SMR:breaking:below:2026-12-10",
   "chart:SU:MACD:bullish:2026-12-01",
   "chart:SU:MACD:bullish:2026-12-02",
@@ -1129,6 +1130,7 @@
   "news:D-Wave Quantum agrees to acquire defense specialist - Washington Technology",
   "news:D-Wave Quantum stock jumps 13% after NSA flags AI threat to encryption - Crypto Briefing",
   "news:D-Wave Quantum vs. Rigetti Computing: Which Quantum Computing Stock Is a Better Buy for 2027? - Nasdaq",
+  "news:D-Wave Quantum vs. Rigetti Computing: Which Quantum Computing Stock Is a Better Buy for 2027? - The Globe and Mail",
   "news:D-Wave To Acquire Davidson Technologies - Quantum Zeitgeist",
   "news:D-Wave moves deeper into defense with acquisition of $100M contractor - The Business Journals",
   "news:D-Wave to Acquire Davidson Technologies to Expand Government and Defense Business - citybiz",
@@ -1170,6 +1172,7 @@
   "news:IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today - Yahoo Fina",
   "news:IBM Projects Annual Revenue Potential of $30 Billion Within a Decade - The Quantum Insider",
   "news:IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A \u2018Real Moment For IBM\u2019 - Tradin",
+  "news:IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade - TMCnet",
   "news:IBM advances to Stage C of DARPA\u2019s quantum benchmarking program - Crypto Briefing",
   "news:IBM is projecting $30 billion in annual quantum revenue potential within a decade - Quartz",
   "news:IBM projects $30 billion in annual quantum revenue potential within a decade - CASRAI",
@@ -1335,6 +1338,7 @@
   "news:Quantum Computing's Quarter: Fast Growth From a Small Base, While Classical Accelerators Take the Money - Live Trading N",
   "news:Quantum Cyber N.V. Launches Drone OS Via Project LightShift\u2019s Software - Quantum Zeitgeist",
   "news:Quantum Decoding Speeds Up 14x On NVIDIA\u2019s Groq 3 The System LPX - Quantum Zeitgeist",
+  "news:Quantum Reservoir Computing Cuts Noise In Quantum State Reconstruction - Quantum Zeitgeist",
   "news:Quantum Risk: What Security Leaders Need to Know - Recorded Future",
   "news:Quantum Science Center Launches Hybrid Computing Ecosystem - Mirage News",
   "news:Quantum Science Center Shares Tools For Hybrid Quantum-HPC Workflows - Quantum Zeitgeist",
@@ -1510,6 +1514,7 @@
   "pr:MYR Group Inc. to Attend Goldman Sachs Energy, CleanTech & Utilities Conference in January - GlobeNewswire",
   "pr:Magic Empire Global to Evaluate NVIDIA Nemotron AI for - GlobeNewswire",
   "pr:Mentra, Qualcomm and NVIDIA Take the Keynote Stage in Windsor With AI Smart Glasses That Keep Expert Knowledge From Walk",
+  "pr:Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge - GlobeNewswire",
   "pr:Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training - Busi",
   "pr:More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Blo",
   "pr:NVDA ALERT: Hagens Berman Updates Nvidia Corporation - GlobeNewswire",
@@ -1549,6 +1554,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-10T20:05:38-05:00",
- "13d_last": "2026-12-10T19:45:56-05:00"
+ "market_last": "2026-12-10T21:10:26-05:00",
+ "13d_last": "2026-12-10T20:30:23-05:00"
 }
