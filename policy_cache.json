@@ -2462,5 +2462,54 @@
     "name": "ccount W.W. Grainger, Inc. Common Stock P 11/05/2026 12/01/2026 $1,001 - $15,000"
    }
   ]
+ },
+ "20036867": {
+  "member": "Hon. Jake Auchincloss",
+  "district": "MA04",
+  "filed": "2026-12-10",
+  "trades": []
+ },
+ "20038015": {
+  "member": "Hon. David J. Taylor",
+  "district": "OH02",
+  "filed": "2026-12-10",
+  "trades": [
+   {
+    "ticker": "T",
+    "asset": "ST",
+    "type": "S",
+    "date": "12/09/2026",
+    "notified": "12/10/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "sset Transaction Date Notification Amount Cap. Type Date Gains > $200? AT&T Inc."
+   },
+   {
+    "ticker": "T",
+    "asset": "ST",
+    "type": "S",
+    "date": "12/09/2026",
+    "notified": "12/10/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "New S O : David Taylor Trust > Sardinia Ready Mix 401(k) - Dave AT&T Inc."
+   },
+   {
+    "ticker": "JPM",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/09/2026",
+    "notified": "12/10/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "own) JP Morgan Chase & Co. Common P 12/09/2026 12/10/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "JPM",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/09/2026",
+    "notified": "12/10/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Dave JP Morgan Chase & Co. Common P 12/09/2026 12/10/2026 $1,001 - $15,000 Stock"
+   }
+  ]
  }
 }
