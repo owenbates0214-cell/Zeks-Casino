@@ -378,6 +378,7 @@
   "chart:MSTR:RSI:28:2026-12-03",
   "chart:MSTR:RSI:28:2026-12-11",
   "chart:MSTR:RSI:29:2026-12-10",
+  "chart:MSTR:RSI:29:2026-12-11",
   "chart:MSTR:RSI:30:2026-12-10",
   "chart:MSTR:breaking:below:2026-12-03",
   "chart:MSTR:breaking:below:2026-12-04",
@@ -400,6 +401,7 @@
   "chart:NVDA:MACD:bearish:2026-12-09",
   "chart:NVDA:MACD:bullish:2026-12-01",
   "chart:PRME:MACD:bearish:2026-12-10",
+  "chart:PRME:MACD:bearish:2026-12-11",
   "chart:PRME:MACD:bullish:2026-12-01",
   "chart:PRME:MACD:bullish:2026-12-02",
   "chart:PWCM:breaking:below:2026-12-01",
@@ -439,6 +441,7 @@
   "chart:TEAM:RSI:30:2026-12-04",
   "chart:TEAM:RSI:30:2026-12-07",
   "chart:TEAM:RSI:30:2026-12-10",
+  "chart:TEAM:RSI:30:2026-12-11",
   "chart:TEAM:breaking:below:2026-12-10",
   "chart:TEAM:breaking:below:2026-12-11",
   "chart:TRX:MACD:bullish:2026-12-01",
@@ -447,6 +450,7 @@
   "chart:URG:MACD:bullish:2026-12-01",
   "chart:URG:RSI:25:2026-12-09",
   "chart:URG:RSI:25:2026-12-10",
+  "chart:URG:RSI:25:2026-12-11",
   "chart:URG:RSI:26:2026-12-08",
   "chart:URG:RSI:26:2026-12-09",
   "chart:URG:RSI:26:2026-12-10",
@@ -1016,6 +1020,8 @@
   "mkt:000151028126000528",
   "mkt:000151028126000529",
   "mkt:000151028126000530",
+  "mkt:000151028126000535",
+  "mkt:000151028126000537",
   "mkt:000155359926000004",
   "mkt:000157596526000077",
   "mkt:000161071726000485",
@@ -1148,6 +1154,7 @@
   "news:3 Quantum Computing Stocks That Could Help Make You a Millionaire - The Globe and Mail",
   "news:A new protocol \u201cpurifies\u201d qubits to preserve their fragile states - EurekAlert!",
   "news:AI Cryptography Threat Not Immediate or Widespread, U.S. Says - Bitcoin Foundation",
+  "news:AI threat accelerates quantum computing race, giving three firms new catalysts - Oninvest",
   "news:AI's Sword of Damocles Hangs High: Is Post-Quantum Cryptography Transition for Cryptosystems Extremely Urgent? - eu.36kr",
   "news:AI, Not Quantum Computers, Reset the Post-Quantum Clock: NSA Weighs Curbs on AI Code-Breaking as Chrome and Edge Set a M",
   "news:Adam Back Says Bitcoin\u2019s Quantum Response Is \u2018Under Control\u2019 After Selloff - Bitcoin Magazine",
@@ -1694,6 +1701,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-11T19:19:30-05:00",
- "13d_last": "2026-12-11T19:11:28-05:00"
+ "market_last": "2026-12-11T20:18:38-05:00",
+ "13d_last": "2026-12-11T19:48:13-05:00"
 }
