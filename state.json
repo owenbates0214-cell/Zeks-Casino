@@ -664,6 +664,7 @@
   "f4:0001628280-26-078546:Vaaler Magnus:2026-12-09:550000.0:1.66",
   "f4:0001654954-26-009738:SMITH ROGER L.:2026-11-11:30000.0:0.651",
   "f4:0001654954-26-009739:Walle Jade:2026-11-11:164178.0:0.67",
+  "f4:0001655286-26-000008:Cox Jeremy:2026-12-09:50402.0:46.08",
   "f4:0001656326-26-000008:MYERS MARIE:2026-12-08:69239.0:45.1678",
   "f4:0001666120-26-000033:Cannon-Brookes Michael:2026-11-11:10000.0:149.7212",
   "f4:0001666120-26-000033:Cannon-Brookes Michael:2026-11-11:1300.0:151.2631",
@@ -795,6 +796,8 @@
   "f4:0001679049-26-000173:Zabrocky Lois K:2026-12-04:25000.0:104.5152",
   "f4:0001679049-26-000179:Pribor Jeffrey:2026-12-10:10000.0:103.7059",
   "f4:0001685556-26-000008:Hakim Anat:2026-11-02:5000.0:1402.52",
+  "f4:0001700118-26-000013:RUSSO FIDELMA:2026-12-09:40308.0:46.08",
+  "f4:0001812556-26-000012:MacDonald Neil B:2026-12-09:27874.0:46.08",
   "f4:0001823923-26-000017:Taylor Ryan D.:2026-11-23:11804.0:158.1873",
   "f4:0001823923-26-000017:Taylor Ryan D.:2026-11-23:8243.0:157.387",
   "f4:0001823940-26-000014:Glazer David A.:2026-11-23:10150.0:158.1873",
@@ -1195,6 +1198,7 @@
   "news:Coinbase CEO Brian Armstrong Declares \u2018Code Red\u2019 on Post-Quantum Protections - Bitcoin Magazine",
   "news:Coinbase Sets Jan. 19 Deadline to Shield All BTC From Quantum - Bitbo",
   "news:Coinbase to Complete Quantum Protections for Its Bitcoin Holdings by Jan. 19, 2027 - BigGo Finance",
+  "news:Congress Routes $2B to Pentagon After AI Encryption Briefings - AI Weekly",
   "news:Could Buying IonQ Stock Today Set You Up for Life? - The Globe and Mail",
   "news:Could Buying IonQ Stock Today Set You Up for Life? - The Motley Fool",
   "news:CrowdStrike, Rigetti, IonQ and D-Wave Stocks Soar as Tech Companies Back New Cybersecurity Standards - TradingView",
@@ -1401,6 +1405,7 @@
   "news:Nvidia, AMD and Broadcom Surge as Chip Stocks Rebound; Trump Weighs Stake in Nvidia - BigGo Finance",
   "news:Nvidia-Backed Riverlane Got More From Its Bank Than Its Customers - Business Model Analyst",
   "news:Opinion | The NSA\u2019s quantum warning is a reason to innovate faster, not panic - The Washington Post",
+  "news:Pentagon has approved classified version of long-awaited cyber strategy, sources say - Nextgov/FCW",
   "news:Pentagon is developing baseline AI training for personnel - Nextgov/FCW",
   "news:Phasecraft Contracted as Quantum Algorithms Partner Across Six Hardware Teams in UK ProQure Phase 1 - Quantum Computing ",
   "news:Phasecraft Selected as Algorithms Partner for Six ProQure Companies - The Quantum Insider",
@@ -1511,6 +1516,7 @@
   "news:The Wrap: Keep Calm and Quantum On, Cyber\u2019s Wild West, Pentagon\u2019s IT Cleanup - LinkedIn",
   "news:Top Performing Leveraged/Inverse ETFs: 11/29/2026 - ETF Database",
   "news:Top Performing Leveraged/Inverse ETFs: 12/06/2026 - ETF Database",
+  "news:Trump Administration Announces Export Restrictions on Quantum Technologies - The Information",
   "news:Trump Provides Fresh Boost To Quantum Computing Space, Signs Two Orders - IBM, INFQ, QBTS, RGTI, QUBT Stocks In Focus - ",
   "news:Trump Weighs Nvidia Stock (NVDA) Stake After Taking Equity in Intel, GlobalFoundries Alongside Rigetti and D-Wave - TipR",
   "news:Trump administration pushes federal shift to post-quantum cryptography over future AI cyber risks - Crypto Briefing",
@@ -1537,6 +1543,7 @@
   "news:US to Impose Export Curbs on Technology in Quantum Computing - Bloomberg",
   "news:US to Impose Export Curbs on Technology in Quantum Computing - Bloomberg.com",
   "news:US to impose export licensing requirement on some quantum, semiconductor technology - Reuters",
+  "news:US to require export licenses for quantum-related tech amid encryption fears - Reuters",
   "news:US transport chief requests probe of contractor over air shutdown - Yahoo Finance UK",
   "news:US-Israel military integration and intelligence sharing provisions cut from Pentagon policy bill - report - i24NEWS",
   "news:Unusual Options Activity: IONQ, GOOGL and Others Attract Market Bets, IONQ V/OI Ratio Reaches 95.6 - Moomoo",
@@ -1687,6 +1694,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-11T18:19:34-05:00",
- "13d_last": "2026-12-11T17:11:23-05:00"
+ "market_last": "2026-12-11T19:19:30-05:00",
+ "13d_last": "2026-12-11T19:11:28-05:00"
 }
