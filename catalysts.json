@@ -25662,6 +25662,27 @@
    "window_end": "2026-11-19",
    "window_start": "2026-11-19"
   },
+  "d3591f97b726b321e404a6b7": {
+   "accepted_at": "2026-12-14T14:04:47.000Z",
+   "accession": "0001104659-26-136787",
+   "category": "deployment",
+   "certainty": "estimated",
+   "cik": 1133869,
+   "company": null,
+   "context": "The option vests as follows: (i) 50,000 shares vested on the grant date;",
+   "date_text": "January 1, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "d3591f97b726b321e404a6b7",
+   "precision": "day",
+   "quote": "(ii) 100,000 shares vest in 12 equal monthly installments beginning January 1, 2027; and (iii) the remaining 150,000 shares vest upon the earlier of (a) approval by the U.S. Food and Drug Administration of the Company's Biologics License Application for Deramiocel or (b) a change in control of the Company (as defined in the stock option agreement governing the option, which includes certain mergers and sales of all or substantially all of the Company's assets).",
+   "retrieved_at": "2026-12-14T14:23:34+00:00",
+   "section": "Item 5.02",
+   "symbol": "CAPR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/capr-20261211x8k.htm",
+   "window_end": "2027-01-01",
+   "window_start": "2027-01-01"
+  },
   "d3adf97d1a8ee7d6f7d25cdd": {
    "accepted_at": "2026-11-09T22:05:44.000Z",
    "accession": "0001104659-26-124585",
@@ -32477,6 +32498,16 @@
    "at": "2026-12-14T12:24:51+00:00",
    "events": 0,
    "symbol": "KNOP"
+  },
+  "0001104659-26-136785": {
+   "at": "2026-12-14T14:23:34+00:00",
+   "events": 0,
+   "symbol": "CAPR"
+  },
+  "0001104659-26-136787": {
+   "at": "2026-12-14T14:23:34+00:00",
+   "events": 1,
+   "symbol": "CAPR"
   },
   "0001137789-26-000300": {
    "at": "2026-11-30T18:03:16+00:00",
