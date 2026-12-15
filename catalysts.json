@@ -16485,6 +16485,27 @@
    "window_end": "2026-10-23",
    "window_start": "2026-10-23"
   },
+  "893c7e993779f11ef6f1ef10": {
+   "accepted_at": "2026-12-15T22:14:44.000Z",
+   "accession": "0001859392-26-000119",
+   "category": "debt_maturity",
+   "certainty": "inferred",
+   "cik": 1859392,
+   "company": null,
+   "context": "Item 7.01 Regulation FD Disclosure. .",
+   "date_text": "December 15, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "8-K",
+   "id": "893c7e993779f11ef6f1ef10",
+   "precision": "day",
+   "quote": "On December 15, 2026, Galaxy Digital Holdings LP (the \"Issuer\" and, together with Galaxy Digital Inc., \"Galaxy\") repaid in full at maturity the remaining $445 million outstanding aggregate principal amount of its 3.00% Senior Exchangeable Notes due 2026 (the \"Notes\") using cash from its balance sheet.",
+   "retrieved_at": "2026-12-15T22:24:32+00:00",
+   "section": "Item 7.01 Regulation FD Disclosure",
+   "symbol": "GLXY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000119/glxy-20261215.htm",
+   "window_end": "2026-12-15",
+   "window_start": "2026-12-15"
+  },
   "894e7451983f8246e4e5a4ef": {
    "accepted_at": "2026-08-21T20:45:27.000Z",
    "accession": "0001213900-26-092647",
@@ -32997,6 +33018,21 @@
    "events": 20,
    "symbol": "NANO"
   },
+  "0001104659-26-137357": {
+   "at": "2026-12-15T22:24:33+00:00",
+   "events": 0,
+   "symbol": "LAB"
+  },
+  "0001104659-26-137361": {
+   "at": "2026-12-15T22:24:33+00:00",
+   "events": 0,
+   "symbol": "LAB"
+  },
+  "0001104659-26-137418": {
+   "at": "2026-12-15T22:24:31+00:00",
+   "events": 0,
+   "symbol": "INSW"
+  },
   "0001137789-26-000300": {
    "at": "2026-11-30T18:03:16+00:00",
    "events": 1,
@@ -33166,6 +33202,11 @@
    "at": "2026-12-14T22:24:23+00:00",
    "events": 0,
    "symbol": "FTI"
+  },
+  "0001140361-26-048171": {
+   "at": "2026-12-15T22:24:32+00:00",
+   "events": 0,
+   "symbol": "LAB"
   },
   "0001171843-26-003552": {
    "at": "2026-11-30T18:07:30+00:00",
@@ -36112,6 +36153,11 @@
    "events": 3,
    "symbol": "KDK"
   },
+  "0001628280-26-079365": {
+   "at": "2026-12-15T22:24:31+00:00",
+   "events": 0,
+   "symbol": "DINO"
+  },
   "0001640384-26-000005": {
    "at": "2026-11-30T18:02:14+00:00",
    "events": 2,
@@ -36395,6 +36441,11 @@
   "0001859392-26-000112": {
    "at": "2026-11-30T18:02:04+00:00",
    "events": 5,
+   "symbol": "GLXY"
+  },
+  "0001859392-26-000119": {
+   "at": "2026-12-15T22:24:32+00:00",
+   "events": 1,
    "symbol": "GLXY"
   },
   "0001865782-26-000011": {

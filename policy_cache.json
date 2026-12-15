@@ -2517,5 +2517,33 @@
   "district": "CA11",
   "filed": "2026-12-11",
   "trades": []
+ },
+ "20037982": {
+  "member": "Hon. Suzan K. DelBene",
+  "district": "WA01",
+  "filed": "2026-12-14",
+  "trades": []
+ },
+ "20037936": {
+  "member": "Hon. Jonathan Jackson",
+  "district": "IL01",
+  "filed": "2026-12-14",
+  "trades": [
+   {
+    "ticker": "ELF",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/30/2026",
+    "notified": "12/02/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "e.l.f. Beauty, Inc. Common Stock P 11/30/2026 12/02/2026 $1,001 - $15,000"
+   }
+  ]
+ },
+ "20038041": {
+  "member": "Hon. Rudy C. Yakym",
+  "district": "IN02",
+  "filed": "2026-12-14",
+  "trades": []
  }
 }
