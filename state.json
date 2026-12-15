@@ -1232,6 +1232,7 @@
   "move:CTSO:2026-12-10:regular:down:15",
   "move:CTSO:2026-12-10:regular:down:8",
   "move:CTSO:2026-12-14:regular:down:8",
+  "move:CTSO:2026-12-15:regular:down:8",
   "move:DELL:2026-12-11:regular:down:8",
   "move:EDRY:2026-12-11:regular:down:8",
   "move:EDRY:2026-12-14:down",
@@ -1676,6 +1677,7 @@
   "news:Quantinuum backs quantum supplier Monarch with $40M convertible - Dealroom",
   "news:Quantinuum invests $40M in Monarch Quantum; eyes quantum computing growth - TradingView",
   "news:Quantinuum partners with Nu Quantum to deliver UK Government programme and advance Fault-Tolerant Quantum Computing - Ca",
+  "news:Quantinuum pays $40 million for lasers, and the market adds $1.6 billion to the stock - Quantisnow",
   "news:Quantinuum secures UK government contract to advance fault-tolerant quantum computing - New Electronics",
   "news:Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference - ACROFAN USA",
   "news:Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference - The Malaysian Reserve",
@@ -1838,6 +1840,7 @@
   "news:X-ray method reveals hidden defects in qubits - SLAC National Accelerator Laboratory",
   "news:Xanadu (NASDAQ:XNDU) and Infleqtion (NYSE:INFQ) Join a Rally in Quantum and Next-Generation Technology Stocks - Kalkine",
   "news:Xanadu Appoints Former SkyWater CFO Steve Manko - The Quantum Insider",
+  "news:Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning - The Quantum Insider",
   "news:Zapata Survey Puts Enterprise Quantum Computing Adoption at 54%, Up From 32% in 2022 - HPCwire",
   "news:ZeroTier Strengthens Executive Leadership Team With 3 New Hires Amid Accelerating Growth - 01net",
   "news:ZeroTier Strengthens Executive Leadership Team With 3 New Hires Amid Accelerating Growth - TMCnet",
@@ -1965,6 +1968,7 @@
   "pr:Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites - PR Newswi",
   "pr:Shell to increase oil recovery at Gulf of America field through water injection - PR Newswire",
   "pr:Silicon Motion Joins NVIDIA MGX AI Factory Ecosystem to Deliver Reliable Boot Storage for Next-Generation AI Infrastruct",
+  "pr:Southern Power Donates $2 Million to Sun to Shell Fund for Desert Tortoise Conservation - PR Newswire",
   "pr:TRX Gold Delivers Best-Ever Drill Intercept at Stamford Bridge - GlobeNewswire",
   "pr:TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT a",
   "pr:Tower Semiconductor to Participate in December 2026 and January 2027 Investor Conferences - GlobeNewswire",
@@ -1976,6 +1980,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-15T12:20:34-05:00",
+ "market_last": "2026-12-15T13:19:24-05:00",
  "13d_last": "2026-12-15T12:01:04-05:00"
 }
