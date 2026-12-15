@@ -467,6 +467,7 @@
   "chart:SB:breaking:above:2026-12-07",
   "chart:SB:breaking:above:2026-12-08",
   "chart:SB:breaking:above:2026-12-09",
+  "chart:SB:breaking:below:2026-12-15",
   "chart:SHEL:MACD:bearish:2026-12-14",
   "chart:SHEL:MACD:bullish:2026-12-01",
   "chart:SHEL:MACD:bullish:2026-12-02",
@@ -1471,6 +1472,7 @@
   "news:IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade - Investin",
   "news:IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade - TMCnet",
   "news:IBM Stock Draws Optimism On $30B Quantum Revenue Potential \u2014 Jefferies Sees Cryptography Offers Opportunity - TradingVie",
+  "news:IBM Stocks Fall 2.9% as U.S. Quantum Export Controls Take Effect - TradingView",
   "news:IBM Targets $30bn Quantum Revenue Within a Decade - Technology Magazine",
   "news:IBM advances to Stage C of DARPA\u2019s quantum benchmarking program - Crypto Briefing",
   "news:IBM and D-Wave (QBTS) Vie for Contracts in Israel\u2019s National Quantum Computing Project - TipRanks",
@@ -1598,6 +1600,7 @@
   "news:Microscopy in extreme conditions unveils hidden quantum behaviors | Newswise - Newswise",
   "news:Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative - Quantum Computing Report",
   "news:Microsoft To Provide Quantum Software For New Mexico Labs - Quantum Zeitgeist",
+  "news:Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufact",
   "news:NN, Inc. Advances Defense Growth Strategy with Important US Government Registration - Yahoo! Finance Canada",
   "news:NSA Says Frontier AI Advances Are Accelerating the Push to Post-Quantum Cryptography - Clearance Jobs",
   "news:NSA Tells National Security Systems to Speed Post-Quantum Encryption Shift - BigGo Finance",
@@ -1874,6 +1877,7 @@
   "pol:ptr:20037940:NVDA:ST:11/30/2026",
   "pol:ptr:20037952:LLY:ST:11/17/2026",
   "pol:ptr:20037974:MU:ST:11/12/2026",
+  "pol:wh:doral-declaration",
   "pol:wh:establishing-the-national-compact-to-defeat-violent-crime",
   "pol:wh:national-security-presidential-memorandum-nspm-19",
   "pol:wh:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
@@ -1985,6 +1989,6 @@
   "pr:WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences - GlobeNews",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-15T14:20:28-05:00",
- "13d_last": "2026-12-15T12:01:04-05:00"
+ "market_last": "2026-12-15T15:19:22-05:00",
+ "13d_last": "2026-12-15T14:30:09-05:00"
 }
