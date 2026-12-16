@@ -628,8 +628,8 @@ def main():
         name = f"**{h['ticker']}**" if h.get("ticker") else f"{h['issuer']}"
         lines.append(f"- {'🆕 ' if is_new else ''}{star}{name} {h['seller']} ({h['relationship'] or 'insider'}) "
                      f"plans to sell {h['units']:,.0f} sh, ${h['value']:,.0f}"
-                     f"{' — ' + h['nature'] if h['nature'] else ''}"
-                     f"{' (approx ' + h['approx_date'] + ')' if h['approx_date'] else ''} [filing]({h['link']})")
+                     f"{' — acquired via ' + h['nature'] if h['nature'] else ''}"
+                     f"{' (approx sale ' + h['approx_date'] + ')' if h['approx_date'] else ''} [filing]({h['link']})")
     if not f144 and not args.new_only:
         lines.append("- none")
 
