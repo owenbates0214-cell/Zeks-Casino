@@ -195,6 +195,36 @@ def parse_form4(xml_bytes):
     return owners, txs
 
 
+def parse_form144(xml_bytes):
+    """Electronic Form 144 (notice of PROPOSED sale). No trading symbol in the form: issuer CIK only."""
+    raw = xml_bytes.decode("utf-8", "replace") if isinstance(xml_bytes, bytes) else xml_bytes
+    raw = re.sub(r'\sxmlns="[^"]*"', ' ', raw, count=1)  # drop default ns; prefixed address nodes are unused
+    root = ET.fromstring(raw)
+
+    def ft(path):
+        el = root.find(path)
+        return (el.text or "").strip() if el is not None and el.text else ""
+
+    def fnum(path):
+        try:
+            return float(ft(path) or 0)
+        except ValueError:
+            return 0.0
+
+    rels = [(e.text or "").strip() for e in root.findall("formData/issuerInfo/relationshipsToIssuer/relationshipToIssuer")
+            if (e.text or "").strip()]
+    return {
+        "issuer_cik": ft("formData/issuerInfo/issuerCik"),
+        "issuer": ft("formData/issuerInfo/issuerName"),
+        "seller": ft("formData/issuerInfo/nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold"),
+        "relationship": ", ".join(rels),
+        "value": fnum("formData/securitiesInformation/aggregateMarketValue"),
+        "units": fnum("formData/securitiesInformation/noOfUnitsSold"),
+        "approx_date": ft("formData/securitiesInformation/approxSaleDate"),
+        "nature": ft("formData/securitiesToBeSold/natureOfAcquisitionTransaction"),
+    }
+
+
 SUBS = {}
 RECENT_INSIDER = {}
 
@@ -314,6 +344,51 @@ def market_scan(state, min_usd, max_pages=8):
                          "shares": sum(t["shares"] for t in buys), "dates": sorted({t["date"] for t in buys}),
                          "planned": any(t["planned"] for t in buys), "link": folder + "/",
                          "acc": folder.rsplit("/", 1)[1]})
+    return hits
+
+
+def form144_scan(state, min_usd, watched, max_pages=6):
+    """New Form 144 notices of PROPOSED insider sales — early warning before the Form 4 confirms a sale.
+    Keeps market-wide filings >= min_usd and any filing on a watched name."""
+    last = state.get("form144_last", "")
+    newest, folders = last, []
+    for page in range(max_pages):
+        feed = get("https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=144&owner=include"
+                   f"&count=100&start={page * 100}&output=atom", as_json=False)
+        if not feed:
+            break
+        entries = re.findall(rb"<entry>.*?</entry>", feed, re.S)
+        stop = False
+        for e in entries:
+            m_upd = re.search(rb"<updated>(.*?)</updated>", e)
+            m_href = re.search(rb'href="(.*?)"', e)
+            if not m_upd or not m_href:
+                continue
+            upd = m_upd.group(1).decode()
+            if last and upd <= last:
+                stop = True; break
+            newest = max(newest, upd)
+            folders.append(m_href.group(1).decode().rsplit("/", 1)[0])
+        if stop or not last or len(entries) < 100:
+            break  # first run: just the latest page
+    state["form144_last"] = newest
+    rev = {}
+    for tk, (ck, _) in ticker_map().items():
+        rev.setdefault(int(ck), tk)
+    hits = []
+    for folder in dict.fromkeys(folders):
+        xml = get(folder + "/primary_doc.xml", as_json=False)
+        if not xml:
+            continue
+        try:
+            f = parse_form144(xml)
+        except Exception:
+            continue
+        f["ticker"] = rev.get(int(f["issuer_cik"])) if f["issuer_cik"].isdigit() else None
+        if f["value"] >= min_usd or (f["ticker"] and f["ticker"] in watched):
+            f["acc"] = folder.rsplit("/", 1)[1]
+            f["link"] = folder + "/"
+            hits.append(f)
     return hits
 
 
@@ -498,6 +573,24 @@ def main():
                      f"bought {h['shares']:,.0f} sh, ${h['total']:,.0f} on {', '.join(h['dates'])}"
                      f"{' (10b5-1 plan)' if h['planned'] else ''}{vs_insider(h['ticker'], h['total'] / h['shares'] if h['shares'] else 0)}{tech(h['ticker'])} [filing]({h['link']})")
     if not mhits:
+        lines.append("- none")
+
+    f144_min = cfg.get("form144_min_usd", 5_000_000)
+    lines += ["", f"## Planned insider sales — Form 144 notices (watched names any size; market-wide ≥ ${f144_min:,.0f})"]
+    f144 = form144_scan(state, f144_min, set(tickers))
+    for h in sorted(f144, key=lambda h: h["value"], reverse=True):
+        key = f"144:{h['acc']}"
+        is_new = key not in seen
+        seen.add(key)
+        if args.new_only and not is_new: continue
+        new_count += is_new
+        star = "⭐ HELD/WATCHED " if h.get("ticker") in tickers else ""
+        name = f"**{h['ticker']}**" if h.get("ticker") else f"{h['issuer']}"
+        lines.append(f"- {'🆕 ' if is_new else ''}{star}{name} {h['seller']} ({h['relationship'] or 'insider'}) "
+                     f"plans to sell {h['units']:,.0f} sh, ${h['value']:,.0f}"
+                     f"{' — ' + h['nature'] if h['nature'] else ''}"
+                     f"{' (approx ' + h['approx_date'] + ')' if h['approx_date'] else ''} [filing]({h['link']})")
+    if not f144 and not args.new_only:
         lines.append("- none")
 
     lines += ["", "## Activist / 5%+ stakes (Schedule 13D: all new originals, amendments for watched names)"]

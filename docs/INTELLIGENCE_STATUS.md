@@ -14,7 +14,7 @@ Jonathan, email to Owen.
 | 4 SEC intelligence | **Partly built.** Form 4 insiders, 13D activist stakes (watched names plus all new originals market-wide), filing index for 8-K/10-Q/10-K/6-K/proxies/S-1/424B. **Filing text is now read** for forward-dated events | `monitor.py`, `catalysts.py` |
 | 5 Catalyst calendar | **Built (filing-derived).** Dated events with exact quote, accession, acceptance time, certainty (confirmed/estimated/conditional/inferred) and date window; watch buckets 30/14/7/3/1 days and window open. No earnings/Fed/macro calendar yet | `catalysts.py`, `catalysts.json` |
 | 6-7 Options | **Not built. Blocked:** no options data source (see Blockers) | - |
-| 8-9 Insiders | Built: open-market buys and sales, clusters, C-suite, 10b5-1 flag, latest buy vs current price, split guard | `monitor.py` |
+| 8-9 Insiders | Built: open-market buys and sales, clusters, C-suite, 10b5-1 flag, latest buy vs current price, split guard. **Form 144 (proposed-sale notices) now scanned market-wide** — early warning before the Form 4 sale; kept if ≥ `form144_min_usd` (default $5M) or on a watched name (any size). Issuer CIK→ticker mapped from company_tickers | `monitor.py` |
 | 10 Political / government | Partly: USAspending awards and Google News government headlines for quantum names. No congressional trade feed in this repo | `monitor.py` |
 | 11 Institutional | Partly: 13D (activist). 13G/13F not parsed | - |
 | 12 BTC / MSTR | Not built as a subsystem; MSTR is on the watchlist | - |
