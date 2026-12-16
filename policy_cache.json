@@ -2545,5 +2545,637 @@
   "district": "IN02",
   "filed": "2026-12-14",
   "trades": []
+ },
+ "20038026": {
+  "member": "Hon. Gilbert Cisneros",
+  "district": "CA31",
+  "filed": "2026-12-15",
+  "trades": [
+   {
+    "ticker": "ACN",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "? Accenture plc Class A Ordinary Shares P 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "AEIS",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "dustries, Inc. - S (partial) 11/12/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "ARE",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "e Equities, Inc. S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "ALKT",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/05/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Alkami Technology, Inc. - Common S 11/05/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "APP",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ovin Corporation - Class A P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "ANET",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "a Networks, Inc. Common Stock S (partial) 11/12/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "ANET",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "a Networks, Inc. Common Stock S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "BNS",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "va Scotia Halifax Pfd 3 P 12/01/2026 12/11/2026 $1,001 - $15,000 Ordinary Shares"
+   },
+   {
+    "ticker": "BE",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Energy Corporation Class A P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "BE",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/09/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "poration Class A S (partial) 11/09/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "BOOT",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "a Boot Barn Holdings, Inc. Common P 12/01/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "KMX",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/17/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " S O : 150 Main Street Trust > Bank of America - municipal securities CarMax Inc"
+   },
+   {
+    "ticker": "CF",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "s Holdings, Inc. Common S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "CHGCF",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/13/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "i Pharmaceutical Co Ltd P 11/13/2026 12/11/2026 $1,001 - $15,000 Ordinary Shares"
+   },
+   {
+    "ticker": "CSCO",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Systems, Inc. - Common Stock S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "COHR",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "New S O : 150 Main Street Trust > Bank of America Coherent Corp."
+   },
+   {
+    "ticker": "COIN",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ase Global, Inc. - Class A P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "CMCSA",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "cast Corporation - Class A P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "COMP",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "rica Compass, Inc. Class A Common Stock P 12/01/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "COST",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/09/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "co Wholesale Corporation - P 11/09/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "CRWD",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "e Holdings, Inc. - Class A P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "CYTK",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "tokinetics, Incorporated - Common P 12/01/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "DELL",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Technologies Inc. Class C P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "DB",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/17/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "f America Deutsche Bank AG Common Stock P 11/17/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "ETN",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "poration, PLC Ordinary S (partial) 12/01/2026 12/11/2026 $1,001 - $15,000 Shares"
+   },
+   {
+    "ticker": "EIX",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "$200?"
+   },
+   {
+    "ticker": "ENPH",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ica Enphase Energy, Inc. - Common Stock S 11/12/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "FDS",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "tSet Research Systems Inc. P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "FIS",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Information S 11/20/2026 12/11/2026 $1,001 - $15,000 Services, Inc. Common Stock"
+   },
+   {
+    "ticker": "FOXA",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Fox Corporation - Class A Common S 11/20/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "GIS",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "merica General Mills, Inc. Common Stock P 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "PODD",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "rica Insulet Corporation - Common Stock S 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "IBM",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "iness Machines S 11/20/2026 12/11/2026 $1,001 - $15,000 Corporation Common Stock"
+   },
+   {
+    "ticker": "IP",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "nternational Paper Company P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "KLAC",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "$200? KLA Corporation - Common Stock P 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "FINMF",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/27/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "New S O : 150 Main Street Trust > Bank of America LEONARDO SPA ORD"
+   },
+   {
+    "ticker": "LITE",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "M Lumentum Holdings Inc. - Common S 11/20/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "MRVL",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Marvell Technology, Inc. - Common S 11/20/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "MRNA",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "of America Moderna, Inc. - Common Stock S 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "MOG.A",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "oog Inc. Class A Common Stock S (partial) 11/12/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "MOS",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "New S O : 150 Main Street Trust > Bank of America Mosaic Company"
+   },
+   {
+    "ticker": "MRAAF",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/13/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ca Murata Manufacturing Ordinary S 11/13/2026 12/11/2026 $1,001 - $15,000 Shares"
+   },
+   {
+    "ticker": "NHI",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "nal Health Investors, Inc. P 11/12/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "NEO",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "$200? NeoGenomics, Inc. - Common Stock P 11/12/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "NWS",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "News Corporation - Class B Common S 11/20/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "NVDA",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/13/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "IA Corporation - Common Stock S (partial) 11/13/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "NVDA",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "IA Corporation - Common Stock S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "OKTA",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "erica Okta, Inc. - Class A Common Stock P 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "PBT",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/23/2026",
+    "notified": "12/15/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "and Minerals, Inc. Class A P 11/23/2026 12/15/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "PWR",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "a Services, Inc. Common Stock S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "HOOD",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "od Markets, Inc. - Class A S 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "SHAK",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Shake Shack, Inc. Class A Common P 12/01/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "SKYD",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ydance Corporation Class B P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "TTWO",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "teractive Software, Inc. - P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "DSGX",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "artes Systems Group Inc. - P 12/01/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "DSGX",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "artes Systems Group Inc. - P 11/12/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "UFPI",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/01/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ica UFP Industries, Inc. - Common Stock P 12/01/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "VZ",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "munications Inc. S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "VRT",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/09/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ngs, LLC Class A S (partial) 11/09/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "WFC",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Fargo & Company Common S (partial) 11/20/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "WDC",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "tern Digital Corporation - P 11/20/2026 12/11/2026 $1,001 - $15,000 Common Stock"
+   },
+   {
+    "ticker": "WDAY",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ca Workday, Inc. - Class A Common S 11/20/2026 12/11/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "WUXIF",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/13/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ank of America WUXI APPTEC CO REG SHS H P 11/13/2026 12/11/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "YETI",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/12/2026",
+    "notified": "12/11/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "359 HK YETI Holdings, Inc. Common Stock P 11/12/2026 12/11/2026 $1,001 - $15,000"
+   }
+  ]
+ },
+ "20037978": {
+  "member": "Hon. Josh Gottheimer",
+  "district": "NJ05",
+  "filed": "2026-12-15",
+  "trades": [
+   {
+    "ticker": "CBZ",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/03/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Date Notification Amount Cap. Type Date Gains > $200? JT CBIZ, Inc. Common Stock"
+   },
+   {
+    "ticker": "MSFT",
+    "asset": "OP",
+    "type": "S",
+    "date": "11/11/2026",
+    "notified": "12/04/2026",
+    "amount": "$15,001 - $50,000",
+    "name": "Microsoft Corporation - Common S 11/11/2026 12/04/2026 $15,001 - $50,000 Stock"
+   },
+   {
+    "ticker": "MSFT",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/11/2026",
+    "notified": "12/04/2026",
+    "amount": "$15,001 - $50,000",
+    "name": "Microsoft Corporation - Common S 11/11/2026 12/04/2026 $15,001 - $50,000 Stock"
+   },
+   {
+    "ticker": "UTZ",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/23/2026",
+    "notified": "12/04/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Utz Brands Inc Class A Common S 11/23/2026 12/04/2026 $1,001 - $15,000 Stock"
+   }
+  ]
+ },
+ "20038054": {
+  "member": "Hon. William R. Timmons",
+  "district": "SC04",
+  "filed": "2026-12-15",
+  "trades": []
  }
 }
