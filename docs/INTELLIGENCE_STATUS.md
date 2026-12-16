@@ -16,7 +16,7 @@ Jonathan, email to Owen.
 | 6-7 Options | **Not built. Blocked:** no options data source (see Blockers) | - |
 | 8-9 Insiders | Built: open-market buys and sales, clusters, C-suite, 10b5-1 flag, latest buy vs current price, split guard. **Form 144 (proposed-sale notices) now scanned market-wide** — early warning before the Form 4 sale; kept if ≥ `form144_min_usd` (default $5M) or on a watched name (any size). Issuer CIK→ticker mapped from company_tickers | `monitor.py` |
 | 10 Political / government | Partly: USAspending awards and Google News government headlines for quantum names. No congressional trade feed in this repo | `monitor.py` |
-| 11 Institutional | Partly: 13D (activist). 13G/13F not parsed | - |
+| 11 Institutional | Partly: 13D (activist). 13G/13F not parsed. **Connected-people tracker added**: named individuals/entities (billionaires, activists) in `watchlist.json → connected_people` are followed by their SEC reporting-owner CIK — every recent Form 4 open-market buy (+ large sells) across all issuers, watched or not | `monitor.py` |
 | 12 BTC / MSTR | Not built as a subsystem; MSTR is on the watchlist | - |
 | 15 Abnormal trading | **Not built. Blocked:** no volume feed (Alpaca keys 401 in the cloud; Yahoo daily bars now allowed) | - |
 | 16 Sudden-move investigation | **Built (first version):** any watched stock moving ≥15% today is checked automatically for SEC filings in the last 3 days, filing-stated milestones within ±3 days, insider buys and 90-day risk flags (delisting notice, reverse split, offering, late filing, bankruptcy). Says "cause unknown" when nothing matches. News, volume and short interest are not yet checked automatically | `monitor.py` |

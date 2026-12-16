@@ -392,6 +392,46 @@ def form144_scan(state, min_usd, watched, max_pages=6):
     return hits
 
 
+def connected_scan(cfg, since):
+    """Track named individuals/entities by their SEC reporting-owner CIK (watchlist.json → connected_people):
+    their recent Form 4 open-market buys (and large sells) across EVERY issuer, watched or not."""
+    people = cfg.get("connected_people", [])
+    big_sell = cfg.get("big_sell_usd", 1_000_000)
+    out = []
+    for p in people:
+        cik_raw = str(p.get("cik", "")).lstrip("0")
+        if not cik_raw.isdigit():
+            continue
+        cik = int(cik_raw)
+        subs = submissions(cik)
+        if not subs:
+            continue
+        label = p.get("label") or subs.get("name") or str(cik)
+        r = subs["filings"]["recent"]
+        for form, acc, fdate, doc in zip(r["form"], r["accessionNumber"], r["filingDate"], r["primaryDocument"]):
+            if form not in ("4", "4/A"):
+                continue
+            if fdate < since:
+                break  # recent filings are newest-first
+            raw_doc = doc.split("/")[-1]  # strip xsl rendering prefix
+            url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{raw_doc}"
+            xml = get(url, as_json=False)
+            if not xml:
+                continue
+            try:
+                _owners, txs = parse_form4(xml)
+                sym = text(ET.fromstring(xml), "issuer/issuerTradingSymbol").upper()
+            except Exception:
+                continue
+            picks = [(t, "BUY") for t in txs if t["code"] == "P"]
+            picks += [(t, "SELL") for t in txs if t["code"] == "S" and t["value"] >= big_sell]
+            for t, kind in picks:
+                out.append({"label": label, "cik": cik, "ticker": sym, "kind": kind, "acc": acc,
+                            "shares": t["shares"], "price": t["price"], "value": t["value"],
+                            "date": t["date"], "planned": t["planned"], "link": url.rsplit("/", 1)[0] + "/"})
+    return out
+
+
 def activist_scan(state, cik_to_ticker, watched, max_pages=3):
     """New Schedule 13D filings (5%+ owner who intends to influence the company)."""
     last = state.get("13d_last", "")
@@ -609,6 +649,23 @@ def main():
                      f"{a['form']} by {', '.join(a.get('filers', ['?']))} ({a['date']}) [filing]({a['link']})")
     if not acts:
         lines.append("- none")
+
+    if cfg.get("connected_people"):
+        lines += ["", "## Connected people — tracked insiders' Form 4 trades (billionaires / activists / entities, by reporting-owner CIK)"]
+        conn = connected_scan(cfg, since)
+        for c in sorted(conn, key=lambda c: c["value"], reverse=True):
+            key = f"conn:{c['cik']}:{c['acc']}:{c['date']}:{c['shares']}:{c['price']}:{c['kind']}"
+            is_new = key not in seen
+            seen.add(key)
+            if args.new_only and not is_new: continue
+            new_count += is_new
+            star = "⭐ " if c["ticker"] in tickers else ""
+            vs = vs_insider(c["ticker"], c["price"]) if c["kind"] == "BUY" and c["price"] > 0 else ""
+            lines.append(f"- {'🆕 ' if is_new else ''}**{c['label']}** {c['kind']} {star}{c['ticker'] or '?'}: "
+                         f"{c['shares']:,.0f} sh @ ${c['price']:,.2f} (${c['value']:,.0f}) on {c['date']}"
+                         f"{' (10b5-1)' if c['planned'] else ''}{vs} [filing]({c['link']})")
+        if not conn and not args.new_only:
+            lines.append("- none")
 
     gw = cfg.get("gov_watch", {})
     if gw:

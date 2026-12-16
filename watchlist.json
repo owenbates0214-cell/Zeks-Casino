@@ -432,5 +432,15 @@
     "IBIT",
     "TRLN",
     "AMZN"
+  ],
+  "form144_min_usd": 5000000,
+  "connected_people": [
+    {"label": "Carl Icahn", "cik": "0000921669"},
+    {"label": "Warren Buffett", "cik": "0000315090"},
+    {"label": "Berkshire Hathaway", "cik": "0001067983"},
+    {"label": "Elon Musk", "cik": "0001494730"},
+    {"label": "Jeff Bezos", "cik": "0001043298"},
+    {"label": "Bill Ackman / Pershing Square", "cik": "0001336528"},
+    {"label": "Seth Klarman / Baupost", "cik": "0001061768"}
   ]
 }
