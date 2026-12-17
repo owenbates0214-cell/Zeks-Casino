@@ -3177,5 +3177,61 @@
   "district": "SC04",
   "filed": "2026-12-15",
   "trades": []
+ },
+ "20021826": {
+  "member": "Hon. Grace Meng",
+  "district": "NY06",
+  "filed": "2026-12-16",
+  "trades": [
+   {
+    "ticker": "GOOGL",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "11/20/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "DC Alphabet Inc. - Class A Common P 11/20/2026 11/20/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/20/2026",
+    "notified": "11/20/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Alphabet Inc. - Class A Common P 11/20/2026 11/20/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "LHX",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/16/2026",
+    "notified": "11/16/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "3Harris Technologies, Inc. Common S 11/16/2026 11/16/2026 $1,001 - $15,000 Stock"
+   }
+  ]
+ },
+ "20037968": {
+  "member": "Hon. Mark Messmer",
+  "district": "IN08",
+  "filed": "2026-12-16",
+  "trades": [
+   {
+    "ticker": "SVBT",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/20/2026",
+    "notified": "11/20/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "set Transaction Date Notification Amount Cap. Type Date Gains > $200? SVB&T CORP"
+   }
+  ]
+ },
+ "20038024": {
+  "member": "Hon. Scott H. Peters",
+  "district": "CA50",
+  "filed": "2026-12-16",
+  "trades": []
  }
 }
