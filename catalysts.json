@@ -20412,6 +20412,27 @@
    "window_end": "2026-12-16",
    "window_start": "2026-12-16"
   },
+  "a6fbf1dec7d24cb1e392549f": {
+   "accepted_at": "2026-12-17T11:01:17.000Z",
+   "accession": "0001178913-26-005753",
+   "category": "merger_acquisition",
+   "certainty": "inferred",
+   "cik": 1922641,
+   "company": null,
+   "context": "Investor Conference Call & Webcast . .",
+   "date_text": "December 17, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "a6fbf1dec7d24cb1e392549f",
+   "precision": "day",
+   "quote": "Enlight's management will host an investor webinar in English to discuss the acquisition on December 17, 2026 at 8:30 am Eastern Time / 3:30 pm Israel Time.. .",
+   "retrieved_at": "2026-12-17T12:25:38+00:00",
+   "section": null,
+   "symbol": "ENLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/zk2636653.htm",
+   "window_end": "2026-12-17",
+   "window_start": "2026-12-17"
+  },
   "a70a79bcb065d57a5aa319fa": {
    "accepted_at": "2026-11-16T21:30:07.000Z",
    "accession": "0001640384-26-000019",
@@ -28602,6 +28623,27 @@
    "window_end": "2031-07-15",
    "window_start": "2031-07-15"
   },
+  "eaa2d740a66910a7c57dec15": {
+   "accepted_at": "2026-12-17T11:01:17.000Z",
+   "accession": "0001178913-26-005753",
+   "category": "deployment",
+   "certainty": "conditional",
+   "cik": 1922641,
+   "company": null,
+   "context": "The completion of the Acquisition is subject to receipt of certain customary lender clearances and merger control clearances in certain other EU jurisdictions, and the Company expects to obtain the said clearances.",
+   "date_text": "Q1 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "eaa2d740a66910a7c57dec15",
+   "precision": "quarter",
+   "quote": "Closing is expected to take place in Q1 2027 after the closing conditions are satisfied, subject to the delivery of customary closing documents.",
+   "retrieved_at": "2026-12-17T12:25:38+00:00",
+   "section": null,
+   "symbol": "ENLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005753/zk2636653.htm",
+   "window_end": "2027-03-31",
+   "window_start": "2027-01-01"
+  },
   "eaaee70c6c7b1dae6ec70940": {
    "accepted_at": "2026-08-10T20:42:31.000Z",
    "accession": "0001193125-26-342550",
@@ -33074,6 +33116,11 @@
    "events": 0,
    "symbol": "KNOP"
   },
+  "0001104659-26-138062": {
+   "at": "2026-12-17T12:25:38+00:00",
+   "events": 0,
+   "symbol": "VMAR"
+  },
   "0001137789-26-000300": {
    "at": "2026-11-30T18:03:16+00:00",
    "events": 1,
@@ -33617,6 +33664,11 @@
   "0001178913-26-005617": {
    "at": "2026-12-09T20:21:36+00:00",
    "events": 0,
+   "symbol": "ENLT"
+  },
+  "0001178913-26-005753": {
+   "at": "2026-12-17T12:25:38+00:00",
+   "events": 2,
    "symbol": "ENLT"
   },
   "0001193125-26-222903": {
