@@ -3591,6 +3591,27 @@
    "window_end": "2029-12-31",
    "window_start": "2029-12-31"
   },
+  "1aba5ce2ba6610ac5a5a6619": {
+   "accepted_at": "2026-12-17T15:01:14.000Z",
+   "accession": "0001213900-26-130325",
+   "category": "merger_acquisition",
+   "certainty": "estimated",
+   "cik": 1951222,
+   "company": null,
+   "context": "...igCapital8, Quantisimo PubCo and its merger subsidiaries entered into the First Amendment to the Agreement and Plan of Merger, dated as of October 8, 2026 (the \"Quantisimo Merger Agreement\"), and GigCapital8, GigAcquisitions8 Corp., Quantisimo PubCo and Quantisimo entered into a conforming amendment to the Sponsor Support Agreement, dated as of October 8, 2026 (the \"Sponsor Support Agreement\").",
+   "date_text": "May 31, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B5",
+   "id": "1aba5ce2ba6610ac5a5a6619",
+   "precision": "day",
+   "quote": "Among other things, the First Amendment:. . \u25cf extends the outside date, after which either party may terminate the Quantisimo Merger Agreement, from March 31, 2027 to May 31, 2027; . . \u25cf extends from October 31, 2026 to December 15, 2026 the date by which Quantisimo must deliver certain financial statements to GigCapital8, and GigCapital8 waives any breach arising from Quantisimo not delivering those statements by October 31, 2026; . . \u25cf raises GigCapital8's cap on extended transaction expenses from $7,500,000 to $7,875,000; . . \u25cf corrects a clerical error that overstated by 5,000 the numbe...",
+   "retrieved_at": "2026-12-17T15:24:20+00:00",
+   "section": "Recent Developments",
+   "symbol": "LAES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+   "window_end": "2027-05-31",
+   "window_start": "2027-05-31"
+  },
   "1abbb2730cb85c85478b651b": {
    "accepted_at": "2026-11-12T21:11:38.000Z",
    "accession": "0001628280-26-073392",
@@ -7812,6 +7833,27 @@
    "window_end": "2030-09-30",
    "window_start": "2030-09-30"
   },
+  "4375a050983ec89ffbf901d4": {
+   "accepted_at": "2026-12-17T15:01:14.000Z",
+   "accession": "0001213900-26-130325",
+   "category": "listing_compliance",
+   "certainty": "conditional",
+   "cik": 1951222,
+   "company": null,
+   "context": "WISeQey and SEALSQ, together with Quantisimo, a special purpose vehicle jointly established by them, entered into the Quantisimo Merger Agreement, dated as of October 8, 2026, with GigCapital8, a publicly traded special purpose acquisition company (\"SPAC\"), and Quantisimo PubCo, a newly formed British Virgin Islands holding company, relating to the proposed public listing of Quantisimo.",
+   "date_text": "May 31, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B5",
+   "id": "4375a050983ec89ffbf901d4",
+   "precision": "day",
+   "quote": "The proposed transaction is subject to extensive regulatory, disclosure and shareholder approval requirements under U.S. securities laws, including approval by GigCapital8's shareholders, the effectiveness of a registration statement on Form F-4 and the approval of Quantisimo PubCo's listing on Nasdaq, and either party may terminate the Quantisimo Merger Agreement if the closing has not occurred on or before May 31, 2027.",
+   "retrieved_at": "2026-12-17T15:24:20+00:00",
+   "section": "Risk Factors",
+   "symbol": "LAES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+   "window_end": "2027-05-31",
+   "window_start": "2027-05-31"
+  },
   "438e76ae0eadb816fe02d261": {
    "accepted_at": "2026-09-09T11:11:04.000Z",
    "accession": "0001104659-26-106128",
@@ -11130,6 +11172,27 @@
    "window_end": "2026-12-24",
    "window_start": "2026-12-24"
   },
+  "5bfaef7dd07df2a94db2db23": {
+   "accepted_at": "2026-12-17T14:43:09.000Z",
+   "accession": "0001213900-26-130319",
+   "category": "financing",
+   "certainty": "conditional",
+   "cik": 1951222,
+   "company": null,
+   "context": "The offering price is $3.00 per Ordinary Share and $2.9999 per Pre-Funded Warrant.",
+   "date_text": "December 17, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "5bfaef7dd07df2a94db2db23",
+   "precision": "day",
+   "quote": "The closing of the Offering is expected to occur on or about December 17, 2026, subject to customary closing conditions.. .",
+   "retrieved_at": "2026-12-17T15:24:21+00:00",
+   "section": null,
+   "symbol": "LAES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130319/ea0315741-6k_sealsq.htm",
+   "window_end": "2026-12-17",
+   "window_start": "2026-12-17"
+  },
   "5c5a22a5448d0f2d84127326": {
    "accepted_at": "2026-12-17T13:12:02.000Z",
    "accession": "0001104659-26-138101",
@@ -11612,6 +11675,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
    "window_end": "2035-11-30",
    "window_start": "2035-11-01"
+  },
+  "6072a5e8f9defc5567c387d8": {
+   "accepted_at": "2026-12-17T15:01:14.000Z",
+   "accession": "0001213900-26-130325",
+   "category": "deployment",
+   "certainty": "conditional",
+   "cik": 1951222,
+   "company": null,
+   "context": "See \" Plan of Distribution \" for additional information regarding Placement Agent fees and estimated expenses. . .",
+   "date_text": "December 17, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B5",
+   "id": "6072a5e8f9defc5567c387d8",
+   "precision": "day",
+   "quote": "The delivery to purchasers of the securities offered and sold in this offering is expected to be made on or about December 17, 2026, subject to satisfaction of certain customary closing conditions. . .",
+   "retrieved_at": "2026-12-17T15:24:20+00:00",
+   "section": "Risk Factors",
+   "symbol": "LAES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+   "window_end": "2026-12-17",
+   "window_start": "2026-12-17"
   },
   "609e2543cc6373e4e9788960": {
    "accepted_at": "2026-06-12T10:04:16.000Z",
@@ -21945,6 +22029,27 @@
    "window_end": "2030-08-31",
    "window_start": "2030-08-01"
   },
+  "b250d3df83c9de5751196fbf": {
+   "accepted_at": "2026-12-17T15:01:14.000Z",
+   "accession": "0001213900-26-130325",
+   "category": "deployment",
+   "certainty": "conditional",
+   "cik": 1951222,
+   "company": null,
+   "context": "...r revised legislation, the outcome of tax audits or changes in international tax treaties which may impact its results of operations as well as its ability to accurately estimate tax credits, benefits, deductions and provisions and to realize deferred tax assets; . . \u25cf Fluctuations in the exchange rates between the U.S. dollar and the other major currencies SEALSQ uses for its operations; . . .",
+   "date_text": "May 31, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B5",
+   "id": "b250d3df83c9de5751196fbf",
+   "precision": "day",
+   "quote": "S- vi . . . . . \u25cf SEALSQ's ability to collect accounts receivable; . . \u25cf The ability of the parties to complete the proposed business combination among Quantisimo Corp. (\"Quantisimo\"), WISeQey, SEALSQ, GigCapital8 Corp. (\"GigCapital8\") and Quantisimo Holdings Corp. (\"Quantisimo PubCo\") pursuant to the Agreement and Plan of Merger, dated as of October 8, 2026, as amended by the First Amendment thereto, dated November 24, 2026 (the \"First Amendment\"), by the extended outside date of May 31, 2027 or at all, including the satisfaction of closing conditions, the timely delivery of required Quant...",
+   "retrieved_at": "2026-12-17T15:24:20+00:00",
+   "section": "Risk Factors",
+   "symbol": "LAES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+   "window_end": "2027-05-31",
+   "window_start": "2027-05-31"
+  },
   "b251bbd4de502c4f8f29a7c9": {
    "accepted_at": "2026-08-21T20:46:28.000Z",
    "accession": "0001213900-26-092648",
@@ -29337,6 +29442,27 @@
    "window_end": "2032-10-15",
    "window_start": "2032-10-15"
   },
+  "edea70cca8bbb8eecf962530": {
+   "accepted_at": "2026-12-17T15:01:14.000Z",
+   "accession": "0001213900-26-130325",
+   "category": "merger_acquisition",
+   "certainty": "estimated",
+   "cik": 1951222,
+   "company": null,
+   "context": "...igCapital8, Quantisimo PubCo and its merger subsidiaries entered into the First Amendment to the Agreement and Plan of Merger, dated as of October 8, 2026 (the \"Quantisimo Merger Agreement\"), and GigCapital8, GigAcquisitions8 Corp., Quantisimo PubCo and Quantisimo entered into a conforming amendment to the Sponsor Support Agreement, dated as of October 8, 2026 (the \"Sponsor Support Agreement\").",
+   "date_text": "March 31, 2027",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "424B5",
+   "id": "edea70cca8bbb8eecf962530",
+   "precision": "day",
+   "quote": "Among other things, the First Amendment:. . \u25cf extends the outside date, after which either party may terminate the Quantisimo Merger Agreement, from March 31, 2027 to May 31, 2027; . . \u25cf extends from October 31, 2026 to December 15, 2026 the date by which Quantisimo must deliver certain financial statements to GigCapital8, and GigCapital8 waives any breach arising from Quantisimo not delivering those statements by October 31, 2026; . . \u25cf raises GigCapital8's cap on extended transaction expenses from $7,500,000 to $7,875,000; . . \u25cf corrects a clerical error that overstated by 5,000 the numbe...",
+   "retrieved_at": "2026-12-17T15:24:20+00:00",
+   "section": "Recent Developments",
+   "symbol": "LAES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+   "window_end": "2027-03-31",
+   "window_start": "2027-03-31"
+  },
   "ee1404194bfa85fa8acdce1f": {
    "accepted_at": "2026-06-27T01:58:32.000Z",
    "accession": "0001193125-26-286494",
@@ -35265,6 +35391,16 @@
    "at": "2026-12-16T12:24:16+00:00",
    "events": 1,
    "symbol": "XTIA"
+  },
+  "0001213900-26-130319": {
+   "at": "2026-12-17T15:24:21+00:00",
+   "events": 1,
+   "symbol": "LAES"
+  },
+  "0001213900-26-130325": {
+   "at": "2026-12-17T15:24:20+00:00",
+   "events": 5,
+   "symbol": "LAES"
   },
   "0001308179-26-000423": {
    "at": "2026-11-30T18:03:55+00:00",
