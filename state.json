@@ -1306,6 +1306,7 @@
   "mkt:000149315226057031",
   "mkt:000149315226057040",
   "mkt:000149315226057100",
+  "mkt:000149315226057312",
   "mkt:000149469526000022",
   "mkt:000149854726000095",
   "mkt:000150497026000006",
@@ -1485,6 +1486,7 @@
   "move:HQ:2026-12-15:after-hours:down:8",
   "move:HQ:2026-12-16:after-hours:down:8",
   "move:HQ:2026-12-16:regular:down:8",
+  "move:HQ:2026-12-18:regular:down:8",
   "move:INFQ:2026-12-17:regular:up:8",
   "move:IONQ:2026-12-03:up",
   "move:IONQ:2026-12-17:regular:up:8",
@@ -1569,6 +1571,7 @@
   "move:TRLN:2026-12-10:regular:down:8",
   "move:TRLN:2026-12-11:regular:up:15",
   "move:TRLN:2026-12-11:regular:up:8",
+  "move:TRLN:2026-12-18:regular:down:8",
   "move:TSEM:2026-12-16:regular:up:8",
   "move:TSEM:2026-12-17:regular:up:8",
   "move:VMAR:2026-12-10:pre-market:up:8",
@@ -1846,6 +1849,7 @@
   "news:IonQ Federal Executive Chairman Robert Cardillo Joins Syntasa Board - ExecutiveBiz",
   "news:IonQ Gains 6% Alongside Rigetti but Is Still Down 33% This Year. What Will It Take to Get IONQ Stock Back to $45? - 24/7",
   "news:IonQ Inc Options Spot-On: On November 30th, 88,764 Contracts Were Traded, With 707.03K Open Interest - Moomoo",
+  "news:IonQ Is Down 20% in 2026 Despite Today's 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $4",
   "news:IonQ Is Up 11% in a Week. Is the Encryption Scare Really That Good? - Yahoo Finance",
   "news:IonQ Lands At No. 67 On Deloitte's Tech Fast 500 List - Quantum Zeitgeist",
   "news:IonQ Lands UK and Utah Quantum Deals, but Shares Barely Budge as Tech Stocks Slide - BigGo Finance",
@@ -2041,6 +2045,7 @@
   "news:Quantum Computers to Strengthen French Armed Forces: \u20ac108 Million Allocated for Development - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
   "news:Quantum Computing Companies in 2026 (85 Major Players) - The Quantum Insider",
   "news:Quantum Computing Inc. launches Dirac-3S quantum optimization machine - scanx.trade",
+  "news:Quantum Computing Investors List (2,300+ Investors) | TQI - The Quantum Insider",
   "news:Quantum Computing Pioneer D-Wave Buying Defense Contractor Davidson - Forbes",
   "news:Quantum Computing Stocks 2026: IonQ, D-Wave, Rigetti Guide - Intellectia AI",
   "news:Quantum Computing Stocks Are Wildly Volatile, and 2 Companies Deserve Close Attention - NAI500",
@@ -2103,6 +2108,7 @@
   "news:Rigetti vs D-Wave: Quantum Stocks Under $10, Each Counting on One Big Delivery - 24/7 Wall St.",
   "news:Rigetti vs D-Wave: Quantum Stocks Under $10, Each Counting on One Big Delivery - Yahoo Finance",
   "news:Rigetti, IonQ, D-Wave Break Out as Encryption Doomsday Fears Grip Wall Street - Benzinga",
+  "news:Riverlane Forecasts Quantum Error Correction's Shift To Engineering - Quantum Zeitgeist",
   "news:Roundhill Investments Launches Quantum Computing ETF (QC) - TradingView",
   "news:Rumors China Tested A New Space Weapon Confirmed By The Pentagon \u2013 What To Know - IFLScience",
   "news:SA Asks: What's the best-positioned quantum computing stock right now? (IBM) - Seeking Alpha",
@@ -2401,7 +2407,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-18T10:19:37-05:00",
- "13d_last": "2026-12-17T21:32:15-05:00",
- "form144_last": "2026-12-18T10:13:22-05:00"
+ "market_last": "2026-12-18T11:22:13-05:00",
+ "13d_last": "2026-12-18T11:03:18-05:00",
+ "form144_last": "2026-12-18T11:02:23-05:00"
 }
