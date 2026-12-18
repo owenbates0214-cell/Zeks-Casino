@@ -3233,5 +3233,72 @@
   "district": "CA50",
   "filed": "2026-12-16",
   "trades": []
+ },
+ "20038013": {
+  "member": "Hon. Steve Cohen",
+  "district": "TN09",
+  "filed": "2026-12-17",
+  "trades": []
+ },
+ "20038047": {
+  "member": "Hon. Thomas H. Kean",
+  "district": "NJ07",
+  "filed": "2026-12-17",
+  "trades": [
+   {
+    "ticker": "AKAM",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/25/2026",
+    "notified": "12/02/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "kamai Technologies, Inc. - Common P 11/25/2026 12/02/2026 $1,001 - $15,000 Stock"
+   },
+   {
+    "ticker": "ESAB",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/12/2026",
+    "notified": "12/02/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "ESAB Corporation Common Stock S (partial) 11/12/2026 12/02/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "FIS",
+    "asset": "ST",
+    "type": "S",
+    "date": "11/10/2026",
+    "notified": "12/02/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "Information S 11/10/2026 12/02/2026 $1,001 - $15,000 Services, Inc. Common Stock"
+   },
+   {
+    "ticker": "NVT",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/03/2026",
+    "notified": "12/02/2026",
+    "amount": "$1,001 - $15,000",
+    "name": " Electric plc Ordinary Shares S (partial) 11/03/2026 12/02/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "SYK",
+    "asset": "ST",
+    "type": "S (partial)",
+    "date": "11/30/2026",
+    "notified": "12/15/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "yker Corporation Common Stock S (partial) 11/30/2026 12/15/2026 $1,001 - $15,000"
+   },
+   {
+    "ticker": "TLN",
+    "asset": "ST",
+    "type": "P",
+    "date": "11/10/2026",
+    "notified": "12/02/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "$200? Talen Energy Corporation"
+   }
+  ]
  }
 }
