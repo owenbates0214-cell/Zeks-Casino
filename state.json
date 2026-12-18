@@ -1484,6 +1484,7 @@
   "move:GLXY:2026-12-17:pre-market:up:8",
   "move:GLXY:2026-12-17:regular:up:15",
   "move:GLXY:2026-12-17:regular:up:8",
+  "move:GTBIF:2026-12-18:regular:down:25",
   "move:HQ:2026-12-03:up",
   "move:HQ:2026-12-11:regular:up:8",
   "move:HQ:2026-12-14:regular:down:15",
@@ -1521,6 +1522,7 @@
   "move:LAES:2026-12-16:pre-market:down:15",
   "move:LAES:2026-12-16:pre-market:down:25",
   "move:LAES:2026-12-16:regular:down:25",
+  "move:LAES:2026-12-18:regular:up:8",
   "move:MSTR:2026-12-10:regular:down:8",
   "move:MSTR:2026-12-16:regular:down:8",
   "move:MSTR:2026-12-17:regular:up:8",
@@ -1679,6 +1681,7 @@
   "news:Bitcoin crashes below $48,000 for the first time since February 2024 - TradingView",
   "news:Bitcoin falls below $50,000 amid AI and quantum computing concerns - Chosunbiz",
   "news:Bitcoin plunges below $52,000 as quantum fears hit crypto - MLQ.ai",
+  "news:Breakthrough Simulation of High-Energy Particle Collisions on a Quantum Computer - Caltech",
   "news:Britain picks IonQ and Rigetti to build test quantum computers at cost, pending final contracts - Stock Titan",
   "news:Britain picks IonQ and Rigetti to build test quantum computers at cost, pending final contracts - StockTitan",
   "news:Broadband Breakfast on December 9, 2026 \u2013 Quantum Computing and AI - Broadband Breakfast",
@@ -1900,6 +1903,7 @@
   "news:IonQ and Indian Institute of Science Plan Quantum Computing Center in Bengaluru - HPCwire",
   "news:IonQ and Indian Institute of Science Sign Memorandum of... - Quantisnow",
   "news:IonQ and Notch Compute sign multi-year quantum deal for Utah - Yahoo Finance",
+  "news:IonQ and UAE Cyber Security Council Announce Strategic Collaboration to Explore Quantum Center of Excellence - Quantum C",
   "news:IonQ gets \u00a312.9m contract to build 256qubit quantum computer - Electronics Weekly",
   "news:IonQ inks MOU with Indian Institute of Science to advance quantum computing - Seeking Alpha",
   "news:IonQ inks MOU with Indian Institute of Science to advance quantum computing - TradingView",
@@ -2073,6 +2077,7 @@
   "news:Quantum Risk: What Security Leaders Need to Know - Recorded Future",
   "news:Quantum Science Center Launches Hybrid Computing Ecosystem - Mirage News",
   "news:Quantum Science Center Shares Tools For Hybrid Quantum-HPC Workflows - Quantum Zeitgeist",
+  "news:Quantum Stock Tracker: NSA Encryption Warning Sets Off a Month of Rallies - Benzinga",
   "news:Quantum X Labs Aligns With U.S. Government's - Moomoo",
   "news:Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthr",
   "news:Quantum X Labs Signs a Quantum Computing Systems Manufacturing and Sales Agreement with Odem Scientific Applications - Y",
@@ -2085,6 +2090,7 @@
   "news:Quantum computing surges through CHIPS Act - Electronics360",
   "news:Quantum purity (IMAGE) - EurekAlert!",
   "news:Quantum-HPC Ecosystem Software Now Available on GitHub - HPCwire",
+  "news:Quantum-Safe Security Is Becoming a Core Skill for Security Teams - IonQ",
   "news:QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer - Quantum Computing Rep",
   "news:QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M - The Quantum Insider",
   "news:RGTI: Rigetti Computing Inc. filed SEC Form 8-K: Regulation FD... - Quantisnow",
@@ -2423,7 +2429,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-18T13:21:34-05:00",
+ "market_last": "2026-12-18T14:20:34-05:00",
  "13d_last": "2026-12-18T13:10:40-05:00",
- "form144_last": "2026-12-18T13:06:17-05:00"
+ "form144_last": "2026-12-18T14:04:34-05:00"
 }
