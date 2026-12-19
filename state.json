@@ -99,6 +99,7 @@
   "13d:0002170180-26-000001",
   "144:000090514826005379",
   "144:000090514826005410",
+  "144:000091957426008514",
   "144:000095010326019385",
   "144:000095010326019430",
   "144:000110583826000012",
@@ -1364,6 +1365,8 @@
   "mkt:000151028126000554",
   "mkt:000151028126000555",
   "mkt:000151028126000556",
+  "mkt:000151028126000557",
+  "mkt:000151028126000558",
   "mkt:000153137626000015",
   "mkt:000154065526000045",
   "mkt:000155359926000004",
@@ -1857,6 +1860,7 @@
   "news:Infleqtion (INFQ) Could Be 45% Undervalued On Its Index Removal Rebound - Yahoo Finance",
   "news:Infleqtion (INFQ) Could Be 68% Undervalued After Nvidia Quantum Center Win - Simply Wall St",
   "news:Infleqtion (INFQ) Could Be 68% Undervalued On Nvidia Quantum Center News - Yahoo Finance",
+  "news:Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research - Yahoo Finance",
   "news:Infleqtion (INFQ) Deepened Its Quantum Computing Partnerships Across Finance Networking And Research - Yahoo Finance Aus",
   "news:Infleqtion (INFQ) Just Delivered Something Investors Were Waiting For - Yahoo Finance",
   "news:Infleqtion (INFQ) Lands \u00a314 Million UK Deal To Build A 1,000 Qubit Quantum Computer - Yahoo Finance",
@@ -2153,6 +2157,7 @@
   "news:Rigetti Computing (RGTI) Invests $15 Million In Quantum Error Correction - Yahoo Finance",
   "news:Rigetti Computing (RGTI) Lands 108 Qubit UK Quantum Testbed Contract - Yahoo Finance",
   "news:Rigetti Computing (RGTI) Lands 108 Qubit UK Testbed And Scales Quantum Chip Production - Simply Wall St",
+  "news:Rigetti Computing (RGTI) Stock Looks Overvalued Against Industry Book Value - Yahoo Finance",
   "news:Rigetti Computing (RGTI) invests US$15M in Riverlane - Mugglehead Investment Magazine",
   "news:Rigetti Computing CTO Bestwick Exercises 35,000 Options - StockTitan",
   "news:Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End ",
@@ -2477,7 +2482,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-18T19:21:40-05:00",
+ "market_last": "2026-12-18T20:21:12-05:00",
  "13d_last": "2026-12-18T19:08:49-05:00",
- "form144_last": "2026-12-18T19:16:21-05:00"
+ "form144_last": "2026-12-18T20:09:17-05:00"
 }
