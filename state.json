@@ -863,6 +863,7 @@
   "f4:0001510281-26-000542:Saba Capital Management, L.P.:2026-12-14:8214.0:19.62",
   "f4:0001510281-26-000545:Saba Capital Management, L.P.:2026-12-15:4261.0:19.45",
   "f4:0001510281-26-000550:Saba Capital Management, L.P.:2026-12-16:34111.0:19.18",
+  "f4:0001510281-26-000556:Saba Capital Management, L.P.:2026-12-17:50812.0:19.15",
   "f4:0001560849-26-000022:rahim rami:2026-12-17:21283.0:47.1045",
   "f4:0001563411-26-000202:Deslarzes Jean-Christophe:2026-11-02:1800.0:23.41",
   "f4:0001628280-26-075382:Troim Tor Olav:2026-11-20:9000000.0:3.3835",
@@ -1361,6 +1362,8 @@
   "mkt:000151028126000550",
   "mkt:000151028126000552",
   "mkt:000151028126000554",
+  "mkt:000151028126000555",
+  "mkt:000151028126000556",
   "mkt:000153137626000015",
   "mkt:000154065526000045",
   "mkt:000155359926000004",
@@ -1697,6 +1700,7 @@
   "news:Atom Computing Expands International Presence with Toronto Office to Develop Key Quantum Technologies - AiThority",
   "news:Atom Computing Expands International Presence with Toronto Office to Develop Key Quantum Technologies - Yahoo Finance",
   "news:Atom Computing Expands Internationally with Toronto Office - HPCwire",
+  "news:Atom Computing Opens Toronto Research and Development Office for Quantum Photonics - Quantum Computing Report",
   "news:Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation to Scale Fault-Tolerant Quantum System Manufacturi",
   "news:Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation - The Quantum Insider",
   "news:Atom Computing to Advance Fault-Tolerant Quantum Deployment With $355M Series D - GovCon Wire",
@@ -1906,6 +1910,7 @@
   "news:IonQ Gains 6% Alongside Rigetti but Is Still Down 33% This Year. What Will It Take to Get IONQ Stock Back to $45? - 24/7",
   "news:IonQ Inc Options Spot-On: On November 30th, 88,764 Contracts Were Traded, With 707.03K Open Interest - Moomoo",
   "news:IonQ Is Down 20% in 2026 Despite Today's 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $4",
+  "news:IonQ Is Down 20% in 2026 Despite Today\u2019s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $4",
   "news:IonQ Is Up 11% in a Week. Is the Encryption Scare Really That Good? - Yahoo Finance",
   "news:IonQ Lands At No. 67 On Deloitte's Tech Fast 500 List - Quantum Zeitgeist",
   "news:IonQ Lands UK and Utah Quantum Deals, but Shares Barely Budge as Tech Stocks Slide - BigGo Finance",
@@ -2472,7 +2477,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-18T18:20:40-05:00",
- "13d_last": "2026-12-18T17:18:14-05:00",
- "form144_last": "2026-12-18T17:42:35-05:00"
+ "market_last": "2026-12-18T19:21:40-05:00",
+ "13d_last": "2026-12-18T19:08:49-05:00",
+ "form144_last": "2026-12-18T19:16:21-05:00"
 }
