@@ -1243,6 +1243,8 @@
   "mkt:000094562126001516",
   "mkt:000095010326019036",
   "mkt:000095014226003295",
+  "mkt:000100888626000271",
+  "mkt:000100888626000272",
   "mkt:000101297526001130",
   "mkt:000101297526001142",
   "mkt:000101297526001159",
@@ -1337,6 +1339,8 @@
   "mkt:000119312526503585",
   "mkt:000119312526505333",
   "mkt:000119312526505334",
+  "mkt:000119312526505619",
+  "mkt:000119312526505817",
   "mkt:000121390026124971",
   "mkt:000121390026125461",
   "mkt:000121390026126134",
@@ -1375,6 +1379,7 @@
   "mkt:000139834426021490",
   "mkt:000139834426021648",
   "mkt:000139834426021945",
+  "mkt:000139834426022121",
   "mkt:000142532426000005",
   "mkt:000143774926038812",
   "mkt:000143774926040179",
@@ -1914,6 +1919,7 @@
   "news:House Rules tees up full vote on NDAA, FISA renewal - CyberScoop",
   "news:How First Gate Model Sale Will Impact D Wave Quantum Stock - Yahoo Finance",
   "news:How the U.S. Aims to Protect Its Quantum Computing Edge With New Export Controls - Barron's",
+  "news:How to Play the 50%+ Rally in IonQ Stock This Month - Barchart.com",
   "news:IBM (IBM) Joined A $40 Million Quantum Drug Design Program - Yahoo Finance",
   "news:IBM (IBM) Stock May Trade At A Discount After Quantum Revenue Forecast - Yahoo Finance",
   "news:IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today - Yahoo Fina",
@@ -2149,6 +2155,7 @@
   "news:Planning for Quantum Insecurity - WSJ",
   "news:Post-quantum cryptography and theoretical apocalypses - Inquirer Technology",
   "news:Post-quantum cryptography gains momentum following an NSA warning - Inspenet",
+  "news:Post-quantum cryptography just moved up your roadmap - DevPro Journal",
   "news:Prediction markets, digital dollar face new curbs in Senate defense bill - TradingView",
   "news:Preparing for a Quantum Leap in Scientific Quantum Computing - Newswise",
   "news:Preparing for a quantum leap in scientific quantum computing | Newswise - Newswise",
@@ -2611,7 +2618,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-21T17:21:49-05:00",
- "13d_last": "2026-12-21T17:21:03-05:00",
- "form144_last": "2026-12-21T17:21:59-05:00"
+ "market_last": "2026-12-21T18:21:10-05:00",
+ "13d_last": "2026-12-21T18:21:26-05:00",
+ "form144_last": "2026-12-21T18:20:56-05:00"
 }
