@@ -1542,6 +1542,7 @@
   "move:GLXY:2026-12-17:regular:up:8",
   "move:GTBIF:2026-12-18:regular:down:15",
   "move:GTBIF:2026-12-18:regular:down:25",
+  "move:GTBIF:2026-12-21:regular:down:8",
   "move:HQ:2026-12-03:up",
   "move:HQ:2026-12-11:regular:up:8",
   "move:HQ:2026-12-14:regular:down:15",
@@ -1614,6 +1615,7 @@
   "move:PWCM:2026-12-18:after-hours:up:15",
   "move:PWCM:2026-12-18:after-hours:up:8",
   "move:PWCM:2026-12-18:regular:up:8",
+  "move:PWCM:2026-12-21:regular:up:15",
   "move:QBTS:2026-12-17:regular:up:8",
   "move:QBTS:2026-12-18:regular:up:8",
   "move:QNT:2026-12-03:up",
@@ -1657,6 +1659,7 @@
   "move:TSEM:2026-12-17:regular:up:8",
   "move:URG:2026-12-18:regular:up:8",
   "move:URG:2026-12-21:pre-market:up:8",
+  "move:URG:2026-12-21:regular:down:8",
   "move:VMAR:2026-12-10:pre-market:up:8",
   "move:VMAR:2026-12-15:regular:up:8",
   "move:VMAR:2026-12-16:regular:up:15",
@@ -1962,6 +1965,7 @@
   "news:IonQ Is Up 11% in a Week. Is the Encryption Scare Really That Good? - Yahoo Finance",
   "news:IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - 24/7 Wall St.",
   "news:IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - AOL.com",
+  "news:IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - The Globe and Mail",
   "news:IonQ Lands At No. 67 On Deloitte's Tech Fast 500 List - Quantum Zeitgeist",
   "news:IonQ Lands UK and Utah Quantum Deals, but Shares Barely Budge as Tech Stocks Slide - BigGo Finance",
   "news:IonQ Lands a \u00a312.9 Million UK Deal. A 22% Gross Margin Is the Bigger Problem - TIKR.com",
@@ -2403,6 +2407,7 @@
   "pol:fr:2026-25903",
   "pol:ptr:20021826:GOOGL:ST:11/20/2026",
   "pol:ptr:20035831:GOOGL:ST:11/03/2026",
+  "pol:ptr:20036884:ANT:ST:11/19/2026",
   "pol:ptr:20037940:NVDA:ST:11/10/2026",
   "pol:ptr:20037940:NVDA:ST:11/30/2026",
   "pol:ptr:20037952:LLY:ST:11/17/2026",
@@ -2410,6 +2415,8 @@
   "pol:ptr:20038026:BE:ST:11/20/2026",
   "pol:ptr:20038026:COHR:ST:11/20/2026",
   "pol:ptr:20038026:DELL:ST:11/20/2026",
+  "pol:ptr:20038037:DELL:ST:12/11/2026",
+  "pol:ptr:20038037:NVDA:ST:12/11/2026",
   "pol:wh:doral-declaration",
   "pol:wh:establishing-the-national-compact-to-defeat-violent-crime",
   "pol:wh:national-security-presidential-memorandum-nspm-19",
@@ -2556,7 +2563,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-21T13:20:00-05:00",
+ "market_last": "2026-12-21T14:21:49-05:00",
  "13d_last": "2026-12-21T08:46:14-05:00",
- "form144_last": "2026-12-21T13:04:53-05:00"
+ "form144_last": "2026-12-21T13:59:48-05:00"
 }
