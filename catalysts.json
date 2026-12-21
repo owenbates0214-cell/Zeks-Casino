@@ -21000,6 +21000,27 @@
    "window_end": "2026-12-17",
    "window_start": "2026-12-17"
   },
+  "a6fc6312f8f98df241303e72": {
+   "accepted_at": "2026-12-21T21:19:28.000Z",
+   "accession": "0001104659-26-139629",
+   "category": "deployment",
+   "certainty": "estimated",
+   "cik": 1564180,
+   "company": null,
+   "context": "The closing for the remainder of the Common Units is expected to occur in January, 2027.",
+   "date_text": "December 21, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "SCHEDULE 13D/A",
+   "id": "a6fc6312f8f98df241303e72",
+   "precision": "day",
+   "quote": "The Schedule 13D is also being filed to report that on December 21, 2026 KNOT delivered a non-binding offer (the \"Offer Letter\") to the board of directors (the \"Board\") of the Partnership to acquire all of the issued and outstanding Common Units that are not already beneficially owned by KNOT in exchange for cash.",
+   "retrieved_at": "2026-12-21T21:29:04+00:00",
+   "section": "Item 1. Security and Issuer",
+   "symbol": "KNOP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139629/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "window_end": "2026-12-21",
+   "window_start": "2026-12-21"
+  },
   "a70a79bcb065d57a5aa319fa": {
    "accepted_at": "2026-11-16T21:30:07.000Z",
    "accession": "0001640384-26-000019",
@@ -33079,6 +33100,11 @@
    "events": 0,
    "symbol": "KNOP"
   },
+  "0001085146-26-000970": {
+   "at": "2026-12-21T21:29:05+00:00",
+   "events": 0,
+   "symbol": "KNOP"
+  },
   "0001104659-26-060735": {
    "at": "2026-11-30T18:07:45+00:00",
    "events": 0,
@@ -33968,6 +33994,11 @@
    "at": "2026-12-21T13:23:30+00:00",
    "events": 0,
    "symbol": "VMAR"
+  },
+  "0001104659-26-139629": {
+   "at": "2026-12-21T21:29:04+00:00",
+   "events": 1,
+   "symbol": "KNOP"
   },
   "0001137789-26-000300": {
    "at": "2026-11-30T18:03:16+00:00",
