@@ -1597,6 +1597,7 @@
   "move:NANO:2026-12-16:regular:up:8",
   "move:NANO:2026-12-17:regular:up:8",
   "move:NANO:2026-12-21:regular:down:15",
+  "move:NANO:2026-12-21:regular:down:8",
   "move:NVDA:2026-12-17:regular:up:8",
   "move:PRME:2026-12-17:regular:up:8",
   "move:PWCM:2026-11-30:up",
@@ -1631,6 +1632,7 @@
   "move:SANA:2026-12-14:regular:down:8",
   "move:SANA:2026-12-21:pre-market:up:8",
   "move:SANA:2026-12-21:regular:up:15",
+  "move:SANA:2026-12-21:regular:up:25",
   "move:SIMO:2026-12-16:regular:up:8",
   "move:SLS:2026-12-01:up",
   "move:SLS:2026-12-14:down",
@@ -1958,6 +1960,8 @@
   "news:IonQ Is Down 20% in 2026 Despite Today's 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $4",
   "news:IonQ Is Down 20% in 2026 Despite Today\u2019s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $4",
   "news:IonQ Is Up 11% in a Week. Is the Encryption Scare Really That Good? - Yahoo Finance",
+  "news:IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - 24/7 Wall St.",
+  "news:IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - AOL.com",
   "news:IonQ Lands At No. 67 On Deloitte's Tech Fast 500 List - Quantum Zeitgeist",
   "news:IonQ Lands UK and Utah Quantum Deals, but Shares Barely Budge as Tech Stocks Slide - BigGo Finance",
   "news:IonQ Lands a \u00a312.9 Million UK Deal. A 22% Gross Margin Is the Bigger Problem - TIKR.com",
@@ -2353,6 +2357,7 @@
   "news:Why Quantinuum Stock Surged 65% This Week - The Globe and Mail",
   "news:Why Rigetti (RGTI) Stock Is Surging Toward New Highs\u2014And Is It Buyable at $26? - TradingKey",
   "news:Why everyone is now talking about quantum encryption - San Mateo Daily Journal",
+  "news:Why is bitcoin plunging? Experts explain - ABC News - Breaking News, Latest News and Videos",
   "news:Why is the US government calling for a mandatory transition to Post-Quantum Cryptography for companies and organizations",
   "news:Will AI Eat Quantum Computing\u2019s Lunch - The Tech Buzz",
   "news:Will IONQ Stock Reach $100 Before 2030? What It Would Take and the Long-Term Case - MEXC",
@@ -2372,6 +2377,7 @@
   "news:memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed - The Quantum Insider",
   "news:\u00a314M ProQure Project Gains Neutral Atom Quantum Boost - Quantum Zeitgeist",
   "news:\u2018Like building the airplane while it's flying\u2019: Federal contractors brace for upcoming encryption rules that could cost ",
+  "news:\u2018The Real Risk Lies in Rushing,\u2019 Says Michael Saylor on Bitcoin\u2019s Quantum Threat. Strategy Stock Is Down 61% This Year a",
   "news:\u2018The World\u2019s Most Capable Quantum Systems,\u2019 Says IonQ CEO Niccolo de Masi. The Stock Has Jumped 17% in a Week. Here\u2019s Wh",
   "news:\u201cBetween 100x and 10,000x Faster\u201d for Most Algorithms, Says IonQ\u2019s CEO. Bold, but Revenue Has to Follow - TIKR.com",
   "pol:award:AMRC:CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900:2026-11-30",
@@ -2415,6 +2421,7 @@
   "pol:wh:the-trump-route-for-international-peace-and-prosperity-accords-declaration",
   "pr:A richer alphabet for the brain: Cogitat lays the foundation for scaling brain AI as it outperforms larger models at Neu",
   "pr:AI-Powered Personalized Learning and EdTech Tutoring Platforms Market Forecast to Grow from $10.03 Billion (2026) to $23",
+  "pr:AVerMedia\u2019s Robotics Development Kit Simplifies 3D Vision Setup with RealSense and NVIDIA Jetson - Business Wire",
   "pr:Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell - GlobeNewswire",
   "pr:Advia Credit Union Cuts Call Abandonment by 74% and Frees Up Agents for High-Value Member Interactions with Five9 - Busi",
   "pr:Aerospace & Defense - PR Newswire",
@@ -2549,7 +2556,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-21T12:21:33-05:00",
+ "market_last": "2026-12-21T13:20:00-05:00",
  "13d_last": "2026-12-21T08:46:14-05:00",
- "form144_last": "2026-12-21T11:56:08-05:00"
+ "form144_last": "2026-12-21T13:04:53-05:00"
 }
