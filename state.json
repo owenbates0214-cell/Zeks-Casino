@@ -1513,6 +1513,7 @@
   "move:CAPR:2026-12-15:regular:down:8",
   "move:CAPR:2026-12-16:regular:down:8",
   "move:CAPR:2026-12-17:regular:up:8",
+  "move:CAPR:2026-12-21:regular:down:8",
   "move:CEF:2026-12-11:after-hours:up:8",
   "move:COHR:2026-12-17:regular:up:8",
   "move:CRVO:2026-12-10:pre-market:up:8",
@@ -1558,6 +1559,7 @@
   "move:KDK:2026-12-15:regular:up:15",
   "move:KDK:2026-12-15:regular:up:8",
   "move:KDK:2026-12-16:regular:down:8",
+  "move:KDK:2026-12-21:regular:down:8",
   "move:KNOP:2026-12-21:pre-market:up:15",
   "move:KNOP:2026-12-21:pre-market:up:8",
   "move:KNOP:2026-12-21:regular:up:15",
@@ -1789,6 +1791,7 @@
   "news:D-Wave (QBTS) agrees to buy Davidson Technologies - Mugglehead Investment Magazine",
   "news:D-Wave (QBTS) signs QuantumCT to US$15M gate-model deal - Mugglehead Investment Magazine",
   "news:D-Wave Announces Seven Investor and Industry Events for Q1 2027 - The Quantum Insider",
+  "news:D-Wave CEO: We have 5 to 7 years to make cryptographies 'quantum-safe' - Yahoo Finance",
   "news:D-Wave Lands $100 Million Revenue Opportunity With New Defense Acquisition - TradingView",
   "news:D-Wave Makes Quantum Leap With Acquisition Of Huntsville\u2019s Davidson Technologies - Huntsville Business Journal",
   "news:D-Wave Quantum (NASDAQ: QBTS) Books 611% Contract Growth While Rigetti (NASDAQ: RGTI) Fights Revenue Decline - Foreign P",
@@ -1928,6 +1931,7 @@
   "news:Infleqtion, Inc. (INFQ) stock price, news, quote and history - Yahoo Finance Singapore",
   "news:Infleqtion, Inc. (INFQ) stock price, news, quote and history - Yahoo Finance UK",
   "news:Inside Quantinuum\u2019s $40 Million Bet to Mass-Produce Quantum Computers - Barron's",
+  "news:Inside Trump\u2019s rush to invest billions of taxpayer dollars in private companies - The Washington Post",
   "news:IonQ & C-DAC Sign MoU to Expand Quantum Access via Qniverse - IonQ",
   "news:IonQ & IISc Partner on Quantum Centre of Excellence in India - IonQ",
   "news:IonQ & Oxford Firms To Build UK\u2019s First Fault-tolerant Quantum Computer - Quantum Zeitgeist",
@@ -2032,6 +2036,7 @@
   "news:Merlin Cyber and Keyfactor Partner to Accelerate Federal Post-Quantum Readiness - citybiz",
   "news:Merlin Cyber and Keyfactor Partner to Bring Automated Cryptographic Discovery and Crypto-Agility to U.S. Federal Agencie",
   "news:Mesa Quantum Awarded $2.1M Direct-to-Phase II SBIR Contract by the Office of the Under Secretary of War for Research & E",
+  "news:Meta Accelerates Post-Quantum Cryptography Migration to End of 2027 Citing AI Cryptanalysis Gains - MLQ.ai",
   "news:Microchip targets multi-decade infrastructure with post-quantum cryptography hardware and software - TradingView",
   "news:Microscopy in Extreme Conditions Unveils Hidden Quantum Behaviors - Newswise",
   "news:Microscopy in extreme conditions unveils hidden quantum behaviors | Newswise - Newswise",
@@ -2318,6 +2323,7 @@
   "news:Vitalik Buterin Says He Will Go Down With Ethereum Amid AI Encryption Storm - Howl.Link",
   "news:WISeQey, Wecan and SEALSQ Bring Post-Quantum Readiness Solutions to the Financial Sector - Yahoo Finance",
   "news:Washington says AI math breakthroughs now threaten encryption. Here is what agencies and contractors must do - CEO Econo",
+  "news:Weekly Recap: D-Wave agrees to acquire Davidson and selected for $1.6 million grant - TradingView",
   "news:Weekly Recap: IonQ signs India center MOU and explores UAE quantum-resistant security - TradingView",
   "news:Weekly Recap: QNT wins UK quantum contract and analysts cut price targets - TradingView",
   "news:Weekly Recap: Revenue up 336%, loss nearly triples and UK quantum contract - TradingView",
@@ -2543,7 +2549,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-21T11:19:34-05:00",
+ "market_last": "2026-12-21T12:21:33-05:00",
  "13d_last": "2026-12-21T08:46:14-05:00",
- "form144_last": "2026-12-21T11:06:18-05:00"
+ "form144_last": "2026-12-21T11:56:08-05:00"
 }
