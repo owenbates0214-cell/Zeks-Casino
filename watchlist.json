@@ -335,9 +335,9 @@
       "note": "BORR add zone near founder's $4.18 buy"
     },
     "PWCM": {
-      "above": 0.55,
-      "below": 0.38,
-      "note": "PWCM: sell into strength; delisting risk"
+      "above": 3.3,
+      "below": 2.28,
+      "note": "PWCM: sell into strength; delisting risk. Levels x6 on 2026-12-21 for 1-for-6 reverse split (pre-split: above 0.55 / below 0.38)."
     },
     "MSTR": {
       "below": 72,
