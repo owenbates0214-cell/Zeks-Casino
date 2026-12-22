@@ -1605,6 +1605,7 @@
   "move:EDRY:2026-12-17:regular:up:15",
   "move:EDRY:2026-12-17:regular:up:8",
   "move:ENLT:2026-12-17:regular:up:8",
+  "move:EVC:2026-12-22:regular:down:8",
   "move:FORM:2026-12-17:regular:up:8",
   "move:FORM:2026-12-22:regular:down:8",
   "move:GLXY:2026-12-10:regular:down:8",
@@ -1729,6 +1730,7 @@
   "move:SMR:2026-12-10:regular:down:8",
   "move:SMR:2026-12-18:regular:up:8",
   "move:SMR:2026-12-21:pre-market:up:8",
+  "move:SMR:2026-12-22:regular:down:8",
   "move:SNDK:2026-12-14:regular:up:8",
   "move:SNDK:2026-12-16:regular:up:8",
   "move:SNDK:2026-12-18:regular:down:8",
@@ -2012,6 +2014,7 @@
   "news:Infleqtion (INFQ) Teams Up On Quantum Networking to Test Interoperable Computing Systems - Yahoo Finance",
   "news:Infleqtion (NYSE:INFQ) Stock Among Today's Most Active: A Look at Nvidia Quantum Computer Installation and Third Quarter",
   "news:Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing - The Quantum Insider",
+  "news:Infleqtion Eyes $10 Billion Quantum Sensing Opportunity \u2014 What Does Rydberg Bring? - Benzinga",
   "news:Infleqtion Founder Dana Anderson Elected to National Academy of Inventors - The Quantum Insider",
   "news:Infleqtion Founder Dr. Dana Anderson Elected Fellow of the National Academy of Inventors - citybiz",
   "news:Infleqtion Inc. (INFQ) Profile, Company FAQs & Facts, Industry, Sector, Employee Strength - Stocktwits",
@@ -2033,6 +2036,7 @@
   "news:Infleqtion to Acquire Rydberg Technologies in Quantum Expansion - grafa.com",
   "news:Infleqtion to Acquire Rydberg Technologies, Accelerating the Commercialization of Quantum RF Sensing - Business Wire",
   "news:Infleqtion to Acquire Rydberg Technologies, Accelerating the Commercialization of Quantum RF Sensing - Infleqtion",
+  "news:Infleqtion to Acquire Rydberg Technologies, Accelerating the Commercialization of Quantum RF Sensing - Yahoo Finance",
   "news:Infleqtion to Acquire Rydberg Technologies, Expanding Quantum RF Sensing Capabilities - citybiz",
   "news:Infleqtion to Buy Rydberg Technologies, Extending Quantum Radio Sensing Push - BigGo Finance",
   "news:Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quant",
@@ -2319,6 +2323,7 @@
   "news:Quantum computing raises long-term encryption risks for connected devices - IOT Insider",
   "news:Quantum computing surges through CHIPS Act - Electronics360",
   "news:Quantum purity (IMAGE) - EurekAlert!",
+  "news:Quantum sensor firm Rydberg is Infleqtion\u2019s first acquisition - BizWest",
   "news:Quantum-HPC Ecosystem Software Now Available on GitHub - HPCwire",
   "news:Quantum-Safe Security Is Becoming a Core Skill for Security Teams - IonQ",
   "news:QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer - Quantum Computing Rep",
@@ -2694,7 +2699,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-22T14:21:27-05:00",
+ "market_last": "2026-12-22T15:21:30-05:00",
  "13d_last": "2026-12-22T14:18:03-05:00",
- "form144_last": "2026-12-22T13:55:13-05:00"
+ "form144_last": "2026-12-22T15:14:31-05:00"
 }
