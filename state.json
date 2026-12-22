@@ -330,6 +330,7 @@
   "cat:d2c0d59360365e00c77db1c4",
   "cat:d3591f97b726b321e404a6b7",
   "cat:d3adf97d1a8ee7d6f7d25cdd",
+  "cat:d65b8be06c976b1754553daa",
   "cat:d83cc888e2f82f486ed7a960",
   "cat:d8cbd49b5986ac20698857d4",
   "cat:d8e8351e2a0a2551fac8b054",
@@ -1805,6 +1806,7 @@
   "news:Atom Computing to Advance Fault-Tolerant Quantum Deployment With $355M Series D - GovCon Wire",
   "news:Auburn physics students take on new questions in quantum materials and fusion - Auburn University",
   "news:Aviatrix Hires Lobbyists as Federal Cloud Security Rules Evolve - Legis1",
+  "news:BAE Systems Wins Spot on DMEA\u2019s $500M Rapid Assured Access Semiconductor Foundry Vehicle - GovCon Wire",
   "news:BAE Systems awarded quantum sensing research contract from Air Force Research Laboratory - Yahoo Finance",
   "news:BAE Systems develops distributed quantum RF sensing testbed for AFRL - Military Aerospace",
   "news:BAE to Build Quantum Radio Sensor That Listens With Excited Atoms - NextGen Defense",
@@ -1879,6 +1881,7 @@
   "news:D-Wave moves deeper into defense with acquisition of $100M contractor - The Business Journals",
   "news:D-Wave to Acquire Davidson Technologies to Expand Government and Defense Business - citybiz",
   "news:D-Wave to Expand Quantum Capabilities With Davidson Technologies Acquisition - GovCon Wire",
+  "news:D-Wave to Showcase Commercial Quantum Computing in Action at CES 2027 - D\u2011Wave Quantum",
   "news:D-Wave to buy defense contractor Davidson to push quantum into government - MLQ.ai",
   "news:D-Wave to buy defense contractor Davidson, eyeing US government quantum work - Dealroom",
   "news:DARPA MXO Pitch Day: $8M Awarded to 16 New Teams - CASRAI",
@@ -2166,6 +2169,7 @@
   "news:Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Pa",
   "news:Opinion | The NSA\u2019s quantum warning is a reason to innovate faster, not panic - The Washington Post",
   "news:Overheard at Reagan: Age-Old Defense Challenges, New Quantum Answers - IonQ",
+  "news:Pentagon awards six companies contracts for domestic semiconductor foundry access - Military Aerospace",
   "news:Pentagon has approved classified version of long-awaited cyber strategy, sources say - Nextgov/FCW",
   "news:Pentagon is developing baseline AI training for personnel - Nextgov/FCW",
   "news:Phasecraft Contracted as Quantum Algorithms Partner Across Six Hardware Teams in UK ProQure Phase 1 - Quantum Computing ",
@@ -2173,6 +2177,7 @@
   "news:PhiWorks Raises $2 Million To Build Quantum Kernel Software - Quantum Zeitgeist",
   "news:PhiWorks Raises $2 Million USD in Pre-Seed Round - The Quantum Insider",
   "news:Planning for Quantum Insecurity - WSJ",
+  "news:Post-quantum Security Now Has Deadlines, And The First Fall In 2027 - Quantum Zeitgeist",
   "news:Post-quantum cryptography and theoretical apocalypses - Inquirer Technology",
   "news:Post-quantum cryptography gains momentum following an NSA warning - Inspenet",
   "news:Post-quantum cryptography just moved up your roadmap - DevPro Journal",
@@ -2279,6 +2284,7 @@
   "news:Quantum-Safe Security Is Becoming a Core Skill for Security Teams - IonQ",
   "news:QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer - Quantum Computing Rep",
   "news:QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M - The Quantum Insider",
+  "news:RGTI Stock Quote Price and Forecast - CNN",
   "news:RGTI: Rigetti Computing Inc. filed SEC Form 8-K: Regulation FD... - Quantisnow",
   "news:RNC chair boosted wealth while investing in companies benefiting from Trump\u2019s agenda - CNN",
   "news:Reading Between the Lines: How Quantum Policy Will Be Shaped in 2027 - IonQ",
@@ -2641,7 +2647,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-21T21:06:06-05:00",
- "13d_last": "2026-12-21T20:24:02-05:00",
- "form144_last": "2026-12-21T20:56:24-05:00"
+ "market_last": "2026-12-22T07:18:23-05:00",
+ "13d_last": "2026-12-22T06:00:39-05:00",
+ "form144_last": "2026-12-22T06:55:10-05:00"
 }

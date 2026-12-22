@@ -16485,6 +16485,27 @@
    "window_end": "2028-04-30",
    "window_start": "2028-04-01"
   },
+  "84ac3959215807a58c4c0d07": {
+   "accepted_at": "2026-12-22T11:01:04.000Z",
+   "accession": "0001178913-26-005808",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1922641,
+   "company": null,
+   "context": "The Company plans on allocating the net proceeds from the offering towards execution of its growth plan, including, among others, investment in new projects, debt refinancing and portfolio expansion.",
+   "date_text": "September 1, 2033",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "84ac3959215807a58c4c0d07",
+   "precision": "day",
+   "quote": "The Notes mature on September 1, 2033.. .",
+   "retrieved_at": "2026-12-22T12:24:27+00:00",
+   "section": null,
+   "symbol": "ENLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005808/zk2636696.htm",
+   "window_end": "2033-09-01",
+   "window_start": "2033-09-01"
+  },
   "84bead5214bb9b06619aefb9": {
    "accepted_at": "2026-08-26T20:01:02.000Z",
    "accession": "0001193125-26-368249",
@@ -27237,6 +27258,27 @@
    "window_end": "2031-10-15",
    "window_start": "2031-10-15"
   },
+  "d65b8be06c976b1754553daa": {
+   "accepted_at": "2026-12-22T11:01:04.000Z",
+   "accession": "0001178913-26-005808",
+   "category": "listing_compliance",
+   "certainty": "estimated",
+   "cik": 1922641,
+   "company": null,
+   "context": "By Way of an Expansion of its Existing Series G Notes . .",
+   "date_text": "December 22, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "d65b8be06c976b1754553daa",
+   "precision": "day",
+   "quote": "Tel Aviv, Israel, December 22, 2026, Enlight Renewable Energy Ltd. (NASDAQ: ENLT, TASE: ENLT) (the \" Company \") is considering, and the Board of Directors of the Company has authorized management to prepare for, a notes offering in Israel, by way of an expansion of its existing 5% unsecured series G notes, which are listed on the Tel Aviv Stock Exchange (the \" Notes \" and the \" Offering ,\" respectively).",
+   "retrieved_at": "2026-12-22T12:24:27+00:00",
+   "section": null,
+   "symbol": "ENLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005808/zk2636696.htm",
+   "window_end": "2026-12-22",
+   "window_start": "2026-12-22"
+  },
   "d6b14435ba740e74d91ec4e3": {
    "accepted_at": "2026-08-12T10:01:49.000Z",
    "accession": "0001178913-26-004045",
@@ -34613,6 +34655,21 @@
    "events": 2,
    "symbol": "ENLT"
   },
+  "0001178913-26-005808": {
+   "at": "2026-12-22T12:24:27+00:00",
+   "events": 2,
+   "symbol": "ENLT"
+  },
+  "0001178913-26-005810": {
+   "at": "2026-12-22T12:24:26+00:00",
+   "events": 0,
+   "symbol": "ENLT"
+  },
+  "0001178913-26-005812": {
+   "at": "2026-12-22T12:24:26+00:00",
+   "events": 0,
+   "symbol": "ENLT"
+  },
   "0001193125-26-222903": {
    "at": "2026-11-30T18:07:45+00:00",
    "events": 0,
@@ -35577,6 +35634,11 @@
    "at": "2026-12-21T22:26:30+00:00",
    "events": 1,
    "symbol": "SANA"
+  },
+  "0001193125-26-506080": {
+   "at": "2026-12-22T12:24:27+00:00",
+   "events": 0,
+   "symbol": "IONQ"
   },
   "0001213037-26-000011": {
    "at": "2026-11-30T18:07:41+00:00",
