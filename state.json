@@ -1292,6 +1292,7 @@
   "mkt:000110465926139213",
   "mkt:000110465926139650",
   "mkt:000110465926139750",
+  "mkt:000110465926140009",
   "mkt:000114036126048197",
   "mkt:000114036126048942",
   "mkt:000118192826000044",
@@ -1550,6 +1551,7 @@
   "move:ANT:2026-11-30:up",
   "move:ANT:2026-12-01:up",
   "move:ANT:2026-12-21:regular:down:8",
+  "move:ANT:2026-12-22:regular:down:8",
   "move:ARQQ:2026-11-30:up",
   "move:ARQQ:2026-12-01:up",
   "move:ARQQ:2026-12-02:up",
@@ -1571,6 +1573,7 @@
   "move:BE:2026-12-01:up",
   "move:BE:2026-12-16:regular:up:8",
   "move:BE:2026-12-17:regular:up:8",
+  "move:CAMT:2026-12-22:regular:down:8",
   "move:CAPR:2026-12-03:up",
   "move:CAPR:2026-12-15:down",
   "move:CAPR:2026-12-15:regular:down:15",
@@ -2384,6 +2387,7 @@
   "news:Tempo Deployment Could Change The Case For IonQ Stock - Simply Wall St",
   "news:Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers - The Quantum Insider",
   "news:Ten years after AlphaGo, Moth runs quantum-powered Go on Quantinuum's and IBM's most advanced machines - Morningstar",
+  "news:Test - IonQ",
   "news:The \"De-Bubbling\" Moment of Quantum Computing: Unveiling Real-World Value Beyond Hype - 36\u6c2a",
   "news:The 2030 federal quantum clock is ticking for printers - Federal News Network",
   "news:The Conundrum of Repurposed Quantum Algorithms - Communications of the ACM",
@@ -2420,6 +2424,7 @@
   "news:UK Government Backs Quantinuum\u2019s Trapped-ion Quantum Platform - Quantum Zeitgeist",
   "news:UK government awards $182m for quantum computing development - Yahoo Finance",
   "news:UK quantum computing contracts to benefit Quantinuum, IQM and Infleqtion, says BTIG - TradingView",
+  "news:US Commission Urges Faster Shift To Quantum-safe Encryption Over China Threat - Quantum Zeitgeist",
   "news:US Expands Export Controls on Quantum Computing Gear - The Defiant",
   "news:US Orders Worldwide Export Licenses for Quantum Cooling Systems and Chip Design Software - Startup Fortune",
   "news:US Sets Worldwide License Rule for 4 Quantum, Chip Items - shattered.io",
@@ -2687,7 +2692,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-22T12:22:09-05:00",
+ "market_last": "2026-12-22T13:21:29-05:00",
  "13d_last": "2026-12-22T11:32:42-05:00",
- "form144_last": "2026-12-22T12:09:14-05:00"
+ "form144_last": "2026-12-22T13:17:44-05:00"
 }
