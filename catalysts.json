@@ -5061,6 +5061,27 @@
    "window_end": "2028-03-31",
    "window_start": "2028-01-01"
   },
+  "29001765d3640c9c566779e9": {
+   "accepted_at": "2026-12-23T11:01:54.000Z",
+   "accession": "0001178913-26-005856",
+   "category": "listing_compliance",
+   "certainty": "estimated",
+   "cik": 1922641,
+   "company": null,
+   "context": "Enlight Renewable Energy Ltd. Announces the Results of the Tender for Classified Investors . for the Purchase of Series G Notes of the Company . .",
+   "date_text": "December 23, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "29001765d3640c9c566779e9",
+   "precision": "day",
+   "quote": "Tel Aviv, Israel, December 23, 2026, Enlight Renewable Energy Ltd. (NASDAQ: ENLT, TASE: ENLT) (the \" Company \") announced today, further to its announcement from December 22, 2026 of a potential notes offering in Israel, that the tender for classified investors (as defined in the regulations under the Securities Law, 1968, \" Classified Investors \") was held yesterday for the issuance of unsecured Series G notes of the Company (the \" Notes \" and the \" Offering, \" respectively) by way of expansion of an existing series of such Notes (such tender, the \" Institutional Tender \").. .",
+   "retrieved_at": "2026-12-23T12:27:13+00:00",
+   "section": null,
+   "symbol": "ENLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005856/zk2636710.htm",
+   "window_end": "2026-12-23",
+   "window_start": "2026-12-23"
+  },
   "292173a90c24fe600aaf85eb": {
    "accepted_at": "2026-08-07T20:21:26.000Z",
    "accession": "0000916540-26-000023",
@@ -34667,6 +34688,21 @@
   },
   "0001178913-26-005812": {
    "at": "2026-12-22T12:24:26+00:00",
+   "events": 0,
+   "symbol": "ENLT"
+  },
+  "0001178913-26-005856": {
+   "at": "2026-12-23T12:27:13+00:00",
+   "events": 1,
+   "symbol": "ENLT"
+  },
+  "0001178913-26-005858": {
+   "at": "2026-12-23T12:27:13+00:00",
+   "events": 0,
+   "symbol": "ENLT"
+  },
+  "0001178913-26-005860": {
+   "at": "2026-12-23T12:27:13+00:00",
    "events": 0,
    "symbol": "ENLT"
   },
