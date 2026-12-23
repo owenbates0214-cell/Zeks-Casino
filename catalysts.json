@@ -12222,6 +12222,27 @@
    "window_end": "2029-03-31",
    "window_start": "2029-03-01"
   },
+  "625eceded4292e2aca9bc9ab": {
+   "accepted_at": "2026-12-23T20:30:14.000Z",
+   "accession": "0001178913-26-005866",
+   "category": "debt_maturity",
+   "certainty": "confirmed",
+   "cik": 1922641,
+   "company": null,
+   "context": "The Company plans on allocating the net proceeds from the Offering towards execution of its growth plan, including, among others, investment in new projects, debt refinancing and portfolio expansion.",
+   "date_text": "September 1, 2033",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "625eceded4292e2aca9bc9ab",
+   "precision": "day",
+   "quote": "The Notes mature on September 1, 2033.. .",
+   "retrieved_at": "2026-12-23T21:25:00+00:00",
+   "section": null,
+   "symbol": "ENLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005866/zk2636717.htm",
+   "window_end": "2033-09-01",
+   "window_start": "2033-09-01"
+  },
   "627cbc48a835d717e7d99ea8": {
    "accepted_at": "2026-09-09T11:11:04.000Z",
    "accession": "0001104659-26-106128",
@@ -27972,6 +27993,27 @@
    "window_end": "2027-03-31",
    "window_start": "2027-03-01"
   },
+  "dc536922405839d2885868db": {
+   "accepted_at": "2026-12-23T20:30:14.000Z",
+   "accession": "0001178913-26-005866",
+   "category": "listing_compliance",
+   "certainty": "estimated",
+   "cik": 1922641,
+   "company": null,
+   "context": "Enlight Renewable Energy Ltd. Announces the Results of the Public Tender in Israel for the Purchase . of the Company's Series G Notes and the Completion of the Offering . .",
+   "date_text": "December 23, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "6-K",
+   "id": "dc536922405839d2885868db",
+   "precision": "day",
+   "quote": "Tel Aviv, Israel, December 23, 2026, Enlight Renewable Energy Ltd. (NASDAQ: ENLT, TASE: ENLT) (the \" Company \") announced today that the public tender of the Company's unsecured Series G notes (the \" Notes \" and the \" Offering ,\" respectively), by way of expansion of an existing series of such Notes, have concluded.",
+   "retrieved_at": "2026-12-23T21:25:00+00:00",
+   "section": null,
+   "symbol": "ENLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005866/zk2636717.htm",
+   "window_end": "2026-12-23",
+   "window_start": "2026-12-23"
+  },
   "dc53d290dc6c2fbb7914e83f": {
    "accepted_at": "2026-11-05T21:10:40.000Z",
    "accession": "0001193125-26-449824",
@@ -34730,6 +34772,11 @@
   "0001178913-26-005860": {
    "at": "2026-12-23T12:27:13+00:00",
    "events": 0,
+   "symbol": "ENLT"
+  },
+  "0001178913-26-005866": {
+   "at": "2026-12-23T21:25:00+00:00",
+   "events": 2,
    "symbol": "ENLT"
   },
   "0001193125-26-222903": {
