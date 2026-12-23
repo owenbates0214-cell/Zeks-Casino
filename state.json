@@ -1776,12 +1776,14 @@
   "move:TRLN:2026-12-11:regular:up:8",
   "move:TRLN:2026-12-18:regular:down:8",
   "move:TRLN:2026-12-22:regular:down:8",
+  "move:TRLN:2026-12-23:regular:down:8",
   "move:TSEM:2026-12-16:regular:up:8",
   "move:TSEM:2026-12-17:regular:up:8",
   "move:TSEM:2026-12-22:regular:down:8",
   "move:URG:2026-12-18:regular:up:8",
   "move:URG:2026-12-21:pre-market:up:8",
   "move:URG:2026-12-21:regular:down:8",
+  "move:URG:2026-12-23:regular:up:8",
   "move:VMAR:2026-12-10:pre-market:up:8",
   "move:VMAR:2026-12-15:regular:up:8",
   "move:VMAR:2026-12-16:regular:up:15",
@@ -2122,6 +2124,7 @@
   "news:IonQ Inc Options Spot-On: On November 30th, 88,764 Contracts Were Traded, With 707.03K Open Interest - Moomoo",
   "news:IonQ Is Down 20% in 2026 Despite Today's 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $4",
   "news:IonQ Is Down 20% in 2026 Despite Today\u2019s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $4",
+  "news:IonQ Is Down 32% This Year and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get IONQ Stock Back to ",
   "news:IonQ Is Up 11% in a Week. Is the Encryption Scare Really That Good? - Yahoo Finance",
   "news:IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - 24/7 Wall St.",
   "news:IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - AOL.com",
@@ -2592,6 +2595,8 @@
   "pol:fr:2026-25869",
   "pol:fr:2026-25902",
   "pol:fr:2026-25903",
+  "pol:fr:2026-26136",
+  "pol:fr:2026-26178",
   "pol:ptr:20021826:GOOGL:ST:11/20/2026",
   "pol:ptr:20035831:GOOGL:ST:11/03/2026",
   "pol:ptr:20036884:ANT:ST:11/19/2026",
@@ -2758,7 +2763,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-23T10:22:04-05:00",
- "13d_last": "2026-12-23T08:58:08-05:00",
- "form144_last": "2026-12-23T09:48:43-05:00"
+ "market_last": "2026-12-23T11:19:07-05:00",
+ "13d_last": "2026-12-23T11:04:29-05:00",
+ "form144_last": "2026-12-23T11:02:17-05:00"
 }
