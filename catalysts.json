@@ -21546,6 +21546,27 @@
    "window_end": "2027-03-31",
    "window_start": "2027-03-01"
   },
+  "aab590632e13fea750df71d3": {
+   "accepted_at": "2026-12-23T13:01:08.000Z",
+   "accession": "0001104659-26-140314",
+   "category": "shareholder_meeting",
+   "certainty": "estimated",
+   "cik": 723125,
+   "company": null,
+   "context": "Explanatory Note . .",
+   "date_text": "December 23, 2026",
+   "evidence_class": "VERIFIED_PRIMARY_SOURCE",
+   "form": "DEFA14A",
+   "id": "aab590632e13fea750df71d3",
+   "precision": "day",
+   "quote": "This proxy statement supplement, dated December 23, 2026 (this \" Supplement \"), supplements the Proxy Statement of Micron Technology, Inc. (the \" Company \"), dated November 24, 2026 (the \" Proxy Statement \"), which the Company previously made available to its stockholders in connection with the solicitation of proxies by the Company's board of directors for use at the Company's fiscal year 2026 annual meeting of stockholders, and at any adjournment or postponement thereof (the \" 2026 Annual Meeting \").",
+   "retrieved_at": "2026-12-23T13:24:50+00:00",
+   "section": null,
+   "symbol": "MU",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140314/tm2632310d1_defa14a.htm",
+   "window_end": "2026-12-23",
+   "window_start": "2026-12-23"
+  },
   "aaf77d45d401deb45c91ed36": {
    "accepted_at": "2026-10-30T19:26:06.000Z",
    "accession": "0001401257-26-000072",
@@ -34125,6 +34146,11 @@
    "at": "2026-12-21T21:29:04+00:00",
    "events": 1,
    "symbol": "KNOP"
+  },
+  "0001104659-26-140314": {
+   "at": "2026-12-23T13:24:50+00:00",
+   "events": 1,
+   "symbol": "MU"
   },
   "0001137789-26-000300": {
    "at": "2026-11-30T18:03:16+00:00",
