@@ -1586,6 +1586,7 @@
   "move:ANT:2026-12-01:up",
   "move:ANT:2026-12-21:regular:down:8",
   "move:ANT:2026-12-22:regular:down:8",
+  "move:ANT:2026-12-23:regular:up:8",
   "move:ARQQ:2026-11-30:up",
   "move:ARQQ:2026-12-01:up",
   "move:ARQQ:2026-12-02:up",
@@ -2332,6 +2333,7 @@
   "news:Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference | Corporate - EQS News",
   "news:Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027? - TradingView",
   "news:Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027? - Yahoo Finance",
+  "news:Quantinuum: Destiny, Repriced (NASDAQ:QNT) - Seeking Alpha",
   "news:Quantum AI lands in DC - Science News",
   "news:Quantum AI lands in Washington - Science News",
   "news:Quantum Codebreaking Pioneer at MIT Joins US Defense Firm as Encryption Risks Mount - Military.com",
@@ -2524,6 +2526,7 @@
   "news:What the NSA\u2019s advisory means for encryption - The Strategist | ASPI's analysis and commentary site",
   "news:What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday? - TradingView",
   "news:What's Going On With Rigetti Computing Stock Monday? - Benzinga",
+  "news:WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats - The Hacker News",
   "news:What\u2019s Going On With Quantinuum (QNT)? - Yahoo Finance",
   "news:White House Cyber Order: Remove Your Exposure, Don\u2019t Move It - Security Boulevard",
   "news:White House Holds Cybersecurity Meeting Focused on Critical Infrastructure - WEEX",
@@ -2755,7 +2758,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-23T09:21:34-05:00",
+ "market_last": "2026-12-23T10:22:04-05:00",
  "13d_last": "2026-12-23T08:58:08-05:00",
- "form144_last": "2026-12-23T09:07:48-05:00"
+ "form144_last": "2026-12-23T09:48:43-05:00"
 }
