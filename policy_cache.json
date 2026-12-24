@@ -26949,5 +26949,21 @@
     "name": "tis Inc. Class A Common Stock S (partial) 01/09/2025 01/31/2025 $1,001 - $15,000"
    }
   ]
+ },
+ "20038106": {
+  "member": "Hon. Dwight Evans",
+  "district": "PA03",
+  "filed": "2026-12-23",
+  "trades": [
+   {
+    "ticker": "NVDA",
+    "asset": "ST",
+    "type": "S",
+    "date": "12/11/2026",
+    "notified": "12/14/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "$200? NVIDIA Corporation - Common Stock S 12/11/2026 12/14/2026 $1,001 - $15,000"
+   }
+  ]
  }
 }
