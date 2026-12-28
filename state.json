@@ -28,6 +28,7 @@
   "13d:0001062993-26-006484",
   "13d:0001062993-26-006626",
   "13d:0001062993-26-006667",
+  "13d:0001062993-26-006686",
   "13d:0001072613-26-000934",
   "13d:0001085146-26-000958",
   "13d:0001085146-26-000962",
@@ -166,6 +167,7 @@
   "144:000195004726012608",
   "144:000195004726012613",
   "144:000195004726012632",
+  "144:000195004726012653",
   "144:000195917326008852",
   "144:000195917326008865",
   "144:000195917326008873",
@@ -1217,6 +1219,7 @@
   "f4:0001976408-26-001070:Goren Ilan:2026-12-23:14669.0:80.4076",
   "f4:0001976408-26-001071:Haimovitz Lisa:2026-12-23:12982.0:80.4294",
   "f4:0001976408-26-001072:Liposcak Marko:2026-12-23:13715.0:80.1022",
+  "f4:0001976408-26-001076:Paz Amit:2026-12-24:25856.0:80.4798",
   "f4:0002051703-26-000011:Bernard Peter J:2026-12-10:10000.0:16.468",
   "f4:0002052994-26-000005:Paquette Anthony:2026-11-25:25000.0:10.738",
   "f4:0002060058-26-000010:Culloty Maeve C:2026-12-11:25099.0:42.2",
@@ -2098,6 +2101,7 @@
   "news:House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography \u2018Immediately\u2019 - Bitcoin Magazine",
   "news:House Rules tees up full vote on NDAA, FISA renewal - CyberScoop",
   "news:How First Gate Model Sale Will Impact D Wave Quantum Stock - Yahoo Finance",
+  "news:How Much Could You Lose In IonQ Stock Now? - Yahoo Finance",
   "news:How the U.S. Aims to Protect Its Quantum Computing Edge With New Export Controls - Barron's",
   "news:How to Play the 50%+ Rally in IonQ Stock This Month - Barchart.com",
   "news:IBM (IBM) Joined A $40 Million Quantum Drug Design Program - Yahoo Finance",
@@ -2912,7 +2916,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-28T08:18:05-05:00",
- "13d_last": "2026-12-28T07:30:59-05:00",
- "form144_last": "2026-12-28T08:21:00-05:00"
+ "market_last": "2026-12-28T09:21:18-05:00",
+ "13d_last": "2026-12-28T08:47:01-05:00",
+ "form144_last": "2026-12-28T09:15:54-05:00"
 }
