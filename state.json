@@ -1731,6 +1731,7 @@
   "move:CTSO:2026-12-14:regular:down:8",
   "move:CTSO:2026-12-15:regular:down:8",
   "move:CTSO:2026-12-17:regular:up:8",
+  "move:CTSO:2026-12-29:regular:down:8",
   "move:DELL:2026-12-11:regular:down:8",
   "move:DELL:2026-12-16:regular:up:8",
   "move:DELL:2026-12-17:regular:up:8",
@@ -1923,6 +1924,7 @@
   "move:XTIA:2026-12-17:regular:up:40",
   "move:XTIA:2026-12-17:regular:up:8",
   "move:XTIA:2026-12-18:after-hours:down:8",
+  "move:XTIA:2026-12-29:regular:down:8",
   "news:\"A war of AI\": cybersecurity threats prompt an executive order by Kehoe - Griffon News",
   "news:$100M-revenue Alabama contractor set for California acquisition - The Business Journals",
   "news:$14B Quantum Giant Vs. A $1.1B Voice AI Upstart: Why The Valuation Gap Between IonQ (NYSE: IONQ) And SoundHound AI (NASD",
@@ -2708,6 +2710,7 @@
   "news:US Commission Urges Faster Shift To Quantum-safe Encryption Over China Threat - Quantum Zeitgeist",
   "news:US Expands Export Controls on Quantum Computing Gear - The Defiant",
   "news:US Orders Worldwide Export Licenses for Quantum Cooling Systems and Chip Design Software - Startup Fortune",
+  "news:US Removes China\u2019s CXMT From Pentagon List, but Restrictions Remain - eWeek",
   "news:US Sets Worldwide License Rule for 4 Quantum, Chip Items - shattered.io",
   "news:US commerce department looking into battery imports - Taipei Times",
   "news:US curbs on Nvidia China sales belie Trump\u2019s assurance to Xi - Asia Times",
@@ -3018,7 +3021,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-29T13:22:03-05:00",
- "13d_last": "2026-12-29T12:49:27-05:00",
+ "market_last": "2026-12-29T14:20:16-05:00",
+ "13d_last": "2026-12-29T14:19:50-05:00",
  "form144_last": "2026-12-29T13:22:21-05:00"
 }
