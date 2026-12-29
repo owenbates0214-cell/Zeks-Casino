@@ -26965,5 +26965,27 @@
     "name": "$200? NVIDIA Corporation - Common Stock S 12/11/2026 12/14/2026 $1,001 - $15,000"
    }
   ]
+ },
+ "20038077": {
+  "member": "Hon. Suzan K. DelBene",
+  "district": "WA01",
+  "filed": "2026-12-28",
+  "trades": []
+ },
+ "20038113": {
+  "member": "Hon. David J. Taylor",
+  "district": "OH02",
+  "filed": "2026-12-28",
+  "trades": [
+   {
+    "ticker": "MPC",
+    "asset": "ST",
+    "type": "P",
+    "date": "12/21/2026",
+    "notified": "12/24/2026",
+    "amount": "$1,001 - $15,000",
+    "name": "thon Petroleum Corporation P 12/21/2026 12/24/2026 $1,001 - $15,000 Common Stock"
+   }
+  ]
  }
 }

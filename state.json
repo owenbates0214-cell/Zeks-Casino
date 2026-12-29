@@ -1901,6 +1901,7 @@
   "move:VMAR:2026-12-16:regular:up:8",
   "move:VMAR:2026-12-17:regular:down:8",
   "move:VMAR:2026-12-24:regular:down:8",
+  "move:VMAR:2026-12-29:regular:up:8",
   "move:WRD:2026-12-16:regular:down:8",
   "move:WRD:2026-12-17:regular:up:8",
   "move:XNDU:2026-12-01:up",
@@ -2388,6 +2389,7 @@
   "news:Meta Accelerates Post-Quantum Cryptography Migration to End of 2027 Citing AI Cryptanalysis Gains - MLQ.ai",
   "news:Meta moves up post-quantum migration to 2027, citing AI cryptanalysis - MLQ.ai",
   "news:Microchip targets multi-decade infrastructure with post-quantum cryptography hardware and software - TradingView",
+  "news:Micron Slips 1.8% as the Pentagon Drops China\u2019s Top DRAM Maker From Its Blacklist - TIKR.com",
   "news:Micron Stock Drops As China's CXMT Is Removed From Pentagon Restricted List - Investor's Business Daily",
   "news:Microscopy in Extreme Conditions Unveils Hidden Quantum Behaviors - Newswise",
   "news:Microscopy in extreme conditions unveils hidden quantum behaviors | Newswise - Newswise",
@@ -2856,6 +2858,7 @@
   "pol:ptr:20038037:CEG:ST:12/11/2026",
   "pol:ptr:20038037:DELL:ST:12/11/2026",
   "pol:ptr:20038037:NVDA:ST:12/11/2026",
+  "pol:ptr:20038113:MPC:ST:12/21/2026",
   "pol:wh:adjusting-imports-of-anthracite-coal-into-the-united-states",
   "pol:wh:continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research",
   "pol:wh:doral-declaration",
@@ -3014,7 +3017,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-29T11:21:51-05:00",
+ "market_last": "2026-12-29T12:20:16-05:00",
  "13d_last": "2026-12-29T08:54:30-05:00",
  "form144_last": "2026-12-29T10:49:50-05:00"
 }
