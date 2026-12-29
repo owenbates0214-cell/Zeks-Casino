@@ -136,6 +136,7 @@
   "144:000095010326019385",
   "144:000095010326019430",
   "144:000095010326019614",
+  "144:000095014226003382",
   "144:000110465926141342",
   "144:000110583826000012",
   "144:000110583826000013",
@@ -1179,6 +1180,9 @@
   "f4:0001666120-26-000063:Cannon-Brookes Michael:2026-12-24:4818.0:128.7706",
   "f4:0001666120-26-000063:Cannon-Brookes Michael:2026-12-24:8487.0:128.1992",
   "f4:0001666120-26-000063:Cannon-Brookes Michael:2026-12-24:95.0:129.65",
+  "f4:0001666120-26-000064:Cannon-Brookes Michael:2026-12-28:1800.0:126.4231",
+  "f4:0001666120-26-000064:Cannon-Brookes Michael:2026-12-28:5337.0:127.3838",
+  "f4:0001666120-26-000064:Cannon-Brookes Michael:2026-12-28:6263.0:128.0595",
   "f4:0001679049-26-000169:Pribor Jeffrey:2026-11-17:10212.0:99.799",
   "f4:0001679049-26-000173:Zabrocky Lois K:2026-12-04:25000.0:104.5152",
   "f4:0001679049-26-000179:Pribor Jeffrey:2026-12-10:10000.0:103.7059",
@@ -1610,6 +1614,7 @@
   "mkt:000162828026081421",
   "mkt:000163168026000002",
   "mkt:000165174726000003",
+  "mkt:000165174726000005",
   "mkt:000165324226000171",
   "mkt:000165495426010638",
   "mkt:000166612026000044",
@@ -1632,6 +1637,7 @@
   "mkt:000166612026000061",
   "mkt:000166612026000062",
   "mkt:000166612026000063",
+  "mkt:000166612026000064",
   "mkt:000167268826000160",
   "mkt:000168316826009210",
   "mkt:000170963026000007",
@@ -2790,6 +2796,7 @@
   "news:White House Officials Intervened to Clear Path for NVIDIA CEO\u2019s Return: Report - Security Boulevard",
   "news:White House and NSA Say AI Isn\u2019t an Immediate Threat to Cryptography - Bitcoin Magazine",
   "news:White House and NSA Say AI Isn\u2019t an Immediate Threat to Cryptography - Cryptonews.net",
+  "news:White House science office says it\u2019s hiring policy advisers for superintelligence and more - Digg",
   "news:White House tells agencies to enforce existing laws on AI - Nextgov/FCW",
   "news:White House to Set Rules for AI Cryptography Research as NSA Weighs Clearances - BigGo Finance",
   "news:White House to host Dimon, Solomon and CEOs for AI security roundtable - Quartz",
@@ -3039,7 +3046,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-29T17:21:35-05:00",
+ "market_last": "2026-12-29T18:20:44-05:00",
  "13d_last": "2026-12-29T17:00:03-05:00",
- "form144_last": "2026-12-29T17:19:34-05:00"
+ "form144_last": "2026-12-29T18:21:09-05:00"
 }
