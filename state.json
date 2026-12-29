@@ -1,5 +1,6 @@
 {
  "seen": [
+  "13d:0000807249-26-000111",
   "13d:0000895345-26-000519",
   "13d:0000902664-26-004953",
   "13d:0000904853-26-000009",
@@ -74,6 +75,7 @@
   "13d:0001193125-26-505416",
   "13d:0001193125-26-507184",
   "13d:0001193125-26-511070",
+  "13d:0001193125-26-513488",
   "13d:0001193805-26-001666",
   "13d:0001213603-26-000004",
   "13d:0001213900-26-124667",
@@ -178,6 +180,8 @@
   "144:000195004726012677",
   "144:000195004726012679",
   "144:000195004726012680",
+  "144:000195004726012704",
+  "144:000195004726012710",
   "144:000195917326008852",
   "144:000195917326008865",
   "144:000195917326008873",
@@ -189,6 +193,8 @@
   "144:000195917326008959",
   "144:000195917326008976",
   "144:000195917326009001",
+  "144:000195917326009007",
+  "144:000195917326009010",
   "144:000196922326001276",
   "144:000196922326001290",
   "144:000196922326001292",
@@ -1504,6 +1510,7 @@
   "mkt:000139834426022121",
   "mkt:000139834426022224",
   "mkt:000139834426022295",
+  "mkt:000139834426022410",
   "mkt:000142532426000005",
   "mkt:000143774926038812",
   "mkt:000143774926040179",
@@ -1598,6 +1605,7 @@
   "mkt:000162828026080377",
   "mkt:000162828026080780",
   "mkt:000162828026081305",
+  "mkt:000162828026081421",
   "mkt:000163168026000002",
   "mkt:000165174726000003",
   "mkt:000165324226000171",
@@ -1982,6 +1990,7 @@
   "news:Anthropic plans announcement around \u2018the security of post-quantum encryption\u2019, sources say - bdnews24.com",
   "news:Anthropic\u2019s AI Finds Crack in Quantum-Proof Encryption Standards - WSJ",
   "news:Anthropic\u2019s quantum research is a reason to pay attention, not a reason to worry - CyberScoop",
+  "news:Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation - Yahoo Finance",
   "news:Argonne in 2026: Turning Powerful Ideas Into National Impact - Newswise",
   "news:Argonne in 2026: Turning powerful ideas into national impact - Argonne National Laboratory (.gov)",
   "news:Argonne in 2026: Turning powerful ideas into national impact | Newswise - Newswise",
@@ -2001,6 +2010,7 @@
   "news:Atom Computing to Advance Fault-Tolerant Quantum Deployment With $355M Series D - GovCon Wire",
   "news:Auburn physics students take on new questions in quantum materials and fusion - Auburn University",
   "news:Aviatrix Hires Lobbyists as Federal Cloud Security Rules Evolve - Legis1",
+  "news:B.C. government defends student loan freeze, citing $30M lost to fraud last year - Yahoo! Finance Canada",
   "news:BAE Systems Wins Spot on DMEA\u2019s $500M Rapid Assured Access Semiconductor Foundry Vehicle - GovCon Wire",
   "news:BAE Systems awarded quantum sensing research contract from Air Force Research Laboratory - Yahoo Finance",
   "news:BAE Systems develops distributed quantum RF sensing testbed for AFRL - Military Aerospace",
@@ -2563,6 +2573,7 @@
   "news:Quantum Science Center Launches Hybrid Computing Ecosystem - Mirage News",
   "news:Quantum Science Center Shares Tools For Hybrid Quantum-HPC Workflows - Quantum Zeitgeist",
   "news:Quantum Stock Tracker: NSA Encryption Warning Sets Off a Month of Rallies - Benzinga",
+  "news:Quantum Stocks Slide 5%: Watch These 3 Hyperscalers Instead in 2027 - TradingView",
   "news:Quantum Sundays |96\u27e9 Quantum computing in 2026: The year error correction came of age - Medium",
   "news:Quantum X Labs Aligns With U.S. Government's - Moomoo",
   "news:Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthr",
@@ -3025,7 +3036,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-29T15:20:34-05:00",
- "13d_last": "2026-12-29T14:19:50-05:00",
- "form144_last": "2026-12-29T15:21:57-05:00"
+ "market_last": "2026-12-29T16:46:44-05:00",
+ "13d_last": "2026-12-29T16:26:46-05:00",
+ "form144_last": "2026-12-29T16:43:15-05:00"
 }
