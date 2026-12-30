@@ -39,6 +39,7 @@
   "13d:0001085146-26-000966",
   "13d:0001085146-26-000968",
   "13d:0001085146-26-000970",
+  "13d:0001099910-26-000342",
   "13d:0001104659-26-132204",
   "13d:0001104659-26-132975",
   "13d:0001104659-26-134151",
@@ -1326,6 +1327,7 @@
   "mkt:000076406526000123",
   "mkt:000076406526000127",
   "mkt:000076679226000016",
+  "mkt:000087423826000130",
   "mkt:000089534526000513",
   "mkt:000089534526000515",
   "mkt:000089534526000520",
@@ -1731,6 +1733,7 @@
   "move:ASTS:2026-12-21:pre-market:up:15",
   "move:ASTS:2026-12-21:regular:up:15",
   "move:ASTS:2026-12-22:regular:down:8",
+  "move:ASTS:2026-12-30:regular:down:8",
   "move:ASX:2026-12-16:regular:up:8",
   "move:ASX:2026-12-17:regular:up:8",
   "move:BE:2026-11-30:up",
@@ -2541,6 +2544,7 @@
   "news:Quandela raises \u20ac130m to scale photonic quantum computing ... - eeNews Europe",
   "news:Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal - Yahoo Finance",
   "news:Quantinuum (QNT) Stock Trades At A Premium Despite UK Quantum Contract - Simply Wall St",
+  "news:Quantinuum (QNT), Why Is The Stock Getting Attention Now? - Simply Wall St",
   "news:Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum C",
   "news:Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding - Quantinuum",
   "news:Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding - TradingView",
@@ -2988,6 +2992,7 @@
   "pr:Darling Ingredients Announces Mutual Decision to Conclude Joint Venture Discussions with Tessenderlo Group; Reaffirms St",
   "pr:Darling Ingredients Wins Rabobank's 2026 North America Leadership Award - PR Newswire",
   "pr:Dell Technologies Declares Quarterly Cash Dividend - Business Wire",
+  "pr:Did Five9, Inc. Insiders Breach their Fiduciary Duties to Shareholders? - PR Newswire",
   "pr:Dorian LPG Ltd. Announces Forward Chartering Estimates for Quarter Ending December 31, 2026 - Business Wire",
   "pr:ERCOT Confirms 1.63 GW of Base Load Power Capacity at Galaxy's Helios Data Center Campus - PR Newswire",
   "pr:ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects - PR Newswire",
@@ -3086,7 +3091,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-30T13:22:08-05:00",
- "13d_last": "2026-12-30T06:49:04-05:00",
- "form144_last": "2026-12-30T12:46:48-05:00"
+ "market_last": "2026-12-30T14:21:31-05:00",
+ "13d_last": "2026-12-30T13:56:49-05:00",
+ "form144_last": "2026-12-30T13:46:34-05:00"
 }
