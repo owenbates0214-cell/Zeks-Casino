@@ -132,6 +132,7 @@
   "144:000090514826005435",
   "144:000090514826005444",
   "144:000090514826005448",
+  "144:000090514826005455",
   "144:000091957426008514",
   "144:000095010326019385",
   "144:000095010326019430",
@@ -1406,6 +1407,7 @@
   "mkt:000110465926141426",
   "mkt:000114036126048197",
   "mkt:000114036126048942",
+  "mkt:000114036126049789",
   "mkt:000118192826000044",
   "mkt:000118268426000027",
   "mkt:000118268426000030",
@@ -2730,6 +2732,7 @@
   "news:U.S. is said to be in talks with Glencore, First Quantum on Alabama copper smelter - Quartz",
   "news:U.S. reportedly in talks with Glencore, First Quantum to build copper smelter - The Globe and Mail",
   "news:UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
+  "news:UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative - UC San Diego Today",
   "news:UCSB Researchers Set New Performance Benchmarks for Quantum Photonics - UCSB ECE Department",
   "news:UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material - HPCwire",
   "news:UK Government Backs Quantinuum\u2019s Trapped-ion Quantum Platform - Quantum Zeitgeist",
@@ -3050,7 +3053,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-29T19:18:38-05:00",
- "13d_last": "2026-12-29T18:48:56-05:00",
- "form144_last": "2026-12-29T19:07:00-05:00"
+ "market_last": "2026-12-29T20:15:56-05:00",
+ "13d_last": "2026-12-29T19:45:53-05:00",
+ "form144_last": "2026-12-29T19:44:32-05:00"
 }
