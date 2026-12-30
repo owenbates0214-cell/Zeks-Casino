@@ -976,6 +976,7 @@
   "f4:0001510281-26-000570:Saba Capital Management, L.P.:2026-12-22:34963.0:19.86",
   "f4:0001510281-26-000572:Saba Capital Management, L.P.:2026-12-23:5921.0:20.02",
   "f4:0001510281-26-000572:Saba Capital Management, L.P.:2026-12-24:1051.0:20.0",
+  "f4:0001510281-26-000575:Saba Capital Management, L.P.:2026-12-28:9565.0:20.14",
   "f4:0001560849-26-000022:rahim rami:2026-12-17:21283.0:47.1045",
   "f4:0001563411-26-000202:Deslarzes Jean-Christophe:2026-11-02:1800.0:23.41",
   "f4:0001584883-26-000018:Karros Kirt P:2026-12-23:22185.0:50.0",
@@ -1402,6 +1403,7 @@
   "mkt:000110465926140122",
   "mkt:000110465926140490",
   "mkt:000110465926141053",
+  "mkt:000110465926141426",
   "mkt:000114036126048197",
   "mkt:000114036126048942",
   "mkt:000118192826000044",
@@ -2047,6 +2049,7 @@
   "news:Broadband Breakfast on December 9, 2026 \u2013 Quantum Computing and AI - Broadband Breakfast",
   "news:Brookhaven Lab's Top 10 Achievements of 2026 - Newswise",
   "news:Building Trust Infrastructure in the AI and Quantum Era - Summit Partners",
+  "news:CALIFORNIA\u2019S QUANTUM LEADERSHIP: Governor Newsom announces $30 million investment to catalyze the state\u2019s quantum econom",
   "news:CNSA 2.0 and the dated migration milestones - SC Media",
   "news:CPI | EU Eyes Quantum Takeover Curbs to Protect Strategic Assets - PYMNTS.com",
   "news:California Quantum Computing Firm to Acquire Davidson - 256 Today",
@@ -2209,6 +2212,7 @@
   "news:IBM projects $30 billion in annual quantum revenue within a decade - StreetInsider",
   "news:IBM sees $30 billion a year in quantum revenue potential within a decade - MLQ.ai",
   "news:IBM tests detected no information leak below the predicted limit for quantum encryption. - Stock Titan",
+  "news:IBM to Collaborate with State of California to Advance Its Quantum Ecosystem - Yahoo Finance Singapore",
   "news:IBM's $2.5B quantum project puts Poughkeepsie at center of tech race - The Poughkeepsie Journal",
   "news:IBM's quantum computer detected no leak signal below a predicted number of encrypted copies - Stock Titan",
   "news:INFQ Drops 10% On Announcing First Acquisition Since Trading Debut - TradingView",
@@ -3046,7 +3050,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-29T18:20:44-05:00",
- "13d_last": "2026-12-29T17:00:03-05:00",
- "form144_last": "2026-12-29T18:21:09-05:00"
+ "market_last": "2026-12-29T19:18:38-05:00",
+ "13d_last": "2026-12-29T18:48:56-05:00",
+ "form144_last": "2026-12-29T19:07:00-05:00"
 }
