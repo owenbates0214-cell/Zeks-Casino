@@ -1681,6 +1681,7 @@
   "mkt:000199443626000005",
   "mkt:000199900126000127",
   "mkt:000199900126000129",
+  "mkt:000201162026000008",
   "mkt:000202293626000021",
   "mkt:000202293626000022",
   "mkt:000203348426000001",
@@ -1721,6 +1722,7 @@
   "move:ARQQ:2026-12-18:regular:up:8",
   "move:ARQQ:2026-12-24:regular:up:8",
   "move:ARQQ:2026-12-29:regular:up:8",
+  "move:ARQQ:2026-12-30:regular:up:15",
   "move:ASTS:2026-12-10:regular:down:8",
   "move:ASTS:2026-12-17:regular:up:8",
   "move:ASTS:2026-12-21:pre-market:up:15",
@@ -2417,6 +2419,7 @@
   "news:Key facts: IBM revenue up 5%; joins FAST Challenge; selected for DARPA phase three - TradingView",
   "news:Key facts: IonQ buys Elisity; revenue up 336%; wins UK quantum deal - TradingView",
   "news:Key facts: Quantinuum wins UK contract; partners on quantum testbed - TradingView",
+  "news:Key facts: Rigetti accepts India system; gains about 7%, down 51% YTD; to deliver UK system - TradingView",
   "news:Kratsios Wants to Rewrite How Science Gets Funded - StartupHub.ai",
   "news:Learn Why The Bull Case For D Wave Quantum (QBTS) Could Change Following First Computer Sale - Simply Wall St",
   "news:Lore Space raises $10M to make Mars missions cheap and frequent - LinkedIn",
@@ -2605,6 +2608,7 @@
   "news:Quantum X Labs Aligns With U.S. Government's - Moomoo",
   "news:Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthr",
   "news:Quantum X Labs Signs a Quantum Computing Systems Manufacturing and Sales Agreement with Odem Scientific Applications - Y",
+  "news:Quantum X Labs Tests Encryption On Rigetti\u2019s 108-qubit Chip Via Amazon Braket - Quantum Zeitgeist",
   "news:Quantum X Labs Validates Quantum Encryption Using Rigetti Technology Amid U.S. Government Push to Address Emerging Quant",
   "news:Quantum X Labs reports quantum encryption milestone using IBM, IonQ - StreetInsider",
   "news:Quantum Zeitgeist Weekly Digest - Quantum Zeitgeist",
@@ -2652,6 +2656,7 @@
   "news:Rigetti Deploys India's Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC - GlobeNewswire",
   "news:Rigetti Deploys India's Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC - Investing News Networ",
   "news:Rigetti Is Down 10% in a Week and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get RGTI Stock Back ",
+  "news:Rigetti Is Down 17% in Five Trading Sessions. What Will It Take to Get RGTI Stock Back to $12? - TIKR.com",
   "news:Rigetti Needs About $9 Million in Three Weeks. One Indian Customer Decides Its 2026 - TIKR.com",
   "news:Rigetti Signs UK Contract to Advance Quantum Computing Roadmap - TradingView",
   "news:Rigetti Signs UK Contract to Advance Quantum Computing Roadmap - Yahoo Finance",
@@ -2833,6 +2838,7 @@
   "news:Why Did Infleqtion Stock Jump? - Trefis",
   "news:Why Government Contracts, Not Anthropic, Are the Real Catalyst for Quantum Stocks - Barron's",
   "news:Why Investors Are Dumping Rigetti Computing (RGTI) Ahead of 2027 - Yahoo Finance",
+  "news:Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400 - The Globe and Mail",
   "news:Why IonQ, Rigetti and D-Wave Stocks Plunged Tuesday - TradingView",
   "news:Why IonQ, Rigetti and D-Wave stocks are soaring sharply after OpenAI scare - TradingView",
   "news:Why Is IONQ Stock Up After Hours? - Yahoo Finance",
@@ -3074,7 +3080,7 @@
   "pr:WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach - GlobeNewsw",
   "pr:Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy - PR Newsw"
  ],
- "market_last": "2026-12-30T09:21:36-05:00",
+ "market_last": "2026-12-30T10:21:22-05:00",
  "13d_last": "2026-12-30T06:49:04-05:00",
- "form144_last": "2026-12-30T07:46:32-05:00"
+ "form144_last": "2026-12-30T10:05:58-05:00"
 }
